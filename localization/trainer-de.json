@@ -1,0 +1,82 @@
+{
+  "gTrainers[TRAINER_WALLACE_1].trainerName": {
+    "en": "WALLACE",
+    "de": "WASSILI"
+  },
+  "gTrainers[TRAINER_STEVEN_1].trainerName": {
+    "en": "STEVEN",
+    "de": "TROY"
+  },
+  "gTrainers[TRAINER_WALLY_PETALBURG].trainerName": {
+    "en": "WALLY",
+    "de": "HEIKO"
+  },
+  "gTrainers[TRAINER_BRAWLY_1_2].trainerName": {
+    "en": "BRAWLY",
+    "de": "KAMILLO"
+  },
+  "gTrainers[TRAINER_BRAWLY_1_3].trainerName": {
+    "en": "BRAWLY",
+    "de": "KAMILLO"
+  },
+  "gTrainers[TRAINER_STEVEN_2].trainerName": {
+    "en": "STEVEN",
+    "de": "TROY"
+  },
+  "gTrainers[TRAINER_WALLACE_2].trainerName": {
+    "en": "WALLACE",
+    "de": "WASSILI"
+  },
+  "gTrainers[TRAINER_COURTNEY_1].trainerName": {
+    "en": "COURTNEY",
+    "de": "JÖRDIS"
+  },
+  "gTrainers[TRAINER_COURTNEY_2].trainerName": {
+    "en": "COURTNEY",
+    "de": "JÖRDIS"
+  },
+  "gTrainers[TRAINER_ARCHIE_MT_PYRE].trainerName": {
+    "en": "ARCHIE",
+    "de": "ADRIAN"
+  },
+  "gTrainers[TRAINER_MATT_MT_PYRE].trainerName": {
+    "en": "MATT",
+    "de": "WOLFGANG"
+  },
+  "gTrainers[TRAINER_ARCHIE_MARINE_CAVE].trainerName": {
+    "en": "ARCHIE",
+    "de": "ADRIAN"
+  },
+  "gTrainers[TRAINER_MAXIE_TERRA_CAVE].trainerName": {
+    "en": "MAXIE",
+    "de": "MARC"
+  },
+  "gTrainers[TRAINER_ZINNIA].trainerName": {
+    "en": "ZINNIA",
+    "de": "AMALIA"
+  },
+  "gTrainers[TRAINER_SIDNEY_2].trainerName": {
+    "en": "SIDNEY",
+    "de": "ULRICH"
+  },
+  "gTrainers[TRAINER_PHOEBE_2].trainerName": {
+    "en": "PHOEBE",
+    "de": "ANTONIA"
+  },
+  "gTrainers[TRAINER_GLACIA_2].trainerName": {
+    "en": "GLACIA",
+    "de": "FROSINA"
+  },
+  "gTrainers[TRAINER_DRAKE_2].trainerName": {
+    "en": "DRAKE",
+    "de": "DRAGAN"
+  },
+  "gTrainers[TRAINER_SIDNEY_2_SINGLE].trainerName": {
+    "en": "SIDNEY",
+    "de": "ULRICH"
+  },
+  "gTrainers[TRAINER_PHOEBE_2_SINGLE].trainerName": {
+    "en": "PHOEBE",
+    "de": "ANTONIA"
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "src/battle_controller_player.c": {
+    "pwr_desc": {
+      "en": "PWR: ",
+      "de": "STÄ: "
+    },
+    "acc_desc": {
+      "en": "ACC: ",
+      "de": "GEN: "
+    }
+  },
+  "src/item_menu.c": {
+    "sMenuText_ByType": {
+      "en": "Type",
+      "de": "Typ"
+    },
+    "sMenuText_ByAmount": {
+      "en": "Amount",
+      "de": "Menge"
+    },
+    "sMenuText_ByNumber": {
+      "en": "Number",
+      "de": "Nummer"
+    },
+    "sText_NothingToSort": {
+      "en": "There's nothing to sort!",
+      "de": "Nichts zum Sortieren!",
+      "count": 2
+    },
+    "sText_SortItemsHow": {
+      "en": "Sort items how?",
+      "de": "Wie sortieren?"
+    },
+    "sText_Name": {
+      "en": "name",
+      "de": "Name"
+    },
+    "sText_Type": {
+      "en": "type",
+      "de": "Typ"
+    },
+    "sText_Amount": {
+      "en": "amount",
+      "de": "Menge"
+    },
+    "sText_ItemsSorted": {
+      "en": "Items sorted by {STR_VAR_1}!",
+      "de": "Nach {STR_VAR_1} sortiert!"
+    }
+  },
+  "src/strings.c": {
+    "gText_Var1IsSelected": {
+      "en": "{STR_VAR_1} is\\nselected.",
+      "de": "{STR_VAR_1}\\ngewählt."
+    },
+    "gText_MoveVar1Where": {
+      "en": "Move the\\n{STR_VAR_1}\\nwhere?",
+      "de": "Wohin mit\\n{STR_VAR_1}?"
+    },
+    "gText_DepositHowManyVar1": {
+      "en": "Deposit how many\\n{STR_VAR_1}(s)?",
+      "de": "{STR_VAR_1}\\nWie viele ablegen?"
+    },
+    "gText_TossHowManyVar1s": {
+      "en": "Toss out how many\\n{STR_VAR_1}(s)?",
+      "de": "{STR_VAR_1}\\nWie viele wegwerfen?"
+    },
+    "gText_PlayerUsedVar2_NoPause": {
+      "en": "{PLAYER} used the\\n{STR_VAR_2}.",
+      "de": "{PLAYER} setzt\\n{STR_VAR_2} ein."
+    },
+    "gText_AshQty": {
+      "en": "ASH QTY:\\n{STR_VAR_1}{PAUSE_UNTIL_PRESS}",
+      "de": "ASCHE:\\n{STR_VAR_1}{PAUSE_UNTIL_PRESS}"
+    },
+    "gText_Var1CertainlyHowMany2": {
+      "en": "{STR_VAR_1}? Certainly.\\nHow many would you like?",
+      "de": "{STR_VAR_1}? Gerne!\\nWie viele möchtest du?"
+    },
+    "gText_Moves": {
+      "en": "MOVES",
+      "de": "ATTACKEN"
+    },
+    "gText_PkmnRegainhedHealth": {
+      "en": "{STR_VAR_1} regained health.{PAUSE_UNTIL_PRESS}",
+      "de": "{STR_VAR_1} hat wieder KP erhalten.{PAUSE_UNTIL_PRESS}"
+    },
+    "gText_PkmnBaseVar2StatIncreased": {
+      "en": "{STR_VAR_1}'s base {STR_VAR_2}\\nstat was raised.{PAUSE_UNTIL_PRESS}",
+      "de": "Bei {STR_VAR_1} steigt der\\nBasiswert für {STR_VAR_2}.{PAUSE_UNTIL_PRESS}"
+    },
+    "gText_TeachWhichPokemon2": {
+      "en": "Teach which POKéMON?",
+      "de": "Welchem POKéMON beibringen?"
+    },
+    "gText_DoWhatWithPokemon": {
+      "en": "Do what with this {PKMN}?",
+      "de": "Was tun mit diesem {PKMN}?"
+    },
+    "gText_BoostPp": {
+      "en": "Boost PP of which move?",
+      "de": "AP welcher Att. heben?"
+    },
+    "gText_EggFromFortreeGym": {
+      "en": "A POKéMON EGG obtained\\namid the rustling leaves\\nof FORTREE GYM.",
+      "de": "Ein POKéMON-EI aus der\\nARENA von BAUMHAUSEN CITY,\\nwo die Blätter rascheln."
+    },
+    "gText_WithdrawHowManyItems": {
+      "en": "Withdraw how many\\n{STR_VAR_1}(s)?",
+      "de": "{STR_VAR_1}\\nWie viele nehmen?"
+    },
+    "gText_NoTrainersRegistered": {
+      "en": "No TRAINERS are registered.",
+      "de": "Kein TRAINER registriert."
+    },
+    "gText_CancelSelection": {
+      "en": "Cancel the selection?",
+      "de": "Auswahl abbrechen?"
+    },
+    "gText_MoveRelearnedPkmnDidNotLearnMove": {
+      "en": "{STR_VAR_1} did not learn the\\nmove {STR_VAR_2}.",
+      "de": "{STR_VAR_1} hat {STR_VAR_2}\\nnicht erlernt."
+    },
+    "gText_MoveRelearnerType": {
+      "en": "TYPE/",
+      "de": "TYP/"
+    },
+    "gMenuText_Move": {
+      "en": "MOVE",
+      "de": "BEWEGEN"
+    },
+    "gText_MoveItemWhere": {
+      "en": "Move {STR_VAR_2} to where?",
+      "de": "Wohin mit {STR_VAR_2}?"
+    },
+    "gText_XsYAnd": {
+      "en": "{STR_VAR_1}'s {STR_VAR_2} and\\n",
+      "de": "{STR_VAR_1}: {STR_VAR_2}\\n"
+    },
+    "gText_XsYWereSwapped": {
+      "en": "{STR_VAR_1}'s {STR_VAR_2} were swapped!{PAUSE_UNTIL_PRESS}",
+      "de": "{STR_VAR_1}: {STR_VAR_2}\\lDie Items wurden getauscht!{PAUSE_UNTIL_PRESS}"
+    },
+    "gText_Stats_Buttons": {
+      "en": "{A_BUTTON}TOGGLE   {DPAD_UPDOWN}MOVES",
+      "de": "{A_BUTTON}WERTE  {DPAD_UPDOWN}ATT."
+    },
+    "gText_Stats_Buttons_Decapped": {
+      "en": "{A_BUTTON}Toggle   {DPAD_UPDOWN}Moves",
+      "de": "{A_BUTTON}Werte  {DPAD_UPDOWN}Att."
+    },
+    "gText_Stats_HP": {
+      "en": "HP",
+      "de": "KP"
+    },
+    "gText_Stats_Attack": {
+      "en": "ATK",
+      "de": "ANG"
+    },
+    "gText_Stats_Defense": {
+      "en": "DEF",
+      "de": "VERT"
+    },
+    "gText_Stats_Speed": {
+      "en": "SPE",
+      "de": "INIT"
+    },
+    "gText_Stats_SpDefense": {
+      "en": "SP.D",
+      "de": "SP.V"
+    },
+    "gText_Stats_Move": {
+      "en": "MOVE",
+      "de": "ATT."
+    },
+    "gText_Stats_MoveEgg": {
+      "en": "EGG",
+      "de": "EI"
+    },
+    "gText_Stats_MoveLevel": {
+      "en": "LVL",
+      "de": "LV."
+    },
+    "gText_Stats_MoveTutor": {
+      "en": "TUTOR",
+      "de": "LEHR."
+    },
+    "gText_Stats_CatchRate": {
+      "en": "CATCH{0x5B}: ",
+      "de": "FANG{0x5B}: "
+    },
+    "gText_Stats_CatchRate_Number": {
+      "en": "CATCH RATE: ",
+      "de": "FANGRATE: "
+    },
+    "gText_Stats_CatchRate_Legend": {
+      "en": "LEGENDARY",
+      "de": "LEGENDÄR"
+    },
+    "gText_Stats_CatchRate_VeryHard": {
+      "en": "VERY HARD",
+      "de": "SEHR HART"
+    },
+    "gText_Stats_CatchRate_Difficult": {
+      "en": "DIFFICULT",
+      "de": "SCHWER"
+    },
+    "gText_Stats_CatchRate_Medium": {
+      "en": "MEDIUM",
+      "de": "MITTEL"
+    },
+    "gText_Stats_CatchRate_Relaxed": {
+      "en": "RELAXED",
+      "de": "MÄSSIG"
+    },
+    "gText_Stats_CatchRate_Easy": {
+      "en": "EASY",
+      "de": "LEICHT"
+    },
+    "gText_Stats_ExpYield": {
+      "en": "EXP YIELD: ",
+      "de": "E-PUNKTE: "
+    },
+    "gText_Stats_EggCycles": {
+      "en": "EGG CYCLES:",
+      "de": "EI-ZYKLEN:"
+    },
+    "gText_Stats_EggCycles_HatchSteps": {
+      "en": "HATCH STEPS:",
+      "de": "SCHRITTE:"
+    },
+    "gText_Stats_Growthrate": {
+      "en": "GROW: ",
+      "de": "KURVE: "
+    },
+    "gText_Stats_Friendship": {
+      "en": "FRIENDSHIP:",
+      "de": "ZUNEIGUNG:"
+    },
+    "gText_Stats_MEDIUM_FAST": {
+      "en": "MED. FAST",
+      "de": "M. SCHNELL"
+    },
+    "gText_Stats_ERRATIC": {
+      "en": "ERRATIC",
+      "de": "ERRATISCH"
+    },
+    "gText_Stats_FLUCTUATING": {
+      "en": "FLUCTUATING",
+      "de": "SCHWANKEND"
+    },
+    "gText_Stats_MEDIUM_SLOW": {
+      "en": "MED. SLOW",
+      "de": "M. LANGSAM"
+    },
+    "gText_Stats_FAST": {
+      "en": "FAST",
+      "de": "SCHNELL"
+    },
+    "gText_Stats_SLOW": {
+      "en": "SLOW",
+      "de": "LANGSAM"
+    },
+    "gText_Stats_eggGroup": {
+      "en": "EGG G1:",
+      "de": "EI-GR.:"
+    },
+    "gText_Stats_eggGroup_WATER_1": {
+      "en": "WATER {CIRCLE_1}",
+      "de": "WASSER {CIRCLE_1}"
+    },
+    "gText_Stats_eggGroup_BUG": {
+      "en": "BUG",
+      "de": "KÄFER"
+    },
+    "gText_Stats_eggGroup_FLYING": {
+      "en": "FLYING",
+      "de": "FLUG"
+    },
+    "gText_Stats_eggGroup_FIELD": {
+      "en": "FIELD",
+      "de": "FELD"
+    },
+    "gText_Stats_eggGroup_FAIRY": {
+      "en": "FAIRY",
+      "de": "FEE"
+    },
+    "gText_Stats_eggGroup_GRASS": {
+      "en": "GRASS",
+      "de": "PFLANZE"
+    },
+    "gText_Stats_eggGroup_HUMAN_LIKE": {
+      "en": "HUMANE",
+      "de": "HUMANOTYP"
+    },
+    "gText_Stats_eggGroup_WATER_3": {
+      "en": "WATER {CIRCLE_3}",
+      "de": "WASSER {CIRCLE_3}"
+    },
+    "gText_Stats_eggGroup_AMORPHOUS": {
+      "en": "AMORPHOUS",
+      "de": "AMORPH"
+    },
+    "gText_Stats_eggGroup_WATER_2": {
+      "en": "WATER {CIRCLE_2}",
+      "de": "WASSER {CIRCLE_2}"
+    },
+    "gText_Stats_eggGroup_DRAGON": {
+      "en": "DRAGON",
+      "de": "DRACHE"
+    },
+    "gText_Dex_SEEN": {
+      "en": "SEEN",
+      "de": "GESEHEN"
+    },
+    "gText_Dex_OWN": {
+      "en": "OWN",
+      "de": "GEF."
+    },
+    "gText_EVO_Buttons": {
+      "en": "{DPAD_UPDOWN}EVOs  {A_BUTTON}CHECK",
+      "de": "{DPAD_UPDOWN}ENTW.  {A_BUTTON}PRÜFEN"
+    },
+    "gText_EVO_Buttons_Decapped": {
+      "en": "{DPAD_UPDOWN}Evos  {A_BUTTON}Check",
+      "de": "{DPAD_UPDOWN}Entw.  {A_BUTTON}Prüfen"
+    },
+    "gText_EVO_Buttons_PE": {
+      "en": "{DPAD_UPDOWN}EVOs  {A_BUTTON}CHECK  {START_BUTTON}FORMs",
+      "de": "{DPAD_UPDOWN}ENTW. {A_BUTTON}PRÜFEN {START_BUTTON}FORMEN"
+    },
+    "gText_EVO_Buttons_Decapped_PE": {
+      "en": "{DPAD_UPDOWN}Evos  {A_BUTTON}Check  {START_BUTTON}Froms",
+      "de": "{DPAD_UPDOWN}Entw. {A_BUTTON}Prüfen {START_BUTTON}Formen"
+    },
+    "gText_EVO_PreEvo": {
+      "en": "{STR_VAR_1} evolves from {STR_VAR_2}",
+      "de": "{STR_VAR_1} entwickelt sich aus {STR_VAR_2}"
+    },
+    "gText_EVO_PreEvo_PE_Mega": {
+      "en": "{STR_VAR_1} mega evolves with {STR_VAR_2}",
+      "de": "{STR_VAR_1}: Mega mit {STR_VAR_2}"
+    },
+    "gText_EVO_FRIENDSHIP": {
+      "en": "LvlUp, high friendship",
+      "de": "Lv. höher, Zuneigung ab 220"
+    },
+    "gText_EVO_FRIENDSHIP_DAY": {
+      "en": "LvlUp, high friendship, day",
+      "de": "Lv.+, Zun. 220+, 12-23 Uhr"
+    },
+    "gText_EVO_FRIENDSHIP_NIGHT": {
+      "en": "Lvlup, high friendship, night",
+      "de": "Lv.+, Zun. 220+, 0-11 Uhr"
+    },
+    "gText_EVO_LEVEL": {
+      "en": "LvlUp to {STR_VAR_2}",
+      "de": "Ab Lv. {STR_VAR_2}"
+    },
+    "gText_EVO_TRADE": {
+      "en": "Trading",
+      "de": "Tausch"
+    },
+    "gText_EVO_TRADE_ITEM": {
+      "en": "Trading, holding {STR_VAR_2}",
+      "de": "Tausch mit {STR_VAR_2}"
+    },
+    "gText_EVO_ITEM": {
+      "en": "{STR_VAR_2} is used",
+      "de": "{STR_VAR_2} einsetzen"
+    },
+    "gText_EVO_LEVEL_ATK_GT_DEF": {
+      "en": "LvlUp to {STR_VAR_2}, Atk > Def",
+      "de": "Lv. {STR_VAR_2}, ANG > VERT"
+    },
+    "gText_EVO_LEVEL_ATK_EQ_DEF": {
+      "en": "LvlUp to {STR_VAR_2}, Atk = Def",
+      "de": "Lv. {STR_VAR_2}, ANG = VERT"
+    },
+    "gText_EVO_LEVEL_ATK_LT_DEF": {
+      "en": "LvlUp to {STR_VAR_2}, Atk < Def",
+      "de": "Lv. {STR_VAR_2}, ANG < VERT"
+    },
+    "gText_EVO_LEVEL_SILCOON": {
+      "en": "LvlUp to {STR_VAR_2}, Silcoon persona",
+      "de": "Lv. {STR_VAR_2}, je nach Persönlichkeit"
+    },
+    "gText_EVO_LEVEL_CASCOON": {
+      "en": "LvlUp to {STR_VAR_2}, Cascoon persona",
+      "de": "Lv. {STR_VAR_2}, je nach Persönlichkeit"
+    },
+    "gText_EVO_LEVEL_NINJASK": {
+      "en": "LvlUp to {STR_VAR_2}",
+      "de": "Ab Lv. {STR_VAR_2}"
+    },
+    "gText_EVO_LEVEL_SHEDINJA": {
+      "en": "LvlUp to {STR_VAR_2}, party<6, 1x POKéBALL",
+      "de": "Lv. {STR_VAR_2}, Platz im Team frei"
+    },
+    "gText_EVO_BEAUTY": {
+      "en": "LvlUp, high beauty",
+      "de": "Lv. höher, Schönheit ab 170"
+    },
+    "gText_EVO_LEVEL_FEMALE": {
+      "en": "LvlUp to {STR_VAR_2}, is female",
+      "de": "Ab Lv. {STR_VAR_2}, weiblich"
+    },
+    "gText_EVO_LEVEL_MALE": {
+      "en": "LvlUp to {STR_VAR_2}, is male",
+      "de": "Ab Lv. {STR_VAR_2}, männlich"
+    },
+    "gText_EVO_LEVEL_NIGHT": {
+      "en": "LvlUp to {STR_VAR_2}, night",
+      "de": "Ab Lv. {STR_VAR_2}, nachts"
+    },
+    "gText_EVO_LEVEL_DAY": {
+      "en": "LvlUp to {STR_VAR_2}, day",
+      "de": "Ab Lv. {STR_VAR_2}, tagsüber"
+    },
+    "gText_EVO_LEVEL_DUSK": {
+      "en": "LvlUp to {STR_VAR_2}, dusk (5-6PM)",
+      "de": "Ab Lv. {STR_VAR_2}, 17-18 Uhr"
+    },
+    "gText_EVO_ITEM_HOLD_DAY": {
+      "en": "LvlUp, holds {STR_VAR_2}, day",
+      "de": "Lv.+, {STR_VAR_2} tagsüber tragen"
+    },
+    "gText_EVO_ITEM_HOLD_NIGHT": {
+      "en": "LvlUp, holds {STR_VAR_2}, night",
+      "de": "Lv.+, {STR_VAR_2} nachts tragen"
+    },
+    "gText_EVO_MOVE": {
+      "en": "LvlUp, knows {STR_VAR_2}",
+      "de": "Lv.+, kennt {STR_VAR_2}"
+    },
+    "gText_EVO_MOVE_TYPE": {
+      "en": "LvlUp, knows {STR_VAR_2} move",
+      "de": "Lv.+, kennt {STR_VAR_2}-Attacke"
+    },
+    "gText_EVO_MAPSEC": {
+      "en": "LvlUp on {STR_VAR_2}",
+      "de": "Lv.+ in {STR_VAR_2}"
+    },
+    "gText_EVO_ITEM_MALE": {
+      "en": "{STR_VAR_2} used on male",
+      "de": "{STR_VAR_2} bei Männchen"
+    },
+    "gText_EVO_ITEM_FEMALE": {
+      "en": "{STR_VAR_2} used on female",
+      "de": "{STR_VAR_2} bei Weibchen"
+    },
+    "gText_EVO_LEVEL_RAIN": {
+      "en": "LvlUp to {STR_VAR_2} while raining",
+      "de": "Ab Lv. {STR_VAR_2} bei Regen"
+    },
+    "gText_EVO_SPECIFIC_MON_IN_PARTY": {
+      "en": "LvlUp with {STR_VAR_2} in party",
+      "de": "Lv.+ mit {STR_VAR_2} im Team"
+    },
+    "gText_EVO_LEVEL_DARK_TYPE_MON_IN_PARTY": {
+      "en": "LvlUp with dark type in party",
+      "de": "Lv.+ mit UNLICHT im Team"
+    },
+    "gText_EVO_TRADE_SPECIFIC_MON": {
+      "en": "Traded for {STR_VAR_2}",
+      "de": "Tausch gegen {STR_VAR_2}"
+    },
+    "gText_EVO_SPECIFIC_MAP": {
+      "en": "LvlUp on {STR_VAR_2}",
+      "de": "Lv.+ in {STR_VAR_2}"
+    },
+    "gText_EVO_UNKNOWN": {
+      "en": "Method unknown",
+      "de": "Methode unbekannt"
+    },
+    "gText_EVO_NONE": {
+      "en": "{STR_VAR_1} has no evolution.",
+      "de": "{STR_VAR_1} entwickelt sich nicht."
+    },
+    "gText_FORMS_Buttons_PE": {
+      "en": "{A_BUTTON}FORM MODE  {START_BUTTON}EVOs",
+      "de": "{A_BUTTON}FORMEN  {START_BUTTON}ENTW."
+    },
+    "gText_FORMS_Buttons_Decapped_PE": {
+      "en": "{START_BUTTON}Evos",
+      "de": "{START_BUTTON}Entw."
+    },
+    "gText_FORMS_Buttons_Submenu_PE": {
+      "en": "{DPAD_NONE}FORMs {A_BUTTON}CHECK {START_BUTTON}EVOs",
+      "de": "{DPAD_NONE}FORMEN {A_BUTTON}PRÜFEN {START_BUTTON}ENTW."
+    },
+    "gText_FORMS_Buttons_Submenu_Decapped_PE": {
+      "en": "{START_BUTTON}Evos",
+      "de": "{START_BUTTON}Entw."
+    },
+    "gText_FORMS_NONE": {
+      "en": "{STR_VAR_1} has no alternate forms.",
+      "de": "{STR_VAR_1} hat keine andere Form."
+    },
+    "gText_UnkHeight": {
+      "en": "{CLEAR_TO 0x0C}??'??”",
+      "de": "???,? m"
+    },
+    "gText_DecimalPoint": {
+      "en": ".",
+      "de": ","
+    },
+    "gText_KissPoster16BP": {
+      "en": "KISS POSTER{CLEAR_TO 0x5E}16BP",
+      "de": "KUSS-POSTER{CLEAR_TO 0x5E}16GP"
+    },
+    "gText_KissCushion32BP": {
+      "en": "KISS CUSHION{CLEAR_TO 0x5E}16BP",
+      "de": "KUSS-KISSEN{CLEAR_TO 0x5E}16GP"
+    },
+    "gText_SmoochumDoll32BP": {
+      "en": "SMOOCHUM DOLL{CLEAR_TO 0x5E}32BP",
+      "de": "KUSSILLA-PUPPE{CLEAR_TO 0x5E}32GP"
+    },
+    "gText_TogepiDoll48BP": {
+      "en": "TOGEPI DOLL{CLEAR_TO 0x5E}32BP",
+      "de": "TOGEPI-PUPPE{CLEAR_TO 0x5E}32GP"
+    },
+    "gText_MeowthDoll48BP": {
+      "en": "MEOWTH DOLL{CLEAR_TO 0x5E}32BP",
+      "de": "MAUZI-PUPPE{CLEAR_TO 0x5E}32GP"
+    },
+    "gText_ClefairyDoll48BP": {
+      "en": "CLEFAIRY DOLL{CLEAR_TO 0x5E}32BP",
+      "de": "PIEPI-PUPPE{CLEAR_TO 0x5E}32GP"
+    },
+    "gText_DittoDoll48BP": {
+      "en": "DITTO DOLL{CLEAR_TO 0x5E}32BP",
+      "de": "DITTO-PUPPE{CLEAR_TO 0x5E}32GP"
+    },
+    "gText_CyndaquilDoll80BP": {
+      "en": "CYNDAQUIL DOLL{CLEAR_TO 0x5E}40BP",
+      "de": "FEURIGEL-PUPPE{CLEAR_TO 0x5E}40GP"
+    },
+    "gText_ChikoritaDoll80BP": {
+      "en": "CHIKORITA DOLL{CLEAR_TO 0x5E}40BP",
+      "de": "ENDIVIE-PUPPE{CLEAR_TO 0x5E}40GP"
+    },
+    "gText_TotodileDoll80BP": {
+      "en": "TOTODILE DOLL{CLEAR_TO 0x5E}40BP",
+      "de": "KARNIMANIPUPPE{CLEAR_TO 0x5E}40GP"
+    },
+    "gText_LaprasDoll128BP": {
+      "en": "LAPRAS DOLL{CLEAR_TO 0x58}80BP",
+      "de": "LAPRAS-PUPPE{CLEAR_TO 0x58}80GP"
+    },
+    "gText_SnorlaxDoll128BP": {
+      "en": "SNORLAX DOLL{CLEAR_TO 0x58}80BP",
+      "de": "RELAXO-PUPPE{CLEAR_TO 0x58}80GP"
+    },
+    "gText_VenusaurDoll256BP": {
+      "en": "VENUSAUR DOLL{CLEAR_TO 0x58}100BP",
+      "de": "BISAFLOR-PUPPE{CLEAR_TO 0x58}100GP"
+    },
+    "gText_CharizardDoll256BP": {
+      "en": "CHARIZARD DOLL{CLEAR_TO 0x58}100BP",
+      "de": "GLURAK-PUPPE{CLEAR_TO 0x58}100GP"
+    },
+    "gText_BlastoiseDoll256BP": {
+      "en": "BLASTOISE DOLL{CLEAR_TO 0x58}100BP",
+      "de": "TURTOK-PUPPE{CLEAR_TO 0x58}100GP"
+    },
+    "gText_Protein1BP": {
+      "en": "PROTEIN{CLEAR_TO 0x64}1BP",
+      "de": "PROTEIN{CLEAR_TO 0x64}1GP"
+    },
+    "gText_Calcium1BP": {
+      "en": "CALCIUM{CLEAR_TO 0x64}1BP",
+      "de": "KALZIUM{CLEAR_TO 0x64}1GP"
+    },
+    "gText_Iron1BP": {
+      "en": "IRON{CLEAR_TO 0x64}1BP",
+      "de": "EISEN{CLEAR_TO 0x64}1GP"
+    },
+    "gText_Zinc1BP": {
+      "en": "ZINC{CLEAR_TO 0x64}1BP",
+      "de": "ZINK{CLEAR_TO 0x64}1GP"
+    },
+    "gText_Carbos1BP": {
+      "en": "CARBOS{CLEAR_TO 0x64}1BP",
+      "de": "CARBON{CLEAR_TO 0x64}1GP"
+    },
+    "gText_HpUp1BP": {
+      "en": "HP UP{CLEAR_TO 0x64}1BP",
+      "de": "KP-PLUS{CLEAR_TO 0x64}1GP"
+    },
+    "gText_RareCandy25BP": {
+      "en": "RARE CANDY{CLEAR_TO 0x5E}24BP",
+      "de": "SONDERBONBON{CLEAR_TO 0x5E}24GP"
+    },
+    "gText_Leftovers48BP": {
+      "en": "LEFTOVERS{CLEAR_TO 0x5E}48BP",
+      "de": "ÜBERRESTE{CLEAR_TO 0x5E}48GP"
+    },
+    "gText_WhiteHerb48BP": {
+      "en": "WHITE HERB{CLEAR_TO 0x5E}48BP",
+      "de": "SCHLOHKRAUT{CLEAR_TO 0x5E}48GP"
+    },
+    "gText_QuickClaw48BP": {
+      "en": "QUICK CLAW{CLEAR_TO 0x5E}48BP",
+      "de": "FLINKKLAUE{CLEAR_TO 0x5E}48GP"
+    },
+    "gText_MentalHerb48BP": {
+      "en": "MENTAL HERB{CLEAR_TO 0x5E}48BP",
+      "de": "MENTALKRAUT{CLEAR_TO 0x5E}48GP"
+    },
+    "gText_BrightPowder64BP": {
+      "en": "BRIGHTPOWDER{CLEAR_TO 0x5E}64BP",
+      "de": "BLENDPUDER{CLEAR_TO 0x5E}64GP"
+    },
+    "gText_ChoiceBand64BP": {
+      "en": "CHOICE BAND{CLEAR_TO 0x5E}64BP",
+      "de": "WAHLBAND{CLEAR_TO 0x5E}64GP"
+    },
+    "gText_KingsRock64BP": {
+      "en": "KING'S ROCK{CLEAR_TO 0x5E}64BP",
+      "de": "KING-STEIN{CLEAR_TO 0x5E}64GP"
+    },
+    "gText_FocusBand64BP": {
+      "en": "FOCUS BAND{CLEAR_TO 0x5E}64BP",
+      "de": "FOKUS-BAND{CLEAR_TO 0x5E}64GP"
+    },
+    "gText_ScopeLens64BP": {
+      "en": "SCOPE LENS{CLEAR_TO 0x5E}64BP",
+      "de": "SCOPE-LINSE{CLEAR_TO 0x5E}64GP"
+    },
+    "gText_MetalCoat64BP": {
+      "en": "METAL COAT{CLEAR_TO 0x5E}64BP",
+      "de": "METALLMANTEL{CLEAR_TO 0x5E}64GP"
+    },
+    "gText_Liechi48BP": {
+      "en": "LIECHI BERRY{CLEAR_TO 0x5E}48BP",
+      "de": "LYDZIBEERE{CLEAR_TO 0x5E}48GP"
+    },
+    "gText_Ganlon48BP": {
+      "en": "GANLON BERRY{CLEAR_TO 0x5E}48BP",
+      "de": "LINGANBEERE{CLEAR_TO 0x5E}48GP"
+    },
+    "gText_Salac48BP": {
+      "en": "SALAC BERRY{CLEAR_TO 0x5E}48BP",
+      "de": "SALKABEERE{CLEAR_TO 0x5E}48GP"
+    },
+    "gText_Petaya48BP": {
+      "en": "PETAYA BERRY{CLEAR_TO 0x5E}48BP",
+      "de": "TAHAYBEERE{CLEAR_TO 0x5E}48GP"
+    },
+    "gText_Apicot48BP": {
+      "en": "APICOT BERRY{CLEAR_TO 0x5E}48BP",
+      "de": "APIKOBEERE{CLEAR_TO 0x5E}48GP"
+    },
+    "gText_Pomeg3BP": {
+      "en": "POMEG BERRY{CLEAR_TO 0x5E}3BP",
+      "de": "GRANABEERE{CLEAR_TO 0x5E}3GP"
+    },
+    "gText_Kelpsy3BP": {
+      "en": "KELPSY BERRY{CLEAR_TO 0x5E}3BP",
+      "de": "SETANGBEERE{CLEAR_TO 0x5E}3GP"
+    },
+    "gText_Qualot3BP": {
+      "en": "QUALOT BERRY{CLEAR_TO 0x5E}3BP",
+      "de": "QUALOTBEERE{CLEAR_TO 0x5E}3GP"
+    },
+    "gText_Hondew3BP": {
+      "en": "HONDEW BERRY{CLEAR_TO 0x5E}3BP",
+      "de": "HONMELBEERE{CLEAR_TO 0x5E}3GP"
+    },
+    "gText_Grepa3BP": {
+      "en": "GREPA BERRY{CLEAR_TO 0x5E}3BP",
+      "de": "LABRUSBEERE{CLEAR_TO 0x5E}3GP"
+    },
+    "gText_Tamato3BP": {
+      "en": "TAMATO BERRY{CLEAR_TO 0x5E}3BP",
+      "de": "TAMOTBEERE{CLEAR_TO 0x5E}3GP"
+    },
+    "gText_Softboiled16BP": {
+      "en": "SOFTBOILED{CLEAR_TO 0x4E}16BP",
+      "de": "WEICHEI{CLEAR_TO 0x4E}16GP"
+    },
+    "gText_SeismicToss24BP": {
+      "en": "SEISMIC TOSS{CLEAR_TO 0x4E}24BP",
+      "de": "GEOWURF{CLEAR_TO 0x4E}24GP"
+    },
+    "gText_DreamEater24BP": {
+      "en": "DREAM EATER{CLEAR_TO 0x4E}24BP",
+      "de": "TRAUMFRESSER{CLEAR_TO 0x4E}24GP"
+    },
+    "gText_MegaPunch24BP": {
+      "en": "MEGA PUNCH{CLEAR_TO 0x4E}24BP",
+      "de": "MEGAHIEB{CLEAR_TO 0x4E}24GP"
+    },
+    "gText_MegaKick48BP": {
+      "en": "MEGA KICK{CLEAR_TO 0x4E}48BP",
+      "de": "MEGAKICK{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_BodySlam48BP": {
+      "en": "BODY SLAM{CLEAR_TO 0x4E}48BP",
+      "de": "BODYSLAM{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_RockSlide48BP": {
+      "en": "ROCK SLIDE{CLEAR_TO 0x4E}48BP",
+      "de": "STEINHAGEL{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_Counter48BP": {
+      "en": "COUNTER{CLEAR_TO 0x4E}48BP",
+      "de": "KONTER{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_ThunderWave48BP": {
+      "en": "THUNDER WAVE{CLEAR_TO 0x4E}48BP",
+      "de": "DONNERWELLE{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_SwordsDance48BP": {
+      "en": "SWORDS DANCE{CLEAR_TO 0x4E}48BP",
+      "de": "SCHWERTTANZ{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_DefenseCurl16BP": {
+      "en": "DEFENSE CURL{CLEAR_TO 0x4E}16BP",
+      "de": "EINIGLER{CLEAR_TO 0x4E}16GP"
+    },
+    "gText_Snore24BP": {
+      "en": "SNORE{CLEAR_TO 0x4E}24BP",
+      "de": "SCHNARCHER{CLEAR_TO 0x4E}24GP"
+    },
+    "gText_MudSlap24BP": {
+      "en": "MUD-SLAP{CLEAR_TO 0x4E}24BP",
+      "de": "LEHMSCHELLE{CLEAR_TO 0x4E}24GP"
+    },
+    "gText_Swift24BP": {
+      "en": "SWIFT{CLEAR_TO 0x4E}24BP",
+      "de": "STERNSCHAUER{CLEAR_TO 0x4E}24GP"
+    },
+    "gText_IcyWind24BP": {
+      "en": "ICY WIND{CLEAR_TO 0x4E}24BP",
+      "de": "EISSTURM{CLEAR_TO 0x4E}24GP"
+    },
+    "gText_Endure48BP": {
+      "en": "ENDURE{CLEAR_TO 0x4E}48BP",
+      "de": "AUSDAUER{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_PsychUp48BP": {
+      "en": "PSYCH UP{CLEAR_TO 0x4E}48BP",
+      "de": "PSYCHO-PLUS{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_IcePunch48BP": {
+      "en": "ICE PUNCH{CLEAR_TO 0x4E}48BP",
+      "de": "EISHIEB{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_ThunderPunch48BP": {
+      "en": "THUNDERPUNCH{CLEAR_TO 0x4E}48BP",
+      "de": "DONNERSCHLAG{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_FirePunch48BP": {
+      "en": "FIRE PUNCH{CLEAR_TO 0x4E}48BP",
+      "de": "FEUERSCHLAG{CLEAR_TO 0x4E}48GP"
+    },
+    "gText_PokenavAndBag": {
+      "en": "POKéNAV AND BAG",
+      "de": "POKéNAV UND BEUTEL"
+    },
+    "gText_Call2": {
+      "en": "CALL",
+      "de": "ANRUFEN"
+    },
+    "gText_UnusedExit": {
+      "en": "EXIT",
+      "de": "ZURÜCK"
+    },
+    "gText_CantCallOpponentHere": {
+      "en": "Can't call opponent here.",
+      "de": "Hier ist kein Anruf möglich."
+    }
+  },
+  "src/battle_message.c": {
+    "gText_PkmnIsEvolving": {
+      "en": "What?\\n{STR_VAR_1} is evolving!",
+      "de": "Hey?\\n{STR_VAR_1} entwickelt sich!"
+    },
+    "gText_CongratsPkmnEvolved": {
+      "en": "Congratulations! Your {STR_VAR_1}\\nevolved into {STR_VAR_2}!{WAIT_SE}\\p",
+      "de": "Glückwunsch! Dein {STR_VAR_1}\\nwurde zu {STR_VAR_2}!{WAIT_SE}\\p"
+    },
+    "gText_PkmnStoppedEvolving": {
+      "en": "Huh? {STR_VAR_1}\\nstopped evolving!\\p",
+      "de": "Hm? Die Entwicklung von\\n{STR_VAR_1} wurde abgebrochen!\\p"
+    }
+  },
+  "data/maps/Route124_DivingTreasureHuntersHouse/scripts.inc": {
+    "Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard": {
+      "en": "{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\\n{CLEAR_TO 0x0f}RED SHARD{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7b}FIRE STONE{CLEAR_TO 0xc8}\\p{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\\n{CLEAR_TO 0x06}YELLOW SHARD{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x73}THUNDERSTONE{CLEAR_TO 0xc8}\\p{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\\n{CLEAR_TO 0x0c}BLUE SHARD{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x79}WATER STONE{CLEAR_TO 0xc8}\\p{CLEAR_TO 0x0a}Wanted item{CLEAR_TO 0x7c}Trade item\\n{CLEAR_TO 0x08}GREEN SHARD{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x7b}LEAF STONE",
+      "de": "{CLEAR_TO 0x03}Gesuchtes Item{CLEAR_TO 0x6a}Item zum Tausch\\n{CLEAR_TO 0x0b}PURPURSTÜCK{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x76}FEUERSTEIN{CLEAR_TO 0xc8}\\p{CLEAR_TO 0x03}Gesuchtes Item{CLEAR_TO 0x6a}Item zum Tausch\\n{CLEAR_TO 0x11}GELBSTÜCK{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x73}DONNERSTEIN{CLEAR_TO 0xc8}\\p{CLEAR_TO 0x03}Gesuchtes Item{CLEAR_TO 0x6a}Item zum Tausch\\n{CLEAR_TO 0x0b}INDIGOSTÜCK{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x73}WASSERSTEIN{CLEAR_TO 0xc8}\\p{CLEAR_TO 0x03}Gesuchtes Item{CLEAR_TO 0x6a}Item zum Tausch\\n{CLEAR_TO 0x11}GRÜNSTÜCK{CLEAR_TO 0x59}{LEFT_ARROW}{RIGHT_ARROW}{CLEAR_TO 0x76}BLATTSTEIN"
+    }
+  }
+}

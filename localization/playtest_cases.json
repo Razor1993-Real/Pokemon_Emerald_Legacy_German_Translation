@@ -1,0 +1,9 @@
+{
+  "front-badges": "gym1|rounds172|checkpoint1|gym2|rounds172|checkpoint2|gym3|rounds172|checkpoint3|gym4|rounds172|checkpoint4|gym5|rounds172|checkpoint5|gym6|rounds172|checkpoint6|gym7|rounds172|checkpoint7|gym8|rounds172|checkpoint8|s55 d2 12 d2 12 d2 14 a150|b120 b50|gate|a35*9|a35*8|u280 210|u128 20|checkpoint10",
+  "front-badges:league": "resume10|rounds210|r12 14 u61 12 l12 15 u60 250|u330 230|u130 20|checkpoint21|rounds210|r12 14 u61 12 l12 15 u60 250|u330 230|u130 20|checkpoint22|rounds210|r12 14 u61 12 l12 15 u60 250|u330 230|u130 20|checkpoint23|rounds210|r12 14 u61 12 l12 15 u60 250|u330 230|u130 20|checkpoint24|u130 185|rounds240|checkpoint25|a35*25|a35*25|a35*25|a35*25|a35*25|a35*25|a35*25|a35*25|export|checkpoint26|2600|2600|2600|2600|2600|checkpoint27",
+  "postgame": "39 a40*9 80|a200|r44 15 u25 240|a45*8|a45*9|a45*10|a45*9|a45*10|a45*14|a45*12|a45*10",
+  "front-link1": "u17 15 s48|d2 14 d2 14 d2 14 d2 14 a100|480|export",
+  "front-link2": "u17 15 s48|d2 14 d2 14 d2 14 d2 14 a100|480|export",
+  "trade": "--39 aa40*9 --80|aa180|uu15 --20 aa120|aa45*5|aa45*5|aa45*5|aa45*7|aa45*7|lr29 --16 uu46 --30|aa90|lr29 --16 uu46 --30|aa90|lr12 --16 dd29 --25|rl16 --140|rl20 --120|aa80 --300|rr3 --18 aa45|dd3 --16 aa95|aa120|aa45*15|aa45*20|aa45*20|aa45*20|--280",
+  "versus": "--39 aa40*9 --80|aa180|uu15 --20 aa120|aa45*2|dd3 --16 aa95|aa45*2|aa45*10|aa45*8|aa45*8|--90 lr45 --12 uu48 --50|aa90|lr48 --105|aa45*15|aa45*8|aa45*6|--260|aa45*5|--490|bb45*3|bb30*10|rr3 --22 dd3 --22 aa90|aa45*5|aa45*14"
+}

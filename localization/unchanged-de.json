@@ -1,0 +1,4955 @@
+{
+  "data/maps/FallarborTown/scripts.inc": {
+    "FallarborTown_Text_Azurill": [
+      "AZURILL: Rooreelooo.$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/FortreeCity_House4/scripts.inc": {
+    "FortreeCity_House4_Text_Wingull": [
+      "WINGULL: Pihyoh!$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/LilycoveCity_DepartmentStore_1F/scripts.inc": {
+    "LilycoveCity_DepartmentStore_1F_Text_Azumarill": [
+      "AZUMARILL: Maririroo!$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/LilycoveCity_House1/scripts.inc": {
+    "LilycoveCity_House1_Text_Kecleon": [
+      "KECLEON: Ruroro?$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/LittlerootTown_BrendansHouse_1F/scripts.inc": {
+    "PlayersHouse_1F_Text_Vigoroth1": [
+      "Fugiiiiih!$",
+      "Ruf oder Laut"
+    ],
+    "PlayersHouse_1F_Text_Vigoroth2": [
+      "Huggoh, uggo uggo…$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/MtChimney/scripts.inc": {
+    "MtChimney_Text_Bushaa": [
+      "Bushaa!$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/PacifidlogTown_House2/scripts.inc": {
+    "PacifidlogTown_House2_Text_Rurii": [
+      "AZURILL: Rurii.$",
+      "Ruf oder Laut"
+    ],
+    "PacifidlogTown_House2_Text_Rururi": [
+      "AZURILL: Rururi!$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/Route110/scripts.inc": {
+    "Route110_Text_Route103Sign": [
+      "ROUTE 110\\n{LEFT_ARROW} ROUTE 103$",
+      "Wegweiser"
+    ]
+  },
+  "data/maps/Route111/scripts.inc": {
+    "Route111_Text_RouteSign112": [
+      "ROUTE 111\\n{LEFT_ARROW} ROUTE 112$",
+      "Wegweiser"
+    ],
+    "Route111_Text_RouteSign113": [
+      "ROUTE 111\\n{LEFT_ARROW} ROUTE 113$",
+      "Wegweiser"
+    ]
+  },
+  "data/maps/Route113/scripts.inc": {
+    "Route113_Text_RouteSign111": [
+      "ROUTE 113\\n{RIGHT_ARROW} ROUTE 111$",
+      "Wegweiser"
+    ]
+  },
+  "data/maps/Route114/scripts.inc": {
+    "Route114_Text_Poochyena": [
+      "Bow! Bowwow!$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/Route118/scripts.inc": {
+    "Route118_Text_RouteSign119": [
+      "ROUTE 118\\n{UP_ARROW} ROUTE 119$",
+      "Wegweiser"
+    ]
+  },
+  "data/maps/Route119_House/scripts.inc": {
+    "Route119_House_Text_Wingull": [
+      "WINGULL: Pihyoh!$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/Route120/scripts.inc": {
+    "Route120_Text_RouteSign121": [
+      "{RIGHT_ARROW} ROUTE 121\\n{LEFT_ARROW} ROUTE 120$",
+      "Wegweiser"
+    ]
+  },
+  "data/maps/Route123/scripts.inc": {
+    "Route123_Text_RouteSign": [
+      "{RIGHT_ARROW} ROUTE 123\\n{LEFT_ARROW} ROUTE 118$",
+      "Wegweiser"
+    ]
+  },
+  "data/maps/RustboroCity_House3/scripts.inc": {
+    "RustboroCity_House3_Text_Pekachu": [
+      "PEKACHU: Peka!$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/SeafloorCavern_Room3/scripts.inc": {
+    "SeafloorCavern_Room3_Text_Grunt5Defeat": [
+      "Gwah!$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/SlateportCity_PokemonFanClub/scripts.inc": {
+    "SlateportCity_PokemonFanClub_Text_Azumarill": [
+      "AZUMARILL: Marimari?$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/SootopolisCity_House1/scripts.inc": {
+    "SootopolisCity_House1_Text_Kecleon": [
+      "KECLEON: Puu puhyaah.$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/SootopolisCity_House4/scripts.inc": {
+    "SootopolisCity_House4_Text_Azumarill": [
+      "AZUMARILL: Marurii.$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/maps/SootopolisCity_MysteryEventsHouse_1F/scripts.inc": {
+    "SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Tie": [
+      "{STR_VAR_1}$",
+      "Dynamische Ausgabe"
+    ],
+    "SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Won": [
+      "{STR_VAR_1}$",
+      "Dynamische Ausgabe"
+    ],
+    "SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Lost": [
+      "{STR_VAR_1}$",
+      "Dynamische Ausgabe"
+    ]
+  },
+  "data/maps/VerdanturfTown_FriendshipRatersHouse/scripts.inc": {
+    "VerdanturfTown_FriendshipRatersHouse_Text_Pikachu": [
+      "PIKACHU: Pika pika!$",
+      "Ruf oder Laut"
+    ]
+  },
+  "data/text/frontier_brain.inc": {
+    "gText_LucyWonGold": [
+      "Hah!$",
+      "Ausruf"
+    ]
+  },
+  "src/data/battle_frontier/battle_frontier_trainers.h": {
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_TINA].trainerName": [
+      "TINA",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_JULIAN].trainerName": [
+      "JULIAN",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_AMANDA].trainerName": [
+      "AMANDA",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_OLIVER].trainerName": [
+      "OLIVER",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_ANTON].trainerName": [
+      "ANTON",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_ARNIE].trainerName": [
+      "ARNIE",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_ELLEN].trainerName": [
+      "ELLEN",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_JOEL].trainerName": [
+      "JOEL",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_KENDRA].trainerName": [
+      "KENDRA",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_MOLLY].trainerName": [
+      "MOLLY",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_GABRIEL].trainerName": [
+      "GABRIEL",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_ARNOLD].trainerName": [
+      "ARNOLD",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_RUTH].trainerName": [
+      "RUTH",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_GAVIN].trainerName": [
+      "GAVIN",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_MIRIAM].trainerName": [
+      "MIRIAM",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_DARIO].trainerName": [
+      "DARIO",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_SAMIR].trainerName": [
+      "SAMIR",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_GLORIA].trainerName": [
+      "GLORIA",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_THEO].trainerName": [
+      "THEO",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_DIRK].trainerName": [
+      "DIRK",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_OMAR].trainerName": [
+      "OMAR",
+      "Eigenname"
+    ],
+    "gBattleFrontierTrainers[FRONTIER_TRAINER_PETER].trainerName": [
+      "PETER",
+      "Eigenname"
+    ]
+  },
+  "src/data/battle_frontier/battle_tent.h": {
+    "gVerdanturfBattleTentTrainers[VERDANTURF_TENT_TRAINER_LAILA].trainerName": [
+      "LAILA",
+      "Eigenname"
+    ]
+  },
+  "src/data/region_map/region_map_sections.json": {
+    "MAPSEC_ROUTE_101": [
+      "ROUTE 101",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_102": [
+      "ROUTE 102",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_103": [
+      "ROUTE 103",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_104": [
+      "ROUTE 104",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_105": [
+      "ROUTE 105",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_106": [
+      "ROUTE 106",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_107": [
+      "ROUTE 107",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_108": [
+      "ROUTE 108",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_109": [
+      "ROUTE 109",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_110": [
+      "ROUTE 110",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_111": [
+      "ROUTE 111",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_112": [
+      "ROUTE 112",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_113": [
+      "ROUTE 113",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_114": [
+      "ROUTE 114",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_115": [
+      "ROUTE 115",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_116": [
+      "ROUTE 116",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_117": [
+      "ROUTE 117",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_118": [
+      "ROUTE 118",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_119": [
+      "ROUTE 119",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_120": [
+      "ROUTE 120",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_121": [
+      "ROUTE 121",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_122": [
+      "ROUTE 122",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_123": [
+      "ROUTE 123",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_124": [
+      "ROUTE 124",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_125": [
+      "ROUTE 125",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_126": [
+      "ROUTE 126",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_127": [
+      "ROUTE 127",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_128": [
+      "ROUTE 128",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_129": [
+      "ROUTE 129",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_130": [
+      "ROUTE 130",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_131": [
+      "ROUTE 131",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_132": [
+      "ROUTE 132",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_133": [
+      "ROUTE 133",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_134": [
+      "ROUTE 134",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_DYNAMIC": [
+      "",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_INDIGO_PLATEAU": [
+      "INDIGO PLATEAU",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_4_POKECENTER": [
+      "ROUTE 4",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_10_POKECENTER": [
+      "ROUTE 10",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_1": [
+      "ROUTE 1",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_2": [
+      "ROUTE 2",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_3": [
+      "ROUTE 3",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_4": [
+      "ROUTE 4",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_5": [
+      "ROUTE 5",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_6": [
+      "ROUTE 6",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_7": [
+      "ROUTE 7",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_8": [
+      "ROUTE 8",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_9": [
+      "ROUTE 9",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_10": [
+      "ROUTE 10",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_11": [
+      "ROUTE 11",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_12": [
+      "ROUTE 12",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_13": [
+      "ROUTE 13",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_14": [
+      "ROUTE 14",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_15": [
+      "ROUTE 15",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_16": [
+      "ROUTE 16",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_17": [
+      "ROUTE 17",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_18": [
+      "ROUTE 18",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_19": [
+      "ROUTE 19",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_20": [
+      "ROUTE 20",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_21": [
+      "ROUTE 21",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_22": [
+      "ROUTE 22",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_23": [
+      "ROUTE 23",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_24": [
+      "ROUTE 24",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_ROUTE_25": [
+      "ROUTE 25",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "MAPSEC_SILPH_CO": [
+      "SILPH CO.",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ]
+  },
+  "src/match_call.c": {
+    "sText_PokenavCallEllipsis": [
+      "………………\\p",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ]
+  },
+  "src/pokenav_conditions_search_results.c": {
+    "sText_MaleSymbol": [
+      "{COLOR_HIGHLIGHT_SHADOW}{LIGHT_RED}{WHITE}{GREEN}♂{COLOR_HIGHLIGHT_SHADOW}{DARK_GRAY}{WHITE}{LIGHT_GRAY}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "sText_FemaleSymbol": [
+      "{COLOR_HIGHLIGHT_SHADOW}{LIGHT_GREEN}{WHITE}{BLUE}♀{COLOR_HIGHLIGHT_SHADOW}{DARK_GRAY}{WHITE}{LIGHT_GRAY}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "sText_NoGenderSymbol": [
+      "{UNK_SPACER}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ]
+  },
+  "src/pokenav_match_call_gfx.c": {
+    "sText_CallingDots": [
+      "·{PAUSE 4}·{PAUSE 4}·{PAUSE 4}·{PAUSE 4}·\\p",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ]
+  },
+  "src/pokenav_ribbons_list.c": {
+    "sText_MaleSymbol": [
+      "{COLOR_HIGHLIGHT_SHADOW}{LIGHT_RED}{WHITE}{GREEN}♂{COLOR_HIGHLIGHT_SHADOW}{DARK_GRAY}{WHITE}{LIGHT_GRAY}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "sText_FemaleSymbol": [
+      "{COLOR_HIGHLIGHT_SHADOW}{LIGHT_GREEN}{WHITE}{BLUE}♀{COLOR_HIGHLIGHT_SHADOW}{DARK_GRAY}{WHITE}{LIGHT_GRAY}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "sText_NoGenderSymbol": [
+      "{UNK_SPACER}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ]
+  },
+  "src/pokenav_ribbons_summary.c": {
+    "sMaleIconString": [
+      "{COLOR_HIGHLIGHT_SHADOW}{LIGHT_RED}{WHITE}{GREEN}♂{COLOR_HIGHLIGHT_SHADOW}{DARK_GRAY}{WHITE}{LIGHT_GRAY}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "sFemaleIconString": [
+      "{COLOR_HIGHLIGHT_SHADOW}{LIGHT_GREEN}{WHITE}{BLUE}♀{COLOR_HIGHLIGHT_SHADOW}{DARK_GRAY}{WHITE}{LIGHT_GRAY}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "sGenderlessIconString": [
+      "{UNK_SPACER}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ]
+  },
+  "src/strings.c": {
+    "gText_MenuOptionPokenav": [
+      "POKéNAV",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "gText_Detail": [
+      "DETAIL",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "gText_Pokenav_ClearButtonList": [
+      "{CLEAR 0x80}",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "gText_MenuPokenav": [
+      "POKéNAV",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "gText_ScottMatchCallName": [
+      "SCOTT",
+      "PokéNav – Eigenname, Route, Symbol oder Steuerzeichen"
+    ],
+    "gText_Interview": [
+      "Interview",
+      "Deutsches Wort, Anzeige oder Leertext"
+    ],
+    "gText_Stats_ContestHeart": [
+      "H",
+      "Deutsches Wort, Anzeige oder Leertext"
+    ],
+    "gText_Item": [
+      "ITEM",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "gText_ItemsPocket": [
+      "ITEMS",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "gText_NumberItem_TMBerry": [
+      "{NO}{STR_VAR_1}{CLEAR 0x07}{STR_VAR_2}",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "gText_NumberItem_HM": [
+      "{CLEAR_TO 0x11}{STR_VAR_1}{CLEAR 0x05}{STR_VAR_2}",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "gText_NumPokeblocks": [
+      "{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "gText_Pokedex": [
+      "POKéDEX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_EmptyPokedexInfo1": [
+      "",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_EmptyPokedexInfo2": [
+      "",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexSearchAlphaABC": [
+      "ABC",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexSearchAlphaDEF": [
+      "DEF",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexSearchAlphaGHI": [
+      "GHI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexSearchAlphaJKL": [
+      "JKL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexSearchAlphaMNO": [
+      "MNO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexSearchAlphaPQR": [
+      "PQR",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexSearchAlphaSTU": [
+      "STU",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexSearchAlphaVWX": [
+      "VWX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexSearchAlphaYZ": [
+      "YZ",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexEmptyString": [
+      "",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_MenuOptionPokedex": [
+      "POKéDEX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_TrainerCardPokedex": [
+      "POKéDEX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_ContinueMenuPokedex": [
+      "POKéDEX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_MenuPokedex": [
+      "POKéDEX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DexHoenn": [
+      "HOENN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_DiplomaEmpty": [
+      "{COLOR RED}{SHADOW LIGHT_RED}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_SavingPokedex": [
+      "POKéDEX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_SpAttack": [
+      "SP.A",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_EV_Plus1": [
+      "{UP_ARROW_2}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_EV_Plus2": [
+      "{UP_ARROW_2}{UP_ARROW_2}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_EV_Plus3": [
+      "{UP_ARROW_2}{UP_ARROW_2}{UP_ARROW_2}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_EvStr1Str2": [
+      "{STR_VAR_1}{STR_VAR_2}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_MoveSelectedMax": [
+      "{STR_VAR_1} / {STR_VAR_2}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Gender_0": [
+      "♂",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Gender_12_5": [
+      "♀ 1/7 ♂",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Gender_25": [
+      "♀ 1/3 ♂",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Gender_50": [
+      "♀ 1/1 ♂",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Gender_75": [
+      "♀ 3/1 ♂",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Gender_87_5": [
+      "♀ 7/1 ♂",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Gender_100": [
+      "♀",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_EggCycles_VeryFast": [
+      "{EMOJI_BOLT}{EMOJI_DIZZYEGG}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_EggCycles_Fast": [
+      "{EMOJI_DIZZYEGG}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_EggCycles_Normal": [
+      "{EMOJI_DIZZYEGG}{EMOJI_DIZZYEGG}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_EggCycles_Slow": [
+      "{EMOJI_DIZZYEGG}{EMOJI_DIZZYEGG}{EMOJI_DIZZYEGG}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Friendship_BigAnger": [
+      "{EMOJI_BIGANGER}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Friendship_Neutral": [
+      "{EMOJI_NEUTRAL}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Friendship_Happy": [
+      "{EMOJI_HAPPY}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Friendship_BigSmile": [
+      "{EMOJI_BIGSMILE}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_Minus": [
+      "-",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_eggGroup_Groups": [
+      "{STR_VAR_1}/{STR_VAR_2}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_eggGroup_MONSTER": [
+      "MONSTER",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_eggGroup_MINERAL": [
+      "MINERAL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_eggGroup_DITTO": [
+      "DITTO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Stats_eggGroup_UNDISCOVERED": [
+      "---",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gText_Pokemon": [
+      "POKéMON",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gText_EmptyPkmnCategory": [
+      "                       POKéMON",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gText_Pokemon4": [
+      "POKéMON",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gText_MenuOptionPokemon": [
+      "POKéMON",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gText_Pokemon2": [
+      "POKéMON",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gText_MenuPokemon": [
+      "POKéMON",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gText_ExpandedPlaceholder_Empty": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ExpandedPlaceholder_Kun": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ExpandedPlaceholder_Chan": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ExpandedPlaceholder_Aqua": [
+      "AQUA",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ExpandedPlaceholder_Magma": [
+      "MAGMA",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ExpandedPlaceholder_Kyogre": [
+      "KYOGRE",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ExpandedPlaceholder_Groudon": [
+      "GROUDON",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Start": [
+      "START",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Select": [
+      "SELECT",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_DefaultNameSara": [
+      "SARA",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_SelectorArrow": [
+      "▶",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_EmptySpace": [
+      " ",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_LegacyHardcore": [
+      "LEGACY HARDCORE",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_EmptyString2": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ThreeMarks": [
+      "???",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_FiveMarks": [
+      "?????",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Slash": [
+      "/",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_OneDash": [
+      "-",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_TwoDashes": [
+      "--",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ThreeDashes": [
+      "---",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_MaleSymbol": [
+      "♂",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_FemaleSymbol": [
+      "♀",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_LevelSymbol": [
+      "{LV}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_NumberClear01": [
+      "{NO}{CLEAR 0x01}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_PlusSymbol": [
+      "+",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_RightArrow": [
+      "{RIGHT_ARROW}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_IDNumber2": [
+      "{ID}{NO}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Space": [
+      " ",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_SelectorArrow2": [
+      "▶",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_xVar1": [
+      "×{STR_VAR_1}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_NumberVar1Var2": [
+      "{NO}{STR_VAR_1} {STR_VAR_2}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Bitter": [
+      "BITTER",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_LvVar1": [
+      "{LV}{STR_VAR_1}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_PokedollarVar1": [
+      "¥{STR_VAR_1}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_PauseUntilPress": [
+      "{PAUSE_UNTIL_PRESS}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_EmptyString8": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Status": [
+      "STATUS",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_EmptyString5": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Info": [
+      "INFO",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Var3Var1SlashVar2": [
+      "{STR_VAR_3}{STR_VAR_1}/{STR_VAR_2}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Color161Shadow161": [
+      "{COLOR 161}{SHADOW 161}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Poster": [
+      "POSTER",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Gold": [
+      "GOLD",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Info2": [
+      "INFO",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Information": [
+      "INFORMATION",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Par": [
+      "PAR",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Hardcore": [
+      "HARDCORE",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Info4": [
+      "INFO",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Wheelies": [
+      "WHEELIES",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Normal": [
+      "NORMAL",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Super": [
+      "SUPER",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Hyper": [
+      "HYPER",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Master": [
+      "MASTER",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Multi": [
+      "MULTI",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_MultiLink": [
+      "MULTI-LINK",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Blank": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_EmptyLinkService": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_MultiLink2": [
+      "MULTI-LINK",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Dot": [
+      ".",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_FourEllipsesExclamation": [
+      "… … … … !",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gPCText_Info": [
+      "INFO",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gPCText_Pokecenter": [
+      "POKéCENTER",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gText_PokemonMaleLv": [
+      "{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_RED WHITE GREEN}♂{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/{LV}{DYNAMIC 1}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_PokemonFemaleLv": [
+      "{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_GREEN WHITE BLUE}♀{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/{LV}{DYNAMIC 1}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_PokemonNoGenderLv": [
+      "{DYNAMIC 0}/{LV}{DYNAMIC 1}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_PokemonMaleLv2": [
+      "{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_RED WHITE GREEN}♂{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/{LV}{DYNAMIC 1}{DYNAMIC 2}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_PokemonFemaleLv2": [
+      "{DYNAMIC 0}{COLOR_HIGHLIGHT_SHADOW LIGHT_GREEN WHITE BLUE}♀{COLOR_HIGHLIGHT_SHADOW DARK_GRAY WHITE LIGHT_GRAY}/{LV}{DYNAMIC 1}{DYNAMIC 2}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_PokemonNoGenderLv2": [
+      "{DYNAMIC 0}/{LV}{DYNAMIC 1}{DYNAMIC 2}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Lady": [
+      "Lady",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Coolness": [
+      "Coolness ",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Roulette": [
+      "ROULETTE",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Bitter2": [
+      "bitter",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_QuestionMark": [
+      "?",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Marco": [
+      "MARCO",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_PokeDollar": [
+      "¥",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_EmptyString6": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Colon2": [
+      ":",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_FacilityMulti": [
+      "{STR_VAR_1} MULTI",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_FacilityLink": [
+      "{STR_VAR_1} LINK",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Facility": [
+      "{STR_VAR_1}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ColorLightShadowDarkGray": [
+      "{COLOR LIGHT_GRAY}{SHADOW DARK_GRAY}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ColorBlue": [
+      "{COLOR BLUE}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ColorTransparent": [
+      "{HIGHLIGHT TRANSPARENT}{COLOR TRANSPARENT}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_CDot": [
+      "C.",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_BDot": [
+      "B.",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ColorDarkGray": [
+      "{COLOR DARK_GRAY}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ColorDynamic6WhiteDynamic5": [
+      "{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR6 WHITE DYNAMIC_COLOR5}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_HealthboxNickname": [
+      "{HIGHLIGHT DARK_GRAY}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_EmptySpace2": [
+      " ",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_HealthboxGender_Male": [
+      "{COLOR DYNAMIC_COLOR2}♂",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_HealthboxGender_Female": [
+      "{COLOR DYNAMIC_COLOR1}♀",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_HealthboxGender_None": [
+      "{COLOR DYNAMIC_COLOR2}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_1DotBlueF700": [
+      "1. {COLOR BLUE}{SHADOW LIGHT_BLUE}{DYNAMIC 0}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_1DotF700": [
+      "1. {DYNAMIC 0}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_StrVar1": [
+      "{STR_VAR_1}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_EmptyString7": [
+      "",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_10P30P50P50P": [
+      "{CLEAR_TO 0x03}10P{CLEAR_TO 0x2B}30P{CLEAR_TO 0x53}50P{CLEAR_TO 0x77}{EMOJI_MINUS}50P",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_1Colon": [
+      "1:",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_2Colon": [
+      "2:",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_3Colon": [
+      "3:",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_4Colon": [
+      "4:",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_5Colon": [
+      "5:",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_3Dashes": [
+      "---",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_123Dot": [
+      [
+        "1.",
+        "2.",
+        "3."
+      ],
+      "Nummerierung"
+    ],
+    "gText_SelectorArrow3": [
+      "▶",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_SoundMono": [
+      "{COLOR GREEN}{SHADOW LIGHT_GREEN}MONO",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_SoundStereo": [
+      "{COLOR GREEN}{SHADOW LIGHT_GREEN}STEREO",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_FrameTypeNumber": [
+      "{COLOR GREEN}{SHADOW LIGHT_GREEN}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ButtonTypeNormal": [
+      "{COLOR GREEN}{SHADOW LIGHT_GREEN}NORMAL",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ButtonTypeLEqualsA": [
+      "{COLOR GREEN}{SHADOW LIGHT_GREEN}L=A",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_BronzeCard": [
+      "BRONZE",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_GoldCard": [
+      "GOLD",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Colon3": [
+      ":",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_MenuPlayer": [
+      "{PLAYER}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Hoenn": [
+      "HOENN",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gEasyChatGroupName_Pokemon": [
+      "POKéMON",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gEasyChatGroupName_Trainer": [
+      "TRAINER",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gEasyChatGroupName_Status": [
+      "STATUS",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gEasyChatGroupName_Hobbies": [
+      "HOBBIES",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_ThreeQuestionMarks": [
+      "???",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Plus": [
+      "{PLUS}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Dash": [
+      "-",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_QuizLady_Lady": [
+      "Lady",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_4Spaces": [
+      "    ",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_NewLine2": [
+      "\\n",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Lv": [
+      "{LV}",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_Quiz": [
+      "QUIZ",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ],
+    "gText_EVO_Name": [
+      "{STR_VAR_3}:",
+      "Eigenname, Steuerzeichen, Menüsymbol oder unveränderte Bezeichnung"
+    ]
+  },
+  "data/text/contest_painting.inc": {
+    "gContestLink": [
+      "LINK$",
+      "Unveränderte Anzeige oder Leertext"
+    ]
+  },
+  "data/text/contest_strings.inc": {
+    "gText_EmptyContestString": [
+      "$",
+      "Unveränderte Anzeige oder Leertext"
+    ],
+    "gText_3QuestionMarks": [
+      "???$",
+      "Unveränderte Anzeige oder Leertext"
+    ]
+  },
+  "src/data/contest_opponents.h": {
+    "gContestOpponents[CONTEST_OPPONENT_JIMMY].trainerName": [
+      "JIMMY",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gContestOpponents[CONTEST_OPPONENT_ALEC].trainerName": [
+      "ALEC",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gContestOpponents[CONTEST_OPPONENT_MORRIS].nickname": [
+      "MAHITA",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gContestOpponents[CONTEST_OPPONENT_MELANIE].trainerName": [
+      "MELANIE",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gContestOpponents[CONTEST_OPPONENT_KARINA].trainerName": [
+      "KARINA",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gContestOpponents[CONTEST_OPPONENT_BOBBY].trainerName": [
+      "BOBBY",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gContestOpponents[CONTEST_OPPONENT_ARIANA].trainerName": [
+      "ARIANA",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ],
+    "gContestOpponents[CONTEST_OPPONENT_ROSA].trainerName": [
+      "ROSA",
+      "Eigenname oder unveränderte deutsche Schreibweise"
+    ]
+  },
+  "data/scripts/lilycove_lady.inc": {
+    "LilycoveCity_PokemonCenter_1F_Text_WaitForAnswer": [
+      "… … … … … …\\n… … … … … …$",
+      "Ruf oder Pause"
+    ],
+    "LilycoveCity_PokemonCenter_1F_Text_Kecleon": [
+      "{STR_VAR_1}: Igigigiiih!$",
+      "Ruf oder Pause"
+    ],
+    "LilycoveCity_PokemonCenter_1F_Text_Poochyena": [
+      "{STR_VAR_1}: Baaarun…$",
+      "Ruf oder Pause"
+    ],
+    "LilycoveCity_PokemonCenter_1F_Text_Skitty": [
+      "{STR_VAR_1}: Umyaaaan!$",
+      "Ruf oder Pause"
+    ]
+  },
+  "src/data/text/gift_ribbon_descriptions.h": {
+    "gGiftRibbonDescriptionPart2_EmptyString": [
+      "",
+      "Deutsches Wort, Anzeige oder Leertext"
+    ]
+  },
+  "src/data/items.h": {
+    "gItems[ITEM_NONE].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_034].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_035].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_036].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_037].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_038].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_039].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_03A].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_03B].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_03C].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_03D].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_03E].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_PROTEIN].name": [
+      "PROTEIN",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_048].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_052].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_057].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_058].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_059].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_05A].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_05B].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_05C].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_063].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_064].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_065].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_066].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_069].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_NUGGET].name": [
+      "NUGGET",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_070].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_071].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_072].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_073].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_074].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_075].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_076].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_077].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_078].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_UNUSED_BERRY_1].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_UNUSED_BERRY_2].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_UNUSED_BERRY_3].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_MAGNET].name": [
+      "MAGNET",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_UP_GRADE].name": [
+      "UP-GRADE",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_LUCKY_PUNCH].name": [
+      "LUCKY PUNCH",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0E3].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0E4].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0E5].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0E6].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0E7].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0E8].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0E9].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0EA].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0EB].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0EC].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0ED].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0EE].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0EF].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F0].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F1].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F2].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F3].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F4].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F5].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F6].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F7].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F8].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0F9].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0FA].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0FB].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0FC].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_0FD].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_10B].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_SCANNER].name": [
+      "SCANNER",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_FOCUS_PUNCH].name": [
+      "TM01",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_DRAGON_CLAW].name": [
+      "TM02",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_WATER_PULSE].name": [
+      "TM03",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_CALM_MIND].name": [
+      "TM04",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_ROAR].name": [
+      "TM05",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_TOXIC].name": [
+      "TM06",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_HAIL].name": [
+      "TM07",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_BULK_UP].name": [
+      "TM08",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_BULLET_SEED].name": [
+      "TM09",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_HIDDEN_POWER].name": [
+      "TM10",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SUNNY_DAY].name": [
+      "TM11",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_TAUNT].name": [
+      "TM12",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_ICE_BEAM].name": [
+      "TM13",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_BLIZZARD].name": [
+      "TM14",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_HYPER_BEAM].name": [
+      "TM15",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_LIGHT_SCREEN].name": [
+      "TM16",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_PROTECT].name": [
+      "TM17",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_RAIN_DANCE].name": [
+      "TM18",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_GIGA_DRAIN].name": [
+      "TM19",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SAFEGUARD].name": [
+      "TM20",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_FRUSTRATION].name": [
+      "TM21",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SOLAR_BEAM].name": [
+      "TM22",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_IRON_TAIL].name": [
+      "TM23",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_THUNDERBOLT].name": [
+      "TM24",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_THUNDER].name": [
+      "TM25",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_EARTHQUAKE].name": [
+      "TM26",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_RETURN].name": [
+      "TM27",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_DIG].name": [
+      "TM28",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_PSYCHIC].name": [
+      "TM29",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SHADOW_BALL].name": [
+      "TM30",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_BRICK_BREAK].name": [
+      "TM31",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_DOUBLE_TEAM].name": [
+      "TM32",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_REFLECT].name": [
+      "TM33",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SHOCK_WAVE].name": [
+      "TM34",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_FLAMETHROWER].name": [
+      "TM35",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SLUDGE_BOMB].name": [
+      "TM36",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SANDSTORM].name": [
+      "TM37",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_FIRE_BLAST].name": [
+      "TM38",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_ROCK_TOMB].name": [
+      "TM39",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_AERIAL_ACE].name": [
+      "TM40",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_TORMENT].name": [
+      "TM41",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_FACADE].name": [
+      "TM42",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SECRET_POWER].name": [
+      "TM43",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_REST].name": [
+      "TM44",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_ATTRACT].name": [
+      "TM45",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_THIEF].name": [
+      "TM46",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_STEEL_WING].name": [
+      "TM47",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SKILL_SWAP].name": [
+      "TM48",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_SNATCH].name": [
+      "TM49",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TM_OVERHEAT].name": [
+      "TM50",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_15B].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_15C].name": [
+      "????????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_SILPH_SCOPE].name": [
+      "SILPH SCOPE",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_TRI_PASS].name": [
+      "TRI-PASS",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "gItems[ITEM_AURORA_TICKET].name": [
+      "AURORATICKET",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ]
+  },
+  "src/data/text/item_descriptions.h": {
+    "sDummyDesc": [
+      "?????",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ]
+  },
+  "src/dodrio_berry_picking.c": {
+    "sJPText_Vowels": [
+      "あいうえおかき",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "sText_Letters": [
+      "ABCDEFG",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ],
+    "sText_Digits": [
+      "0123456",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ]
+  },
+  "src/item_menu.c": {
+    "sMenuText_ByName": [
+      "Name",
+      "TM-Nummer, Name, Reservefeld oder Testzeichen"
+    ]
+  },
+  "data/scripts/berry_blender.inc": {
+    "BerryBlender_Text_Okay": [
+      "Okay!$",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ]
+  },
+  "data/scripts/berry_tree.inc": {
+    "BerryTree_Text_ExclamationPoint": [
+      "!$",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ]
+  },
+  "data/text/berries.inc": {
+    "Route123_BerryMastersHouse_Text_Ah": [
+      "Ah…$",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ]
+  },
+  "src/berry_blender.c": {
+    "sUnusedText_2": [
+      "▶",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "sUnusedText_Space": [
+      " ",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "sText_NewParagraph": [
+      "\\p",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "sText_Dot": [
+      ".",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "sText_NewLine": [
+      "\\n",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "sText_Space": [
+      " ",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ],
+    "sText_Dot2": [
+      ".",
+      "Symbol, Steuerzeichen oder identische Schreibweise"
+    ]
+  },
+  "data/text/trainers.inc": {
+    "Route118_Text_DaltonDefeat": [
+      "La-lalala…$",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "Route118_Text_DaltonRematchDefeat": [
+      "La-lalala…$",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "Route134_Text_JackDefeat": [
+      "Aiyeeeeh!$",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "Route134_Text_HitoshiDefeat": [
+      "… … … … … …\\n… … … … … …$",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/battle_controller_player.c": {
+    "pri_desc": [
+      "PRI: ",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "pwr_start": [
+      "{CLEAR_TO 0x03}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "acc_start": [
+      "{CLEAR_TO 0x38}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "pri_start": [
+      "{CLEAR_TO 0x6D}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/data/pokemon/pokedex_entries.h": {
+    "gPokedexEntries[NATIONAL_DEX_ABRA].categoryName": [
+      "PSI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_KADABRA].categoryName": [
+      "PSI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_ALAKAZAM].categoryName": [
+      "PSI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_MAGNEMITE].categoryName": [
+      "MAGNET",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_MAGNETON].categoryName": [
+      "MAGNET",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_GASTLY].categoryName": [
+      "GAS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_HAUNTER].categoryName": [
+      "GAS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_VOLTORB].categoryName": [
+      "BALL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_ELECTRODE].categoryName": [
+      "BALL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_SCYTHER].categoryName": [
+      "MANTIS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_LAPRAS].categoryName": [
+      "TRANSPORT",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_DITTO].categoryName": [
+      "TRANSFORM",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_EEVEE].categoryName": [
+      "EVOLUTION",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_AERODACTYL].categoryName": [
+      "FOSSIL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_CHINCHOU].categoryName": [
+      "ANGLER",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_SUDOWOODO].categoryName": [
+      "IMITATION",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_UNOWN].categoryName": [
+      "SYMBOL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_SLUGMA].categoryName": [
+      "LAVA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_MAGCARGO].categoryName": [
+      "LAVA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_KIRLIA].categoryName": [
+      "EMOTION",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_NINJASK].categoryName": [
+      "NINJA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_SHARPEDO].categoryName": [
+      "BRUTAL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_VIBRAVA].categoryName": [
+      "VIBRATION",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_BANETTE].categoryName": [
+      "MARIONETTE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_DUSKULL].categoryName": [
+      "REQUIEM",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gPokedexEntries[NATIONAL_DEX_LUVDISC].categoryName": [
+      "RENDEZVOUS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/data/text/abilities.h": {
+    "gAbilityNames[ABILITY_NONE]": [
+      "-------",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gAbilityNames[ABILITY_INSOMNIA]": [
+      "INSOMNIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gAbilityNames[ABILITY_CHLOROPHYLL]": [
+      "CHLOROPHYLL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gAbilityNames[ABILITY_PLUS]": [
+      "PLUS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gAbilityNames[ABILITY_MINUS]": [
+      "MINUS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/data/text/move_descriptions.h": {
+    "sNullDescription": [
+      "",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/data/text/move_names.h": {
+    "gMoveNames[MOVE_GUILLOTINE]": [
+      "GUILLOTINE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_SLAM]": [
+      "SLAM",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_TACKLE]": [
+      "TACKLE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_BLIZZARD]": [
+      "BLIZZARD",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_TELEPORT]": [
+      "TELEPORT",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_SMOG]": [
+      "SMOG",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_EXPLOSION]": [
+      "EXPLOSION",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_OCTAZOOKA]": [
+      "OCTAZOOKA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_FRUSTRATION]": [
+      "FRUSTRATION",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_WHIRLPOOL]": [
+      "WHIRLPOOL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gMoveNames[MOVE_ERUPTION]": [
+      "ERUPTION",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/data/text/nature_names.h": {
+    "sMildNatureName": [
+      "MILD",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/data/text/species_names.h": {
+    "gSpeciesNames[SPECIES_NONE]": [
+      "??????????",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ARBOK]": [
+      "ARBOK",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PIKACHU]": [
+      "PIKACHU",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_RAICHU]": [
+      "RAICHU",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_NIDORAN_F]": [
+      "NIDORAN♀",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_NIDORINA]": [
+      "NIDORINA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_NIDOQUEEN]": [
+      "NIDOQUEEN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_NIDORAN_M]": [
+      "NIDORAN♂",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_NIDORINO]": [
+      "NIDORINO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_NIDOKING]": [
+      "NIDOKING",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_VULPIX]": [
+      "VULPIX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ZUBAT]": [
+      "ZUBAT",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_GOLBAT]": [
+      "GOLBAT",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PARAS]": [
+      "PARAS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ABRA]": [
+      "ABRA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_KADABRA]": [
+      "KADABRA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MAGNETON]": [
+      "MAGNETON",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_GENGAR]": [
+      "GENGAR",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ONIX]": [
+      "ONIX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_HYPNO]": [
+      "HYPNO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_KRABBY]": [
+      "KRABBY",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_KINGLER]": [
+      "KINGLER",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_TANGELA]": [
+      "TANGELA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_STARMIE]": [
+      "STARMIE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MAGMAR]": [
+      "MAGMAR",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PINSIR]": [
+      "PINSIR",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_TAUROS]": [
+      "TAUROS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_LAPRAS]": [
+      "LAPRAS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_DITTO]": [
+      "DITTO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PORYGON]": [
+      "PORYGON",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_KABUTO]": [
+      "KABUTO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_KABUTOPS]": [
+      "KABUTOPS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_AERODACTYL]": [
+      "AERODACTYL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ZAPDOS]": [
+      "ZAPDOS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_DRATINI]": [
+      "DRATINI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MEW]": [
+      "MEW",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_HOOTHOOT]": [
+      "HOOTHOOT",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_LEDYBA]": [
+      "LEDYBA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_LEDIAN]": [
+      "LEDIAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ARIADOS]": [
+      "ARIADOS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_LANTURN]": [
+      "LANTURN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PICHU]": [
+      "PICHU",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_TOGEPI]": [
+      "TOGEPI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_TOGETIC]": [
+      "TOGETIC",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_NATU]": [
+      "NATU",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_XATU]": [
+      "XATU",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_AMPHAROS]": [
+      "AMPHAROS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MARILL]": [
+      "MARILL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_AZUMARILL]": [
+      "AZUMARILL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_YANMA]": [
+      "YANMA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_GIRAFARIG]": [
+      "GIRAFARIG",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_SNUBBULL]": [
+      "SNUBBULL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_GRANBULL]": [
+      "GRANBULL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_TEDDIURSA]": [
+      "TEDDIURSA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_URSARING]": [
+      "URSARING",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MAGCARGO]": [
+      "MAGCARGO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_REMORAID]": [
+      "REMORAID",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OCTILLERY]": [
+      "OCTILLERY",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PHANPY]": [
+      "PHANPY",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_DONPHAN]": [
+      "DONPHAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PORYGON2]": [
+      "PORYGON2",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ELEKID]": [
+      "ELEKID",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MAGBY]": [
+      "MAGBY",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MILTANK]": [
+      "MILTANK",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_RAIKOU]": [
+      "RAIKOU",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ENTEI]": [
+      "ENTEI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_SUICUNE]": [
+      "SUICUNE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_LARVITAR]": [
+      "LARVITAR",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PUPITAR]": [
+      "PUPITAR",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_LUGIA]": [
+      "LUGIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_HO_OH]": [
+      "HO-OH",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_CELEBI]": [
+      "CELEBI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_B]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_C]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_D]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_E]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_F]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_G]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_H]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_I]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_J]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_K]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_L]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_M]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_N]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_O]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_P]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_Q]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_R]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_S]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_T]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_U]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_V]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_W]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_X]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_Y]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_OLD_UNOWN_Z]": [
+      "?",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_NINCADA]": [
+      "NINCADA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_NINJASK]": [
+      "NINJASK",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_WINGULL]": [
+      "WINGULL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PELIPPER]": [
+      "PELIPPER",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_WAILMER]": [
+      "WAILMER",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_WAILORD]": [
+      "WAILORD",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_KECLEON]": [
+      "KECLEON",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MILOTIC]": [
+      "MILOTIC",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_VIBRAVA]": [
+      "VIBRAVA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MAKUHITA]": [
+      "MAKUHITA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_HARIYAMA]": [
+      "HARIYAMA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_CAMERUPT]": [
+      "CAMERUPT",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_AZURILL]": [
+      "AZURILL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_SPOINK]": [
+      "SPOINK",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_PLUSLE]": [
+      "PLUSLE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_MINUN]": [
+      "MINUN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ALTARIA]": [
+      "ALTARIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ROSELIA]": [
+      "ROSELIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_TROPIUS]": [
+      "TROPIUS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ABSOL]": [
+      "ABSOL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_SHUPPET]": [
+      "SHUPPET",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_BANETTE]": [
+      "BANETTE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_RELICANTH]": [
+      "RELICANTH",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_VOLBEAT]": [
+      "VOLBEAT",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ILLUMISE]": [
+      "ILLUMISE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ANORITH]": [
+      "ANORITH",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_ARMALDO]": [
+      "ARMALDO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_KIRLIA]": [
+      "KIRLIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_METANG]": [
+      "METANG",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_METAGROSS]": [
+      "METAGROSS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_REGIROCK]": [
+      "REGIROCK",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_REGICE]": [
+      "REGICE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_REGISTEEL]": [
+      "REGISTEEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_KYOGRE]": [
+      "KYOGRE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_GROUDON]": [
+      "GROUDON",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_RAYQUAZA]": [
+      "RAYQUAZA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_LATIAS]": [
+      "LATIAS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_LATIOS]": [
+      "LATIOS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_JIRACHI]": [
+      "JIRACHI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_DEOXYS]": [
+      "DEOXYS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_DEOXYS_SPEED]": [
+      "DEOXYS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_DEOXYS_ATTACK]": [
+      "DEOXYS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gSpeciesNames[SPECIES_DEOXYS_DEFENSE]": [
+      "DEOXYS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/data/text/trainer_class_names.h": {
+    "gTrainerClassNames[TRAINER_CLASS_TEAM_AQUA]": [
+      "TEAM AQUA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_TEAM_MAGMA]": [
+      "TEAM MAGMA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_INTERVIEWER]": [
+      "INTERVIEWER",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_LADY]": [
+      "LADY",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_POKEMANIAC]": [
+      "POKéMANIAC",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_CAMPER]": [
+      "CAMPER",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_GENTLEMAN]": [
+      "GENTLEMAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_POKEFAN]": [
+      "POKéFAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_CHAMPION_STEVEN]": [
+      "CHAMPION",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/data/trainers.h": {
+    "gTrainers[TRAINER_NONE].trainerName": [
+      "",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_FELIX].trainerName": [
+      "FELIX",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LOLA_1].trainerName": [
+      "LOLA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LOLA_2].trainerName": [
+      "LOLA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LOLA_3].trainerName": [
+      "LOLA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LOLA_4].trainerName": [
+      "LOLA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LOLA_5].trainerName": [
+      "LOLA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_SIMON].trainerName": [
+      "SIMON",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EDGAR].trainerName": [
+      "EDGAR",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_MICHELLE].trainerName": [
+      "MICHELLE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_NAOMI].trainerName": [
+      "NAOMI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_MELISSA].trainerName": [
+      "MELISSA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_MARK].trainerName": [
+      "MARK",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_HANNAH].trainerName": [
+      "HANNAH",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_SAMANTHA].trainerName": [
+      "SAMANTHA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_ALEXIS].trainerName": [
+      "ALEXIS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_NORMAN_1].trainerName": [
+      "NORMAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_JUAN_1].trainerName": [
+      "JUAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_MIGUEL_1].trainerName": [
+      "MIGUEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_MIGUEL_2].trainerName": [
+      "MIGUEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_MIGUEL_3].trainerName": [
+      "MIGUEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_MIGUEL_4].trainerName": [
+      "MIGUEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_MIGUEL_5].trainerName": [
+      "MIGUEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_VANESSA].trainerName": [
+      "VANESSA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_ISABEL_1].trainerName": [
+      "ISABEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_ISABEL_2].trainerName": [
+      "ISABEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_ISABEL_3].trainerName": [
+      "ISABEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_ISABEL_4].trainerName": [
+      "ISABEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_ISABEL_5].trainerName": [
+      "ISABEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_VICKY].trainerName": [
+      "VICKY",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_PABLO_1].trainerName": [
+      "PABLO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LAURA].trainerName": [
+      "LAURA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_PAULA].trainerName": [
+      "PAULA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_DENISE].trainerName": [
+      "DENISE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_ALICE].trainerName": [
+      "ALICE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_NANCY].trainerName": [
+      "NANCY",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_MARTHA].trainerName": [
+      "MARTHA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_IRENE].trainerName": [
+      "IRENE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_GINA_AND_MIA_1].trainerName": [
+      "GINA & MIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_GINA_AND_MIA_2].trainerName": [
+      "GINA & MIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LEONARD].trainerName": [
+      "LEONARD",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EDWIN_1].trainerName": [
+      "EDWIN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EDWIN_2].trainerName": [
+      "EDWIN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EDWIN_3].trainerName": [
+      "EDWIN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EDWIN_4].trainerName": [
+      "EDWIN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EDWIN_5].trainerName": [
+      "EDWIN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LYDIA_1].trainerName": [
+      "LYDIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LYDIA_2].trainerName": [
+      "LYDIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LYDIA_3].trainerName": [
+      "LYDIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LYDIA_4].trainerName": [
+      "LYDIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_LYDIA_5].trainerName": [
+      "LYDIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_SOPHIA].trainerName": [
+      "SOPHIA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_BRENDAN].trainerName": [
+      "BRENDAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_JONATHAN].trainerName": [
+      "JONATHAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_ROBIN].trainerName": [
+      "ROBIN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_GERALD].trainerName": [
+      "GERALD",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_TYRA_AND_IVY].trainerName": [
+      "TYRA & IVY",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_CHRIS].trainerName": [
+      "CHRIS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_NORMAN_2].trainerName": [
+      "NORMAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_NORMAN_3].trainerName": [
+      "NORMAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_NORMAN_4].trainerName": [
+      "NORMAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_NORMAN_5].trainerName": [
+      "NORMAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_JUAN_2].trainerName": [
+      "JUAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_JUAN_3].trainerName": [
+      "JUAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_JUAN_4].trainerName": [
+      "JUAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_JUAN_5].trainerName": [
+      "JUAN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_ANABEL].trainerName": [
+      "ANABEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_GRETA].trainerName": [
+      "GRETA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_PABLO_2].trainerName": [
+      "PABLO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_PABLO_3].trainerName": [
+      "PABLO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_PABLO_4].trainerName": [
+      "PABLO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_PABLO_5].trainerName": [
+      "PABLO",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_KENJI].trainerName": [
+      "KENJI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_TULLY].trainerName": [
+      "TULLY",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_DANIEL].trainerName": [
+      "DANIEL",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_TOBIN].trainerName": [
+      "TOBIN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_SMITH].trainerName": [
+      "SMITH",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_CRAIG].trainerName": [
+      "CRAIG",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_WEEBRA].trainerName": [
+      "WEEBRA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EVA].trainerName": [
+      "EVA",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EVIN].trainerName": [
+      "EVIN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EVE].trainerName": [
+      "EVE",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EVANGELOS].trainerName": [
+      "EVANGELOS",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EVVI].trainerName": [
+      "EVVI",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gTrainers[TRAINER_EVERN].trainerName": [
+      "EVERN",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/evolution_scene.c": {
+    "sText_ShedinjaJapaneseName": [
+      "ヌケニン",
+      "Japanischer Vergleichsname für die Entwicklungsroutine"
+    ]
+  },
+  "src/pokedex.c": {
+    "sText_No000": [
+      "{NO}000",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sText_TenDashes": [
+      "----------",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "gExpandedPlaceholder_PokedexDescription": [
+      "",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sText_TenDashes2": [
+      "----------",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/pokedex_plus_hgss.c": {
+    "sText_No000": [
+      "{NO}000",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sText_TenDashes": [
+      "----------",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sExpandedPlaceholder_PokedexDescription": [
+      "",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sText_TenDashes2": [
+      "----------",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/pokemon_summary_screen.c": {
+    "sMemoNatureTextColor": [
+      "{COLOR LIGHT_RED}{SHADOW GREEN}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sMemoMiscTextColor": [
+      "{COLOR WHITE}{SHADOW DARK_GRAY}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sStatsLeftColumnLayout": [
+      "{DYNAMIC 0}/{DYNAMIC 1}\\n{DYNAMIC 2}\\n{DYNAMIC 3}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sStatsLeftColumnLayoutIVEV": [
+      "{DYNAMIC 0}\\n{DYNAMIC 1}\\n{DYNAMIC 2}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sStatsRightColumnLayout": [
+      "{DYNAMIC 0}\\n{DYNAMIC 1}\\n{DYNAMIC 2}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sMovesPPLayout": [
+      "{PP}{DYNAMIC 0}/{DYNAMIC 1}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sTextNatureDown": [
+      "{COLOR}{08}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sTextNatureUp": [
+      "{COLOR}{05}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ],
+    "sTextNatureNeutral": [
+      "{COLOR}{01}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "src/trainer_card.c": {
+    "sText_HofTime": [
+      "{STR_VAR_1}:{STR_VAR_2}:{STR_VAR_3}",
+      "Eigenname, Laut, unveränderte Bezeichnung oder Formatcode"
+    ]
+  },
+  "data/text/event_ticket_2.inc": {
+    "FarawayIsland_Interior_Text_Mew": [
+      "Myuu…$",
+      "Ruf von MEW"
+    ]
+  },
+  "data/text/trick_house_mechadolls.inc": {
+    "gTrickHouse_Mechadoll_Azurill": [
+      "AZURILL$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Wingull": [
+      "WINGULL$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Dustox": [
+      "ANORITH$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Zubat": [
+      "ZUBAT$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Nincada": [
+      "NINCADA$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Zubat2": [
+      "ZUBAT$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_60Yen": [
+      "¥60$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_55Yen": [
+      "¥55$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_One": [
+      "1$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Two": [
+      "2$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Two2": [
+      "2$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Three": [
+      "3$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Four": [
+      "4$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Six": [
+      "6$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Seven": [
+      "7$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Eight": [
+      "8$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Six2": [
+      "6$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Seven2": [
+      "7$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ],
+    "gTrickHouse_Mechadoll_Eight2": [
+      "8$",
+      "Quizantwort in Legacy – Artname, Preis oder Zahl"
+    ]
+  },
+  "src/data/trade.h": {
+    "sText_EmptyString": [
+      "",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_UnusedTextFormat": [
+      "{COLOR WHITE}{HIGHLIGHT TRANSPARENT}{SHADOW DARK_GRAY}",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "gText_MaleSymbol4": [
+      "♂",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "gText_FemaleSymbol4": [
+      "♀",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "gText_GenderlessSymbol": [
+      "",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_NewLine": [
+      "\\n",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_Slash": [
+      "/",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_Lv": [
+      "Lv. ",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_ThreeDashes": [
+      "---",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_FourQuestionMarks": [
+      "????",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_UnusedEmpty": [
+      "",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_ShedinjaJP": [
+      "ヌケニン",
+      "Japanische Vergleichsdaten und feste e-Reader-Felder"
+    ],
+    "sIngameTrades[INGAME_TRADE_BAGON].nickname": [
+      "SEASOR",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sIngameTrades[INGAME_TRADE_BAGON].otName": [
+      "SKYLAR",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sIngameTrades[INGAME_TRADE_NUMEL].nickname": [
+      "MEL",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sIngameTrades[INGAME_TRADE_NUMEL].otName": [
+      "MARLI",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sIngameTrades[INGAME_TRADE_SNORUNT].nickname": [
+      "NIPPY",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sIngameTrades[INGAME_TRADE_SNORUNT].otName": [
+      "DANIELLA",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sIngameTrades[INGAME_TRADE_LOUDRED].nickname": [
+      "ECHO",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sIngameTrades[INGAME_TRADE_LOUDRED].otName": [
+      "ANTON",
+      "Tauschname, Symbol oder identische Kurzform"
+    ]
+  },
+  "src/data/union_room.h": {
+    "sText_EmptyString": [
+      "",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_Colon": [
+      ":",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_ID": [
+      "{ID}",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_Chat2": [
+      "CHAT",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_Info": [
+      "INFO",
+      "Tauschname, Symbol oder identische Kurzform"
+    ],
+    "sText_Chat": [
+      "CHAT",
+      "Tauschname, Symbol oder identische Kurzform"
+    ]
+  },
+  "src/ereader_helpers.c": {
+    "sTrainerHillTrainerTemplates_JP.name": [
+      [
+        "マキエ$$$$$   ",
+        "ハルヒト$$$$   ",
+        "メイコ$$$$$   ",
+        "ピエール$$$$   "
+      ],
+      "Japanische Vergleichsdaten und feste e-Reader-Felder"
+    ],
+    "sTrainerHillTrainerTemplates_JP.nickname": [
+      [
+        "マルノーム$$$$$$",
+        "ドクケイル$$$$$$",
+        "ジーランス$$$$$$",
+        "ノクタス$$$$$$$",
+        "オオスバメ$$$$$$",
+        "ナマズン$$$$$$$",
+        "エネコロロ$$$$$$",
+        "ロゼリア$$$$$$$",
+        "アゲハント$$$$$$",
+        "クチート$$$$$$$",
+        "サメハダー$$$$$$",
+        "ジュペッタ$$$$$$"
+      ],
+      "Japanische Vergleichsdaten und feste e-Reader-Felder"
+    ]
+  },
+  "src/link.c": {
+    "sUnusedTransparentWhite": [
+      "{HIGHLIGHT TRANSPARENT}{COLOR WHITE}",
+      "Tauschname, Symbol oder identische Kurzform"
+    ]
+  },
+  "src/union_room_chat.c": {
+    "sText_Ellipsis": [
+      "…",
+      "Tauschname, Symbol oder identische Kurzform"
+    ]
+  },
+  "src/easy_chat.c": {
+    "sText_Clear17": [
+      "{CLEAR 17}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ]
+  },
+  "src/naming_screen.c": {
+    "sText_AlphabetUpperLower": [
+      "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "sKeyboardChars[KEYBOARD_SYMBOLS]": [
+      [
+        "01234   ",
+        "56789   ",
+        "!?♂♀/-  ",
+        "…“”‘'   "
+      ],
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ]
+  },
+  "src/text_input_strings.c": {
+    "gText_EasyChatKeyboard_GHIJKL": [
+      "{CLEAR 11}G{CLEAR 6}H{CLEAR 6}I{CLEAR 26}J{CLEAR 6}K{CLEAR 6}L",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EasyChatKeyboard_MNOPQRS": [
+      "{CLEAR 11}M{CLEAR 6}N{CLEAR 6}O{CLEAR 26}P{CLEAR 6}Q{CLEAR 6}R{CLEAR 6}S{CLEAR 26} ",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EasyChatKeyboard_TUVWXYZ": [
+      "{CLEAR 11}T{CLEAR 6}U{CLEAR 6}V{CLEAR 26}W{CLEAR 6}X{CLEAR 6}Y{CLEAR 6}Z{CLEAR 26} ",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_NamingScreenKeyboard_01234": [
+      "{CLEAR 11}0{CLEAR 16}1{CLEAR 16}2{CLEAR 16}3{CLEAR 16}4{CLEAR 16} ",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_NamingScreenKeyboard_56789": [
+      "{CLEAR 11}5{CLEAR 16}6{CLEAR 16}7{CLEAR 16}8{CLEAR 16}9{CLEAR 16} ",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_NamingScreenKeyboard_Symbols1": [
+      "{CLEAR 12}!{CLEAR 17}?{CLEAR 16}♂{CLEAR 16}♀{CLEAR 16}/{CLEAR 17}-",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_NamingScreenKeyboard_Symbols2": [
+      "{CLEAR 11}…{CLEAR 16}“{CLEAR 16}”{CLEAR 18}‘{CLEAR 19}'{CLEAR 18} ",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_ABCDE": [
+      "ABCDE",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_FGHIJ": [
+      "FGHIJ",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_KLMNO": [
+      "KLMNO",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_PQRST": [
+      "PQRST",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_UVWXY": [
+      "UVWXY",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_abcde": [
+      "abcde",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_fghij": [
+      "fghij",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_klmno": [
+      "klmno",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_pqrst": [
+      "pqrst",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_uvwxy": [
+      "uvwxy",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_56789Lower": [
+      "56789",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EmptyTextInput1": [
+      "",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EmptyTextInput2": [
+      "",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EmptyTextInput3": [
+      "",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EmptyTextInput4": [
+      "",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EmptyTextInput5": [
+      "",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EmptyTextInput6": [
+      "",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EmptyTextInput7": [
+      "",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_EmptyTextInput8": [
+      "",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji1": [
+      "{EMOJI_MISCHIEVOUS}{EMOJI_HAPPY}{EMOJI_ANGRY}{EMOJI_SURPRISED}{EMOJI_BIGANGER}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji2": [
+      "{EMOJI_BIGSMILE}{EMOJI_EVIL}{EMOJI_NEUTRAL}{EMOJI_TIRED}{EMOJI_SHOCKED}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji3": [
+      "{EMOJI_LEAF}{EMOJI_FIRE}{EMOJI_WATER}{EMOJI_BOLT}{EMOJI_BALL}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji4": [
+      "♂♀{EMOJI_LEFT_PAREN}{EMOJI_RIGHT_PAREN}{EMOJI_TILDE}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji5": [
+      "{EMOJI_LEFT_EYE}{EMOJI_RIGHT_EYE}{EMOJI_SMALLWHEEL}{EMOJI_SPHERE}{EMOJI_IRRITATED}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji6": [
+      "{EMOJI_AT}{EMOJI_BIGWHEEL}{EMOJI_TONGUE}{EMOJI_ACUTE}{EMOJI_GRAVE}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji7": [
+      "{EMOJI_RIGHT_FIST}{EMOJI_LEFT_FIST}{EMOJI_TRIANGLE_OUTLINE}{EMOJI_UNION}{EMOJI_GREATER_THAN}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji8": [
+      "{EMOJI_CIRCLE}{EMOJI_TRIANGLE}{EMOJI_SQUARE}{EMOJI_HEART}{EMOJI_MOON}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji9": [
+      "{EMOJI_NOTE}{EMOJI_PLUS}{EMOJI_MINUS}{EMOJI_EQUALS}{EMOJI_PIPE}",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ],
+    "gText_UnionRoomChatKeyboard_Emoji10": [
+      "{EMOJI_HIGHBAR}{EMOJI_UNDERSCORE};: ",
+      "Alphabet, Symboltasten, Layout oder Leerfeld"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_actions.h": {
+    "gEasyChatWord_Story": [
+      "STORY",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Ignorant": [
+      "IGNORANT",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_battle.h": {
+    "gEasyChatWord_Partner": [
+      "PARTNER",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_conditions.h": {
+    "gEasyChatWord_Top": [
+      "TOP",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_endings.h": {
+    "gEasyChatWord_So": [
+      "SO",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_In": [
+      "IN",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_events.h": {
+    "gEasyChatWord_Events": [
+      "EVENTS",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Mc": [
+      "MC",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Super": [
+      "SUPER",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Hyper": [
+      "HYPER",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_POKEBLOCK": [
+      "{POKEBLOCK}",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_greetings.h": {
+    "gEasyChatWord_Yeah": [
+      "YEAH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Sorry": [
+      "SORRY",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Pardon": [
+      "PARDON",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_HeyQues": [
+      "HEY?",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_YeahYeah": [
+      "YEAH, YEAH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Hey": [
+      "HEY",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_hobbies.h": {
+    "gEasyChatWord_Idol": [
+      "IDOL",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Anime": [
+      "ANIME",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Song": [
+      "SONG",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Gourmet": [
+      "GOURMET",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Rpg": [
+      "RPG",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Hobby": [
+      "HOBBY",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Software": [
+      "SOFTWARE",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Songs": [
+      "SONGS",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Design": [
+      "DESIGN",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Pc": [
+      "PC",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Ball": [
+      "BALL",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Comics": [
+      "COMICS",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_lifestyle.h": {
+    "gEasyChatWord_Service": [
+      "SERVICE",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_System": [
+      "SYSTEM",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Information": [
+      "INFORMATION",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Test": [
+      "TEST",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Item": [
+      "ITEM",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Name": [
+      "NAME",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Party": [
+      "PARTY",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Kindergarten": [
+      "KINDERGARTEN",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Radio": [
+      "RADIO",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_people.h": {
+    "gEasyChatWord_Man": [
+      "MAN",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Person": [
+      "PERSON",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_speech.h": {
+    "gEasyChatWord_Wild": [
+      "WILD",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Also": [
+      "ALSO",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_status.h": {
+    "gEasyChatWord_Cool": [
+      "COOL",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Coolness": [
+      "COOLNESS",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Normal": [
+      "NORMAL",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Insomnia": [
+      "INSOMNIA",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Plus": [
+      "PLUS",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Minus": [
+      "MINUS",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Chlorophyll": [
+      "CHLOROPHYLL",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_time.h": {
+    "gEasyChatWord_Start": [
+      "START",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Winter": [
+      "WINTER",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_trainer.h": {
+    "gEasyChatWord_Center": [
+      "CENTER",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Link": [
+      "LINK",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Trainer": [
+      "TRAINER",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Version": [
+      "VERSION",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Pokenav": [
+      "POKéNAV",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Pokemon": [
+      "POKéMON",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Pokedex": [
+      "POKéDEX",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Level": [
+      "LEVEL",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Gold": [
+      "GOLD",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_trendy_saying.h": {
+    "gEasyChatWord_Mega": [
+      "MEGA",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Loser": [
+      "LOSER",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Modern": [
+      "MODERN",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Baby": [
+      "BABY",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_voices.h": {
+    "gEasyChatWord_Excl": [
+      "!",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_QuesExcl": [
+      "?!",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Ques": [
+      "?",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Ellipsis": [
+      "…",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_EllipsisExcl": [
+      "…!",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_EllipsisEllipsisEllipsis": [
+      "………",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Dash": [
+      "-",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Waaah": [
+      "WAAAH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_OhQues": [
+      "OH?",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Hmm": [
+      "HMM",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Wow": [
+      "WOW",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_OhYeah": [
+      "OH, YEAH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Oh": [
+      "OH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Graaah": [
+      "GRAAAH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Gwahahaha": [
+      "GWAHAHAHA",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Hah": [
+      "HAH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Hahaha": [
+      "HAHAHA",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Aiyeeh": [
+      "AIYEEH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Hiyah": [
+      "HIYAH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Hehehe": [
+      "HEHEHE",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Heh": [
+      "HEH",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Hohoho": [
+      "HOHOHO",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Lalala": [
+      "LALALA",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ],
+    "gEasyChatWord_Wahahaha": [
+      "WAHAHAHA",
+      "Unverändertes Wort der deutschen Originalfassung"
+    ]
+  },
+  "src/data/credits.h": {
+    "sCreditsText_TheSmithPlays": [
+      "The Smith Plays",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_cRzShadows": [
+      "cRz Shadows",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Weebra": [
+      "Weebra",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Aerogod": [
+      "Aerogod",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Disq": [
+      "Disq",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Isona": [
+      "Isona",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ZuperZACH": [
+      "ZuperZACH",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Karlos": [
+      "Karlos",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Regi": [
+      "Regi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Obelisk": [
+      "Obelisk",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_JanitorOPplznerf": [
+      "JanitorOPplznerf",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Sable": [
+      "Sable",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Alakadoof": [
+      "Alakadoof",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ReaderDragon": [
+      "ReaderDragon",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Rwne": [
+      "Rwne",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Talos": [
+      "Talos",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Tiberius": [
+      "Tiberius",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SoulXCross": [
+      "SoulXCross",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Mogul": [
+      "Mogul",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Kewaun": [
+      "Kewaun",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SilfertheCanadian": [
+      "SilfertheCanadian",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Awqweird": [
+      "Awqweird",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Mungi": [
+      "Mungi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ShaunDuzStuffs": [
+      "Shaun Duz Stuffs",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_FlintsInfernape": [
+      "Flint'sInfernape",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Dabrikishaw8008": [
+      "Dabrikishaw8008",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_PotatoMan": [
+      "PotatoMan",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_RevRush": [
+      "RevRush",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Flashbang": [
+      "Flashbang",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Sam10q": [
+      "Sam10q",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Elitegrove": [
+      "Elitegrove",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Nootathotep": [
+      "Nootathotep",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Idain": [
+      "Idain",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Nayru62": [
+      "Nayru62",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_JaaShooUhh": [
+      "JaaShooUhh",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Voloved": [
+      "Voloved",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Ghoulslash": [
+      "Ghoulslash",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ExpoSeed": [
+      "ExpoSeed",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Lunos": [
+      "Lunos",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Mkol103": [
+      "Mkol103",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TheXaman": [
+      "TheXaman",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_CameruptQDX": [
+      "CameruptQDX",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Surskitty": [
+      "Surskitty",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Devolov": [
+      "Devolov",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_FieryMewtwo": [
+      "FieryMewtwo",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Anon822": [
+      "Anon822",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Paccy": [
+      "Paccy",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Dunsparce9": [
+      "Dunsparce9",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_LOuroboros": [
+      "LOuroboros",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Jaizu": [
+      "Jaizu",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_BuffelSaft": [
+      "Buffel Saft",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AkimotoBubble": [
+      "AkimotoBubble",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_PokemonCrazy": [
+      "PokemonCrazy",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Scyrous": [
+      "Scyrous",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_DizzyEgg": [
+      "DizzyEgg",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Ellabrella": [
+      "Ellabrella",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Robinlukke": [
+      "Robinlukke",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AmbientDinosaur": [
+      "AmbientDinosaur",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_WiserVisor": [
+      "WiserVisor",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Goppier": [
+      "Goppier",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_takyon": [
+      "takyon",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_myxto": [
+      "myxto",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_Jirachii": [
+      "Jirachii",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_EmptyString": [
+      "",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SatoshiTajiri": [
+      "Satoshi Tajiri",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_JunichiMasuda": [
+      "Junichi Masuda",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KenSugimori": [
+      "Ken Sugimori",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ShigekiMorimoto": [
+      "Shigeki Morimoto",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TetsuyaWatanabe": [
+      "Tetsuya Watanabe",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HisashiSogabe": [
+      "Hisashi Sogabe",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SosukeTamada": [
+      "Sosuke Tamada",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AkitoMori": [
+      "Akito Mori",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KeitaKagaya": [
+      "Keita Kagaya",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_YoshinoriMatsuda": [
+      "Yoshinori Matsuda",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HiroyukiNakamura": [
+      "Hiroyuki Nakamura",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MasaoTaya": [
+      "Masao Taya",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SatoshiNohara": [
+      "Satoshi Nohara",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TomomichiOhta": [
+      "Tomomichi Ohta",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MiyukiIwasawa": [
+      "Miyuki Iwasawa",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TakenoriOhta": [
+      "Takenori Ohta",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HironobuYoshida": [
+      "Hironobu Yoshida",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MotofumiFujiwara": [
+      "Motofumi Fujiwara",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SatoshiOhta": [
+      "Satoshi Ohta",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AsukaIwashita": [
+      "Asuka Iwashita",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AimiTomita": [
+      "Aimi Tomita",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TakaoUnno": [
+      "Takao Unno",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KanakoEo": [
+      "Kanako Eo",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_JunOkutani": [
+      "Jun Okutani",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AtsukoNishida": [
+      "Atsuko Nishida",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MuneoSaito": [
+      "Muneo Saito",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_RenaYoshikawa": [
+      "Rena Yoshikawa",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_GoIchinose": [
+      "Go Ichinose",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MorikazuAoki": [
+      "Morikazu Aoki",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KojiNishino": [
+      "Koji Nishino",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KenjiMatsushima": [
+      "Kenji Matsushima",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TetsujiOhta": [
+      "Tetsuji Ohta",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HitomiSato": [
+      "Hitomi Sato",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TakeshiKawachimaru": [
+      "Takeshi Kawachimaru",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TeruyukiShimoyamada": [
+      "Teruyuki Shimoyamada",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ShigeruOhmori": [
+      "Shigeru Ohmori",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TadashiTakahashi": [
+      "Tadashi Takahashi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ToshinobuMatsumiya": [
+      "Toshinobu Matsumiya",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AkihitoTomisawa": [
+      "Akihito Tomisawa",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HirokiEnomoto": [
+      "Hiroki Enomoto",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KazuyukiTerada": [
+      "Kazuyuki Terada",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_YuriSakurai": [
+      "Yuri Sakurai",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HiromiSagawa": [
+      "Hiromi Sagawa",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KenjiTominaga": [
+      "Kenji Tominaga",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_YoshioTajiri": [
+      "Yoshio Tajiri",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TeikoSasaki": [
+      "Teiko Sasaki",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SachikoHamano": [
+      "Sachiko Hamano",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ChieMatsumiya": [
+      "Chie Matsumiya",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AkikoShinozaki": [
+      "Akiko Shinozaki",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AstukoFujii": [
+      "Astuko Fujii",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_NozomuSaito": [
+      "Nozomu Saito",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KenkichiToyama": [
+      "Kenkichi Toyama",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SuguruNakatsui": [
+      "Suguru Nakatsui",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_YumiFunasaka": [
+      "Yumi Funasaka",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_NaokoYanase": [
+      "Naoko Yanase",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_NCLSuperMarioClub": [
+      "NCL Super Mario Club",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AtsushiTada": [
+      "Atsushi Tada",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TakahiroOhnishi": [
+      "Takahiro Ohnishi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_NorihideOkamura": [
+      "Norihide Okamura",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HiroNakamura": [
+      "Hiro Nakamura",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HiroyukiUesugi": [
+      "Hiroyuki Uesugi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TerukiMurakawa": [
+      "Teruki Murakawa",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AkiraKinashi": [
+      "Akira Kinashi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MichikoTakizawa": [
+      "Michiko Takizawa",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MakikoTakada": [
+      "Makiko Takada",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TakanaoKondo": [
+      "Takanao Kondo",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AiMashima": [
+      "Ai Mashima",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_GakujiNomoto": [
+      "Gakuji Nomoto",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TakehiroIzushi": [
+      "Takehiro Izushi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HitoshiYamagami": [
+      "Hitoshi Yamagami",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KyokoWatanabe": [
+      "Kyoko Watanabe",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TakaoNakano": [
+      "Takao Nakano",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HiroyukiJinnai": [
+      "Hiroyuki Jinnai",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HiroakiTsuru": [
+      "Hiroaki Tsuru",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TsunekazIshihara": [
+      "Tsunekaz Ishihara",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SatoruIwata": [
+      "Satoru Iwata",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KazuyaSuyama": [
+      "Kazuya Suyama",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SatoshiMitsuhara": [
+      "Satoshi Mitsuhara",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_JapanBrailleLibrary": [
+      "Japan Braille Library",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TomotakaKomura": [
+      "Tomotaka Komura",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MikikoOhhashi": [
+      "Mikiko Ohhashi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_DaisukeHoshino": [
+      "Daisuke Hoshino",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KenjiroIto": [
+      "Kenjiro Ito",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_RuiKawaguchi": [
+      "Rui Kawaguchi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ShunsukeKohori": [
+      "Shunsuke Kohori",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SachikoNakamichi": [
+      "Sachiko Nakamichi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_FujikoNomura": [
+      "Fujiko Nomura",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KazukiYoshihara": [
+      "Kazuki Yoshihara",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_RetsujiNomoto": [
+      "Retsuji Nomoto",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AzusaTajima": [
+      "Azusa Tajima",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ShusakuEgami": [
+      "Shusaku Egami",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HideyukiNakajima": [
+      "Hideyuki Nakajima",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_HidenoriSaeki": [
+      "Hidenori Saeki",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_YokoWatanabe": [
+      "Yoko Watanabe",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SakaeKimura": [
+      "Sakae Kimura",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ChiakiShinkai": [
+      "Chiaki Shinkai",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SethMcMahill": [
+      "Seth McMahill",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_NobOgasawara": [
+      "Nob Ogasawara",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_TeresaLillygren": [
+      "Teresa Lillygren",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_KimikoNakamichi": [
+      "Kimiko Nakamichi",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_SouichiYamamoto": [
+      "Souichi Yamamoto",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_YuichiroIto": [
+      "Yuichiro Ito",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ThomasHertzog": [
+      "Thomas Hertzog",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MikaKurosawa": [
+      "Mika Kurosawa",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_NationalFederationBlind": [
+      "National Federation of the Blind",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_PatriciaAMaurer": [
+      "Patricia A. Maurer",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_EuropeanBlindUnion": [
+      "European Blind Union",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_AustralianBrailleAuthority": [
+      "Australian Braille Authority",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_RoyalNewZealandFederationBlind": [
+      "Royal New Zealand Federation for the Blind",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_MotoyasuTojima": [
+      "Motoyasu Tojima",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_NicolaPrattBarlow": [
+      "Nicola Pratt-Barlow",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ShellieDow": [
+      "Shellie Dow",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ],
+    "sCreditsText_ErikJohnson": [
+      "Erik Johnson",
+      "Person, Organisation, Benutzername oder Leerzeile im Abspann"
+    ]
+  },
+  "data/scripts/roulette.inc": {
+    "Roulette_Text_Jackpot": [
+      "Jackpot!$",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ]
+  },
+  "gflib/string_util.c": {
+    "sDigits": [
+      "0123456789ABCDEF",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ]
+  },
+  "src/battle_interface.c": {
+    "sEmptyWhiteText_GrayHighlight": [
+      "{COLOR WHITE}{HIGHLIGHT DARK_GRAY}              ",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sEmptyWhiteText_TransparentHighlight": [
+      "{COLOR WHITE}{HIGHLIGHT TRANSPARENT}              ",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ]
+  },
+  "src/battle_main.c": {
+    "sText_ShedinjaJpnName": [
+      "ヌケニン",
+      "Japanischer Vergleichswert für die Spielmechanik"
+    ],
+    "gTypeNames[TYPE_NORMAL]": [
+      "NORMAL",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gTypeNames[TYPE_MYSTERY]": [
+      "???",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gStatusConditionString_PoisonJpn": [
+      "どく$$$$$",
+      "Japanischer Vergleichswert für die Spielmechanik"
+    ],
+    "gStatusConditionString_SleepJpn": [
+      "ねむり$$$$",
+      "Japanischer Vergleichswert für die Spielmechanik"
+    ],
+    "gStatusConditionString_ParalysisJpn": [
+      "まひ$$$$$",
+      "Japanischer Vergleichswert für die Spielmechanik"
+    ],
+    "gStatusConditionString_BurnJpn": [
+      "やけど$$$$",
+      "Japanischer Vergleichswert für die Spielmechanik"
+    ],
+    "gStatusConditionString_IceJpn": [
+      "こおり$$$$",
+      "Japanischer Vergleichswert für die Spielmechanik"
+    ],
+    "gStatusConditionString_ConfusionJpn": [
+      "こんらん$$$",
+      "Japanischer Vergleichswert für die Spielmechanik"
+    ],
+    "gStatusConditionString_LoveJpn": [
+      "メロメロ$$$",
+      "Japanischer Vergleichswert für die Spielmechanik"
+    ]
+  },
+  "src/battle_message.c": {
+    "sText_Trainer1LoseText": [
+      "{B_TRAINER1_LOSE_TEXT}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_EmptyString4": [
+      "",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_EmptyString8": [
+      "",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_ExclamationMark": [
+      "!",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_ExclamationMark2": [
+      "!",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_ExclamationMark3": [
+      "!",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_ExclamationMark4": [
+      "!",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_ExclamationMark5": [
+      "!",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_EmptyString3": [
+      "",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_EllipsisQuestionMark": [
+      "……?\\p",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_MoveInterfaceDynamicColors": [
+      "{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_BattleSwitchWhich2": [
+      "{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_BattleSwitchWhich3": [
+      "{UP_ARROW}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_BattleSwitchWhich4": [
+      "{ESCAPE 4}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_BattleSwitchWhich5": [
+      "-",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_CommaSpace": [
+      ", ",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_Space2": [
+      " ",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_LineBreak": [
+      "\\l",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_NewLine": [
+      "\\n",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_ApostropheS": [
+      "'s",
+      "Unbenutzter Grammatikpuffer B_BUFF1 bei STRINGID_USEDMOVE"
+    ],
+    "gText_PlayerMon1Name": [
+      "{B_PLAYER_MON1_NAME}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "gText_OpponentMon1Name": [
+      "{B_OPPONENT_MON1_NAME}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_Trainer2LoseText": [
+      "{B_TRAINER2_LOSE_TEXT}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_Trainer1WinText": [
+      "{B_TRAINER1_WIN_TEXT}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_Trainer2WinText": [
+      "{B_TRAINER2_WIN_TEXT}",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_EmptyStatus": [
+      "$$$$$$$",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ]
+  },
+  "src/battle_records.c": {
+    "sText_DashesNoPlayer": [
+      "-------",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sText_DashesNoScore": [
+      "----",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ]
+  },
+  "src/daycare.c": {
+    "sJapaneseEggNickname": [
+      "タマゴ",
+      "Japanischer Vergleichswert für die Spielmechanik"
+    ]
+  },
+  "src/field_player_avatar.c": {
+    "dot": [
+      "·",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ]
+  },
+  "src/menu_specialized.c": {
+    "sEmptyItemName": [
+      "",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ]
+  },
+  "src/new_game.c": {
+    "sContestWinnerPicDummy.monName": [
+      "",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ],
+    "sContestWinnerPicDummy.trainerName": [
+      "",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ]
+  },
+  "src/pokemon_storage_system.c": {
+    "sText_OutOf30": [
+      "/30",
+      "Symbol, Platzhalter, Formatfeld oder identische deutsche Bezeichnung"
+    ]
+  }
+}

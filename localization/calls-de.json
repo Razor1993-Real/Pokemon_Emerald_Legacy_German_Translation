@@ -1,0 +1,533 @@
+{
+  "MatchCall_DifferentRouteBattleRequestText11": {
+    "english_sha256": "2ee42b2e1b3905e00576a8f39e22836fbb57cf0e9ceecc8657d49a9a9811eb9f",
+    "pages": [
+      "Ah, {PLAYER}{KUN}. Hier ist {STR_VAR_1}. Wo bist du gerade?",
+      "Meine POKéMON sind voller Leben. Sie würden sich gerne mit deinen POKéMON treffen, {PLAYER}{KUN}.",
+      "Ich bin in der Nähe von {STR_VAR_2}. Ich hoffe, wir sehen uns bald."
+    ]
+  },
+  "MatchCall_PersonalizedText52": {
+    "english_sha256": "1e9e82987b9dc770c0d2865ebd76998a012f84e36d6aef6bbc910fc977ad21c9",
+    "pages": [
+      "Hi, hier ist {STR_VAR_1}.",
+      "Ich habe meinem {STR_VAR_2} einen {POKEBLOCK} gegeben und es hat ihn genossen.",
+      "POKéMON mögen nicht jeden {POKEBLOCK}, sie haben durchaus ihre Vorlieben.",
+      "Ich finde das richtig faszinierend. Bis dann. Pass auf dich auf."
+    ]
+  },
+  "MatchCall_PersonalizedText55": {
+    "english_sha256": "9e3f1591a6b7d5080cebc83b62236c6c475fad854917750e7b962ee6135d41e9",
+    "pages": [
+      "Ich bin’s, {STR_VAR_1}! Ja, {STR_VAR_1}!",
+      "{STR_VAR_2} ist ein ziemlich belebter Ort. Da kann ich jeden Tag mehrere TRAINER herausfordern.",
+      "Heute habe ich fünf Kämpfe gewonnen, aber nur drei verloren.",
+      "Und was machst du heute? Das musst du mir das nächste Mal erzählen. Bis dann."
+    ]
+  },
+  "MatchCall_PersonalizedText63": {
+    "english_sha256": "a3a52d22d0ba23411579880290708696fae0af2355ca520f9a41ea8ca285614e",
+    "pages": [
+      "Ahoi! Ich bin’s, {STR_VAR_1}. Ich bin gerade auf der ROUTE 108. Also da, wo ich immer bin.",
+      "Heute habe ich eine hinreißende SCHWIMMERIN gesehen!",
+      "Ich habe sie durch meinen Ruf erschreckt.",
+      "Sie hat mich daraufhin richtig fies angesehen.",
+      "Das war’s von ROUTE 108! Hier war {STR_VAR_1}!"
+    ]
+  },
+  "MatchCall_BattleFrontierStreakText2": {
+    "english_sha256": "e461de49f3afc8a363956c6f59fa0caff33b1a3919ad6b5aaa8abe263b3609c4",
+    "pages": [
+      "Hallo, hier ist {STR_VAR_1}! Ich habe etwas über dich gehört.",
+      "Und über {STR_VAR_2}. Man sagt, du hast dort {STR_VAR_3} Kämpfe in Folge gewonnen.",
+      "Einfach klasse! Ich sollte mich auch mehr anstrengen. Bis später."
+    ]
+  },
+  "MatchCall_BattleFrontierStreakText5": {
+    "english_sha256": "584710717d9c0585c6737780e32b19699a3768ba976b58a60f2582da765a35bc",
+    "pages": [
+      "Hiya {PLAYER}{KUN}! Ich bin’s, {STR_VAR_1}.",
+      "Du hast {STR_VAR_3} Siege in Folge geschafft. Wo? {STR_VAR_2}! Na, wenn das nichts ist!",
+      "Ich muss meine POKéMON jedenfalls mehr trainieren. Man sieht sich."
+    ]
+  },
+  "MatchCall_BattleFrontierStreakText7": {
+    "english_sha256": "7531fa262623067efaa900000fb5be6c9db7d7adcc4ae38be9ddcc3f61fa186c",
+    "pages": [
+      "Äh… {PLAYER}{KUN}? Hier ist {STR_VAR_1}…",
+      "Wenn du das Wort {STR_VAR_2} hörst, an was erinnert dich das?",
+      "An deine {STR_VAR_3} Siege in Folge, oder etwa nicht?!?",
+      "Oh, da sehe ich gerade ein seltenes POKéMON. Ich muss es haben…"
+    ]
+  },
+  "MatchCall_BattleFrontierStreakText9": {
+    "english_sha256": "86f8d5bbde2ac01ffcefc248239b240273480ff56164deeae0b512216bcdeec6",
+    "pages": [
+      "Oh, {PLAYER}{KUN}, hallo! Hier ist {STR_VAR_1}.",
+      "Du und {STR_VAR_2}! Und dann noch {STR_VAR_3} Siege in Folge!",
+      "Das ist soooo cool! Ich werde mich auch anstrengen."
+    ]
+  },
+  "MatchCall_BattleFrontierStreakText10": {
+    "english_sha256": "0286ac03205f409cb01950028b798a8f5f505e5ed9fea153c84397ea3350ae02",
+    "pages": [
+      "Oh, {PLAYER}{KUN}, hallo… Hier ist {STR_VAR_1}.",
+      "An diesem Ort, {STR_VAR_2}, da hast du wirklich {STR_VAR_3} Siege in Folge geschafft?!?",
+      "Das ist eine meisterhafte Leistung! Das macht mir deutlich, dass ich mich mehr anstrengen muss."
+    ]
+  },
+  "MatchCall_BattleFrontierStreakText12": {
+    "english_sha256": "88888119c5e3856301f4f6ba45a6f66b6478f2c414d77ccadf40addd4d93d44f",
+    "pages": [
+      "Hallo {PLAYER}{KUN}. Ich bin’s, {STR_VAR_1}. Geht es dir gut?",
+      "Jemand hat mir etwas über dich erzählt. ",
+      "Du hast an einem Ort namens {STR_VAR_2} {STR_VAR_3} Siege in Folge geschafft.",
+      "Das ist wirklich mal eine gute Nachricht! Bis bald."
+    ]
+  },
+  "MatchCall_BattleFrontierStreakText13": {
+    "english_sha256": "f75d72482e2d792d21d9c8e896f4599a3fef57f0af8c2985c7f8e98c94d9ef40",
+    "pages": [
+      "Hallo {PLAYER}{KUN}. Ich bin’s, {STR_VAR_1}. Bei dir läuft ja alles bestens!",
+      "Sie sagen, du hast an einem Ort namens {STR_VAR_2} {STR_VAR_3} Siege in Folge geschafft.",
+      "Ich beneide dich um deine Energie! Bis bald mal."
+    ]
+  },
+  "MatchCall_BattleFrontierStreakText14": {
+    "english_sha256": "4dc14cdf4a43fb6814c5a2c02f4e62990ad7a5baeb70b7bde3947cc256d401c8",
+    "pages": [
+      "Hi {PLAYER}{KUN}. Hier ist {STR_VAR_1}. Weißt du, was ich gehört habe?",
+      "Du hättest an einem Ort namens {STR_VAR_2} {STR_VAR_3} Siege in Folge geschafft.",
+      "Du bist mein Vorbild! Bye."
+    ]
+  },
+  "MatchCall_BattleFrontierRecordStreakText2": {
+    "english_sha256": "e461de49f3afc8a363956c6f59fa0caff33b1a3919ad6b5aaa8abe263b3609c4",
+    "pages": [
+      "Hallo, hier ist {STR_VAR_1}. Weißt du, was man sich über dich erzählt?",
+      "Du hättest an einem Ort namens {STR_VAR_2} die Leute mit {STR_VAR_3} Siegen in Folge begeistert!",
+      "Da ist dir etwas ganz Besonderes gelungen. Ich sollte mich echt mehr anstrengen. Bis bald mal."
+    ]
+  },
+  "MatchCall_BattleFrontierRecordStreakText5": {
+    "english_sha256": "c2139a35d41f9e3a24687ba649fb2f43096d3ebe22e703f1ec3efa516145968e",
+    "pages": [
+      "Hiya {PLAYER}{KUN}! Ich bin’s, {STR_VAR_1}.",
+      "Du hast {STR_VAR_3} Siege in Folge geschafft. Wo? {STR_VAR_2}! Na, wenn das nichts ist!",
+      "Ich muss meine POKéMON jedenfalls mehr trainieren. Man sieht sich."
+    ]
+  },
+  "MatchCall_BattleFrontierRecordStreakText7": {
+    "english_sha256": "7531fa262623067efaa900000fb5be6c9db7d7adcc4ae38be9ddcc3f61fa186c",
+    "pages": [
+      "Äh… {PLAYER}{KUN}? Hier ist {STR_VAR_1}…",
+      "Wenn du das Wort {STR_VAR_2} hörst, an was erinnert dich das?",
+      "An deine {STR_VAR_3} Siege in Folge, oder etwa nicht?!?",
+      "Oh, da sehe ich gerade ein seltenes POKéMON. Ich muss es haben…"
+    ]
+  },
+  "MatchCall_BattleFrontierRecordStreakText9": {
+    "english_sha256": "86f8d5bbde2ac01ffcefc248239b240273480ff56164deeae0b512216bcdeec6",
+    "pages": [
+      "Oh, {PLAYER}{KUN}, hallo! Hier ist {STR_VAR_1}.",
+      "Du und {STR_VAR_2}! Und dann noch {STR_VAR_3} Siege in Folge!",
+      "Das ist soooo cool! Ich werde mich auch anstrengen."
+    ]
+  },
+  "MatchCall_BattleFrontierRecordStreakText10": {
+    "english_sha256": "0286ac03205f409cb01950028b798a8f5f505e5ed9fea153c84397ea3350ae02",
+    "pages": [
+      "Oh, {PLAYER}{KUN}, hallo… Hier ist {STR_VAR_1}.",
+      "An diesem Ort, {STR_VAR_2}, da hast du wirklich {STR_VAR_3} Siege in Folge geschafft?!?",
+      "Das ist eine meisterhafte Leistung! Das macht mir deutlich, dass ich mich mehr anstrengen muss."
+    ]
+  },
+  "MatchCall_BattleFrontierRecordStreakText12": {
+    "english_sha256": "88888119c5e3856301f4f6ba45a6f66b6478f2c414d77ccadf40addd4d93d44f",
+    "pages": [
+      "Hallo {PLAYER}{KUN}. Ich bin’s, {STR_VAR_1}. Geht es dir gut?",
+      "Jemand hat mir etwas über dich erzählt. ",
+      "Du hast an einem Ort namens {STR_VAR_2} {STR_VAR_3} Siege in Folge geschafft.",
+      "Das ist wirklich mal eine gute Nachricht! Bis bald."
+    ]
+  },
+  "MatchCall_BattleFrontierRecordStreakText13": {
+    "english_sha256": "f75d72482e2d792d21d9c8e896f4599a3fef57f0af8c2985c7f8e98c94d9ef40",
+    "pages": [
+      "Hallo {PLAYER}{KUN}. Ich bin’s, {STR_VAR_1}. Bei dir läuft ja alles bestens!",
+      "Sie sagen, du hast an einem Ort namens {STR_VAR_2} {STR_VAR_3} Siege in Folge geschafft.",
+      "Ich beneide dich um deine Energie! Bis bald mal."
+    ]
+  },
+  "MatchCall_BattleFrontierRecordStreakText14": {
+    "english_sha256": "21e9aea6e0773e10610835471666633dea33aefda0f8d2d2d801870f4278a8ff",
+    "pages": [
+      "Hi {PLAYER}{KUN}. Hier ist {STR_VAR_1}. Weißt du, was ich gehört habe?",
+      "Du hättest an einem Ort namens {STR_VAR_2} {STR_VAR_3} Siege in Folge geschafft.",
+      "Du bist mein Vorbild! Bye."
+    ]
+  },
+  "MatchCall_BattleDomeText3": {
+    "english_sha256": "eadf598ed0794806a4fe5260d8050860dd855dce864d6f3dee9dcd91d47d42c4",
+    "pages": [
+      "Hey {PLAYER}! Ich bin’s, {STR_VAR_1}. Wie geht es dir?",
+      "Ich habe gehört, du hast die {STR_VAR_2}-Events {STR_VAR_3}-mal in Folge gewonnen?!?",
+      "Nächstes Mal streng dich noch mehr an! Man sieht sich."
+    ]
+  },
+  "MatchCall_BattleDomeText4": {
+    "english_sha256": "adbad36a58547d55a67cfc5418b8e997d3368ca7a9fefa729b227a5f5b547e64",
+    "pages": [
+      "Hey {PLAYER}{KUN}! Hier ist {STR_VAR_1}.",
+      "Ich habe mir sagen lassen, du bist {STR_VAR_3}-mal in Folge {STR_VAR_2}- Champion geworden!",
+      "Du scheinst wirklich intensiv an deinem Können zu arbeiten."
+    ]
+  },
+  "MatchCall_BattleDomeText5": {
+    "english_sha256": "790f0540c376943d3901696f9adcb894d28685d787ca526a418b4ffd23305603",
+    "pages": [
+      "Hiya {PLAYER}{KUN}! Ich bin’s, {STR_VAR_1}.",
+      "Du bist der {STR_VAR_2}- Sieger und das bereits zum {STR_VAR_3}. Mal. Stimmt das?",
+      "Ich muss dich und deinen Erfolg echt einholen! Mach’s gut."
+    ]
+  },
+  "MatchCall_BattleDomeText7": {
+    "english_sha256": "a0368a8e0f511ca83ecf78639cc2bb6e5783e19e632deca86c3efe41df262cf9",
+    "pages": [
+      "{PLAYER}{KUN}? Hier ist {STR_VAR_1}.",
+      "Du bist {STR_VAR_3}-mal {STR_VAR_2}-Champion geworden?",
+      "Das ist klasse! Hast du eigentlich in letzter Zeit seltene POKéMON gefangen?",
+      "Oh, stimmt. Okay, bye."
+    ]
+  },
+  "MatchCall_BattlePikeText7": {
+    "english_sha256": "43341c1ed949d265cf3fc64a84b63b623eacf9ef03c67929bf45f0ff16dfa482",
+    "pages": [
+      "{PLAYER}{KUN}? {STR_VAR_1} hier.",
+      "Du hast {STR_VAR_3} {STR_VAR_2}- Räume geschafft?",
+      "Das ist irre!",
+      "Oh, da ist ein seltenes POKéMON… Ich muss hinterher…"
+    ]
+  },
+  "MatchCall_BattlePyramidText7": {
+    "english_sha256": "ddb1305659b4bda3021c5cb4a335adfa8821faaa2b7c4300021db0d7d0aa356e",
+    "pages": [
+      "{PLAYER}{KUN}? {STR_VAR_1} hier.",
+      "Du hast {STR_VAR_3} Etagen der {STR_VAR_2} erobert?",
+      "Das ist irre! Waren da seltene POKéMON?",
+      "Nein? Schade. Mach’s gut."
+    ]
+  },
+  "MatchCall_Text_Roxanne1": {
+    "english_sha256": "b191ce0eea9e7dbf01224c0cbcc2dd5e4600677e4ceff38716b711e2053c1c2d",
+    "pages": [
+      "FELIZIA: Oh, hallo {PLAYER}!",
+      "Seitdem wir uns gesehen haben, arbeite ich hart am Wiederaufbau.",
+      "Aber es wird noch eine Weile dauern, bis ich die ARENA wieder öffnen kann.",
+      "Aber dann musst du unbedingt auf einen Kampf vorbeikommen!"
+    ]
+  },
+  "MatchCall_Text_Roxanne2": {
+    "english_sha256": "81457c66063f58f39f6ec293a24e03684c858074bec3dd53d558c1f68c074665",
+    "pages": [
+      "FELIZIA: Bist du es, {PLAYER}? Herzlichen Glückwunsch! Ich habe schon von dir gehört.",
+      "Ich brauche noch etwas Zeit, bis ich die ARENA wieder öffnen kann.",
+      "Aber dann musst du unbedingt auf einen Kampf vorbeikommen!"
+    ]
+  },
+  "MatchCall_Text_Roxanne3": {
+    "english_sha256": "765ccbae85ae07c698b266ffe9f58c9ee7065ee9a860b113bc4a7c29cb1e30b4",
+    "pages": [
+      "FELIZIA: {PLAYER}! Meine ARENA ist fertig!",
+      "Du musst mich unbedingt in METAROST besuchen!"
+    ]
+  },
+  "MatchCall_Text_Roxanne4": {
+    "english_sha256": "e3583b6671f540b82e35175a9e75df87062c128b1672034320652ec8ac98d104",
+    "pages": [
+      "FELIZIA: Dass wir in der ARENA von METAROST gekämpft haben, {PLAYER}, erfüllt mich mit Stolz."
+    ]
+  },
+  "MatchCall_Text_Brawly1": {
+    "english_sha256": "9d1aeaf4549c0d88a89133c5ab5191a753fda34f73cf525214e7b61f58d77beb",
+    "pages": [
+      "KAMILLO: Hey {PLAYER}{KUN}!",
+      "Ich habe viel aus unserem Kampf gelernt.",
+      "Ich werde weiter trainieren und dann meine ARENA neu eröffnen.",
+      "Aber ich habe noch einiges zu erledigen, bis ich sie öffnen kann.",
+      "Sobald die ARENA wieder geöffnet ist, möchte ich wieder mit dir",
+      "kämpfen."
+    ]
+  },
+  "MatchCall_Text_Brawly2": {
+    "english_sha256": "45f5d41fc7c29814868a24cf7f16886b9f775ffbb3df3cd046ac5c87b61fbe6a",
+    "pages": [
+      "KAMILLO: Hey {PLAYER}{KUN}! Herzlichen Glückwunsch!",
+      "Die Strömung hat uns über deine Heldentaten berichtet.",
+      "Ich muss mich scheinbar mehr auf mein Training konzentrieren.",
+      "Es wird noch etwas dauern, bis ich die ARENA wieder öffne.",
+      "Aber dann erwarte ich einen Rückkampf von dir."
+    ]
+  },
+  "MatchCall_Text_Brawly3": {
+    "english_sha256": "f3b9d75bdf1f65d1a9c16b04c5151c926918a648a155a92084b43232e37217a0",
+    "pages": [
+      "KAMILLO: Hey {PLAYER}{KUN}! Meine ARENA wartet wieder auf Action.",
+      "Komm nach FAUSTAUHAVEN, dann können wir noch einmal kämpfen."
+    ]
+  },
+  "MatchCall_Text_Brawly4": {
+    "english_sha256": "c284da3f8e0eb935312a952ef581ab37616beca1b67f4ff68e790f9951a0aa37",
+    "pages": [
+      "KAMILLO: {PLAYER}{KUN}, ich glaube nicht, dass es mich jemals langweilen wird, gegen dich anzutreten."
+    ]
+  },
+  "MatchCall_Text_Wattson1": {
+    "english_sha256": "4479610e534a4c6a80d2bee553524cdd66c6344b180909239378f3b88db83b53",
+    "pages": [
+      "WALTER: Oh, du bist es!",
+      "Nachdem du weg warst, habe ich meine Trainingsmethode",
+      "überarbeitet. Ich werde meine ARENA sobald nicht wieder öffnen.",
+      "Du musst also noch ein bisschen Geduld haben. Wahahahaha!"
+    ]
+  },
+  "MatchCall_Text_Wattson2": {
+    "english_sha256": "c92a0bde4c785730619f16695a6dca6565354746b915e283b292c966860ab268",
+    "pages": [
+      "WALTER: Wahahahaha!",
+      "Du hast es wirklich getan, oder? Ich habe schon davon gehört!",
+      "Ich bin allerdings noch mit der Renovierung beschäftigt.",
+      "Daher werde ich meine ARENA noch nicht so bald wieder öffnen.",
+      "Du musst dich weiter in Geduld üben! Wahahahaha!"
+    ]
+  },
+  "MatchCall_Text_Wattson3": {
+    "english_sha256": "eb21f9d7482cdbe15a1afe5adf3d090a95461a430f41b7328ca7826e6d4a6429",
+    "pages": [
+      "WALTER: Ach, du bist es wieder! Meine ARENA ist fertig!",
+      "Du kannst mich jederzeit in MALVENFROH besuchen. Wahahahaha!"
+    ]
+  },
+  "MatchCall_Text_Wattson4": {
+    "english_sha256": "4f433d98fd42bb5b78af59f986f5dd83f59c18d64df6481a8812ee3214ac839b",
+    "pages": [
+      "WALTER: Wahahaha!",
+      "Kämpfe mit dir sind Entladungen von Energie! Starker Energie!"
+    ]
+  },
+  "MatchCall_Text_Flannery1": {
+    "english_sha256": "aed0c4e305e1c69e6311bd8387f694de411e510ba54b881dd594ba13160b22a3",
+    "pages": [
+      "FLAVIA: {PLAYER}…",
+      "Durch unseren Kampf habe ich gelernt, wie unreif ich noch war.",
+      "Aber das hat sich jetzt geändert!",
+      "Ich werde mein Training umstellen und meine ARENA wieder öffnen.",
+      "Fordere mich dann wieder heraus, {PLAYER}!"
+    ]
+  },
+  "MatchCall_Text_Flannery2": {
+    "english_sha256": "80d74632f31e3a7e4556794c224eb4c973c1b6954d22302692a1f513110c67c4",
+    "pages": [
+      "FLAVIA: Hallo {PLAYER}! Herzlichen Glückwunsch!",
+      "Die Nachricht über deinen Erfolg ist wie ein Lavastrom zu uns",
+      "geflossen! Wir sind hier fleißig am trainieren.",
+      "Sobald die ARENA fertig ist, erscheint neben meinem Namen in der TRAINER/RUF-Liste ein Zeichen."
+    ]
+  },
+  "MatchCall_Text_Flannery3": {
+    "english_sha256": "bbc3a70c6e853dd12e7fd20b3e1d212f91209d1babc2ac7d46ca5eabd28ecde6",
+    "pages": [
+      "FLAVIA: Oh, {PLAYER}? Unsere ARENA ist fertig!",
+      "Komm nach BAD LAVASTADT - die Heißen Quellen und wir warten!"
+    ]
+  },
+  "MatchCall_Text_Flannery4": {
+    "english_sha256": "29e7afb050ab1a518034e01c46c67a0030290c3a4e3cf02a630b8f9526be2a2e",
+    "pages": [
+      "FLAVIA: {PLAYER}… Ich bin überzeugt, du wirst immer besser, je mehr du trainierst."
+    ]
+  },
+  "MatchCall_Text_Winona1": {
+    "english_sha256": "71734eb1c9d4dce9d4bf82ac7d03aa0b0800e154ad4d43d9f343cff396ba0272",
+    "pages": [
+      "WIBKE: Hallo {PLAYER}!",
+      "Dank unserem Kampf kenne ich nun meine Schwachpunkte.",
+      "Sobald ich meine ARENA wieder geöffnet habe, bin ich bereit für den Sieg."
+    ]
+  },
+  "MatchCall_Text_Winona2": {
+    "english_sha256": "d72a6a2528afeb7f7bfa5d388263e66e5a32d677c2479d724215e31196f6835d",
+    "pages": [
+      "WIBKE: Du hast es geschafft, {PLAYER}!",
+      "Hier in BAUMHAUSEN haben wir schon von dem neuen CHAMP gehört!",
+      "Aber… Wenn wir demnächst wieder kämpfen, werde ich siegen!"
+    ]
+  },
+  "MatchCall_Text_Winona3": {
+    "english_sha256": "1c7ed15f46c906da41614f7d701f7c5ada6efbf0b5d3479db3eba15bff402356",
+    "pages": [
+      "WIBKE: {PLAYER}? Die ARENA ist wieder geöffnet.",
+      "Wir warten auf dich hier in BAUMHAUSEN."
+    ]
+  },
+  "MatchCall_Text_Winona4": {
+    "english_sha256": "dfad01c9cfbf3d26eebcfbc20714ce53d65f34d46b541a698b6ab799a2fa7c41",
+    "pages": [
+      "WIBKE: {PLAYER}… Auch wenn ich besiegt wurde, meine Flügel kann niemand brechen.",
+      "Genauso, wie niemand dir deine Träume nehmen kann."
+    ]
+  },
+  "MatchCall_Text_TateLiza1": {
+    "english_sha256": "71fe6e53f1ac5c5b008ede8a4714c1dad41750d569bb24b425a8595e6f2c7559",
+    "pages": [
+      "BEN: Oh! Du bist… SVENJA: {PLAYER}!",
+      "BEN: Wir trainieren bereits wieder… SVENJA: Damit wir unsere ARENA bald wieder öffnen können!",
+      "BEN: Ist unsere ARENA offen… SVENJA: Ist unsere ARENA offen…",
+      "BEN: Erscheint neben unseren… SVENJA: Namen ein Zeichen in der TRAINER/RUF-Liste."
+    ]
+  },
+  "MatchCall_Text_TateLiza2": {
+    "english_sha256": "cff34065fac745e34617b7205f9a5076e822576c1f968fee07102040c3ebbf79",
+    "pages": [
+      "BEN: {PLAYER}, Glückwunsch! SVENJA: {PLAYER}, Glückwunsch!",
+      "BEN: Wir beide… SVENJA: Sind im Training!",
+      "BEN: Wir brauchen noch Zeit… SVENJA: Wenn unsere ARENA offen…",
+      "BEN: Ist, erscheint ein Zeichen… SVENJA: Neben unseren Namen… BEN: In der TRAINER/RUF-Liste."
+    ]
+  },
+  "MatchCall_Text_TateLiza3": {
+    "english_sha256": "4316f6c65b81e5666bd89e5a125210db97ef5e09ed21e19a97da36df1f7b6200",
+    "pages": [
+      "BEN: {PLAYER}! SVENJA: {PLAYER}!",
+      "BEN: Unsere ARENA ist fertig! SVENJA: Unsere ARENA ist offen!",
+      "BEN: Komm uns besuchen… SVENJA: In MOOSBACH. Jederzeit!"
+    ]
+  },
+  "MatchCall_Text_TateLiza4": {
+    "english_sha256": "9208ae5f0f44986b07a204c49cacd143a8dcb60ce00119eecf35d74d61c5ca5c",
+    "pages": [
+      "BEN: {PLAYER}, unser Kampf ist… SVENJA: eine unbezahlbare Erfahrung!",
+      "BEN: Es wäre schön, wenn… SVENJA: wir das wiederholen könnten!"
+    ]
+  },
+  "MatchCall_Text_Juan1": {
+    "english_sha256": "1754e9751bc90c3200e0d63c0eb59225c2d818d80d965e6aa00fb10d7307c7db",
+    "pages": [
+      "JUAN: Hmm… {PLAYER}{KUN}… Was gibt’s?",
+      "Unser Kampf erinnerte mich an die Zeit, als ich zum ersten Mal auf WASSILI traf.",
+      "Vielleicht schaffst du es, WASSILI zu besiegen!"
+    ]
+  },
+  "MatchCall_Text_Juan2": {
+    "english_sha256": "3d89b9abc17dc3c62d2de31d688165f3160040049b6501b6035de9290e0ba6c2",
+    "pages": [
+      "JUAN: Haha… {PLAYER}{KUN}… Du hast dein Ziel endlich erreicht.",
+      "Ich lag also richtig, in dir ein großes Talent zu sehen…",
+      "Ich hoffe, dich noch einmal zu treffen, da du den Gipfel der",
+      "Stärke und des Prestiges erklommen hast."
+    ]
+  },
+  "MatchCall_Text_Juan3": {
+    "english_sha256": "103dcffe95edf0736f0e9be363b36f499e837323cc0a32424893af9457e19f33",
+    "pages": [
+      "JUAN: Hoho… {PLAYER}{KUN}…",
+      "Unsere ARENA von XENEROVILLE ist endlich wieder geöffnet.",
+      "Du bist herzlich eingeladen, mich jederzeit zu besuchen."
+    ]
+  },
+  "MatchCall_Text_Juan4": {
+    "english_sha256": "2fcd05cddab2137356712af9d2ed2de3fcfac3f0d811a55c696819fc1c8d0034",
+    "pages": [
+      "JUAN: {PLAYER}{KUN}…",
+      "So wie die himmlischste Musik berührt auch unser Kampf das Innerste in mir…",
+      "Schließe ich meine Augen, sehe ich deine Bewegungen wie eine Melodie."
+    ]
+  },
+  "MatchCall_Text_BrendanRayquazaCall": {
+    "english_sha256": "c6a79a584d41dcef18510c00b90ee013dbae3748a5a4563f0007130981b4f0d9",
+    "pages": [
+      "… … … … … … … … … … … Piep!",
+      "BRIX: Hey, {PLAYER}!",
+      "Ich war vor kurzem in FLOSSBRUNN.",
+      "Da habe ich am Himmel ein riesiges grünes POKéMON fliegen sehen!",
+      "So etwas Unglaubliches habe ich noch nie zuvor gesehen.",
+      "Ich wünschte, du hättest es auch gesehen, {PLAYER}!",
+      "… … … … … … … … … … … Klick!"
+    ]
+  },
+  "MatchCall_Text_May15": {
+    "english_sha256": "725892d85c553127f2d9236f6ff693199b95bc87f86b5c39e69fb81f09bc2eae",
+    "pages": [
+      "MAIKE: In ganz HOENN gibt es keinen TRAINER, der deinen Namen nicht kennt, {PLAYER}{KUN}!",
+      "Und wenn ich den Leuten erzähle, dass ich mit dir befreundet bin, {PLAYER}{KUN}… Dann sind sie alle überrascht!"
+    ]
+  },
+  "MatchCall_Text_Brendan15": {
+    "english_sha256": "1738e0282730248b2ff30b8cd6ad1235933ed8754f279ecf838d097f46188a67",
+    "pages": [
+      "BRIX: In ganz HOENN gibt es keinen TRAINER, der deinen Namen nicht kennt, {PLAYER}!",
+      "Und wenn ich den Leuten erzähle, dass ich mit dir befreundet bin, {PLAYER}… Dann sind sie alle neidisch!"
+    ]
+  },
+  "MatchCall_Text_Wally1": {
+    "english_sha256": "d6e17348a4ee863cfb916ac5e8f012782c020df60668918fed1bbaa4ea875668",
+    "pages": [
+      "HEIKO: Oh, {PLAYER}!",
+      "Meine Gesundheit verbessert sich und ich werde immer fitter.",
+      "Ich hoffe, bald ein so guter TRAINER zu sein wie du, {PLAYER}!"
+    ]
+  },
+  "MatchCall_Text_Wally5": {
+    "english_sha256": "903fb284a7ae2f62f91744a24d356bc482940d89c6a88f391f4c1aae055f38ed",
+    "pages": [
+      "HEIKO: {PLAYER}? Es ist einfach unglaublich! Erinnerst du dich an das TRASLA? Es hat sich entwickelt, {PLAYER}!!!",
+      "Vielleicht habe ich ja Talent…",
+      "Aber das sollte mir besser nicht zu Kopf steigen!",
+      "Schließlich ist das die Leistung des POKéMON. Das muss man loben!"
+    ]
+  },
+  "MatchCall_Text_Norman6": {
+    "english_sha256": "d36c75c02edb07842af51813e077731e039cf964800f4bca0a895867b1cdb2b8",
+    "pages": [
+      "VATER: Hiyaa! Haah! Kyaaaiii!",
+      "Oh… {PLAYER}!",
+      "Du hast mich mitten im Training mit meinen POKéMON erwischt."
+    ]
+  },
+  "MatchCall_Text_Norman7": {
+    "english_sha256": "e192adde8d78001eaa1ea3bcb8bd3b238e8f78b7e08863f331fb3aefa87ed915",
+    "pages": [
+      "VATER: {PLAYER}!",
+      "Wer hätte gedacht, dass du eines Tages der CHAMP der POKéMON LIGA werden würdest…",
+      "Okay! Ich werde dir in nichts nachstehen!"
+    ]
+  },
+  "MatchCall_Text_Norman8": {
+    "english_sha256": "ba0f7456a1863019cc858b74612a879d1933fac167d7138485dc6eafe9e2db19",
+    "pages": [
+      "VATER: Hm? {PLAYER}?",
+      "Dieses Mal werde ich dich zu einem Kampf herausfordern.",
+      "Ich warte in der ARENA von BLÜTENBURG auf dich. Du kannst jederzeit vorbeikommen."
+    ]
+  },
+  "MatchCall_Text_Norman9": {
+    "english_sha256": "73b387b53d7ad8a36db191838d288ffc234de710422590dadbb3850236374678",
+    "pages": [
+      "VATER: {PLAYER}… Du erstaunst mich! Wie hoch wirst du noch fliegen?"
+    ]
+  },
+  "MatchCall_Text_UnusedProfBirch": {
+    "english_sha256": "68681bb08e74e8007a2c4572391d6b6b5f9430dbb07f87850662a5bec7fd67bf",
+    "pages": [
+      "PROF. BIRK: Mit dem POKéDEX und dem POKéNAV macht die Erforschung der POKéMON gleich noch mehr Spaß, oder?"
+    ]
+  },
+  "MatchCall_Text_MrStone5": {
+    "english_sha256": "ebd26ecb47b6880b8542a28e12b7f8eef228128aae8105c28d21f5da09e4fdaa",
+    "pages": [
+      "MR. TRUMM: Hallo, hallo, {PLAYER}{KUN}!",
+      "Jemand aus BLÜTENBURG CITY hat mir gesagt, dass du NORMANs Kind bist!",
+      "Kein Wunder, dass du so wohlgeraten bist!"
+    ]
+  }
+}

@@ -1,0 +1,2928 @@
+{
+  "data/scripts/contest_hall.inc": {
+    "LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests": [
+      [
+        "Hello!\\pThis reception counter is only\\nfor 4-player POKéMON CONTESTS.$",
+        "Hallo!\\pAn diesem Schalter melden\\nsich nur Vierergruppen für\\lPOKéMON-WETTBEWERBE an.$"
+      ]
+    ],
+    "ContestHall_Text_EntryXTrainersMon": [
+      [
+        "MC: Entry No. {STR_VAR_2}!\\n{STR_VAR_1}'s {STR_VAR_3}!$",
+        "MC: Teilnehmer Nr. {STR_VAR_2}!\\n{STR_VAR_3} von {STR_VAR_1}!$"
+      ]
+    ],
+    "ContestHall_Text_OnlyRegister4Players": [
+      [
+        "I only register four players for\\nPOKéMON CONTESTS.\\pIf three other players link up, all\\nfour may enter the same CONTEST.\\pWould you like to take part?$",
+        "Ich nehme nur Anmeldungen\\nfür POKéMON-WETTBEWERBE\\lmit vier Spielern an.\\pWenn du dich mit drei anderen\\nSpielern verbindest, könnt ihr alle\\lam selben WETTBEWERB teilnehmen.\\pMöchtest du mitmachen?$"
+      ]
+    ],
+    "LilycoveCity_ContestLobby_Text_EnterContest2": [
+      [
+        "Would you like to enter a CONTEST?$",
+        "Möchtest du an einem\\nWETTBEWERB teilnehmen?$"
+      ]
+    ],
+    "LilycoveCity_ContestLobby_Text_Explain4PlayerContest": [
+      [
+        "When four players are ready, connect\\nover a Game Link cable, and register\\lwith me, please.\\pPlease choose the same CONTEST\\nas your fellow contestants.\\pThe CONTEST begins as soon as all\\nplayers register their entry.\\pAfter that, the usual CONTEST rules\\napply.$",
+        "Wenn alle vier Spieler bereit\\nsind, verbindet euch mit dem Game\\lLink-Kabel und meldet euch bei mir an.\\pWählt bitte alle\\ndenselben WETTBEWERB.\\pSobald alle angemeldet sind,\\nbeginnt der WETTBEWERB.\\pDann gelten die üblichen\\nRegeln für WETTBEWERBE.$"
+      ]
+    ],
+    "LilycoveCity_ContestLobby_Text_EnterWhichContest2": [
+      [
+        "Which CONTEST would you like to enter?$",
+        "An welchem WETTBEWERB\\nmöchtest du teilnehmen?$"
+      ]
+    ],
+    "LilycoveCity_ContestLobby_Text_EnterWhichPokemon2": [
+      [
+        "Which POKéMON would you like to enter?$",
+        "Welches POKéMON\\nmöchtest du anmelden?$"
+      ]
+    ],
+    "LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2": [
+      [
+        "We hope you will participate another\\ntime.$",
+        "Wir hoffen, dass du ein\\nanderes Mal teilnimmst.$"
+      ]
+    ],
+    "LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain": [
+      [
+        "Transmission error.\\nPlease try again.$",
+        "Übertragungsfehler.\\nBitte versuche es erneut.$"
+      ]
+    ]
+  },
+  "data/text/contest_link.inc": {
+    "gTest_MissedTurn": [
+      [
+        "Missed turn$",
+        "Ausgesetzt$"
+      ]
+    ],
+    "gText_WinnerIsPlayersMon": [
+      [
+        "The winner is {STR_VAR_1}'s {STR_VAR_2}!{PAUSE_UNTIL_PRESS}$",
+        "Gewinner:\\n{STR_VAR_2} von {STR_VAR_1}!{PAUSE_UNTIL_PRESS}$"
+      ]
+    ],
+    "gText_MostImpressiveMon": [
+      [
+        "The most impressive POKéMON:\\n{STR_VAR_1}'s {STR_VAR_2}{PAUSE_UNTIL_PRESS}$",
+        "Das beeindruckendste POKéMON:\\n{STR_VAR_2} von {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
+      ]
+    ],
+    "gText_LinkTVProgramWillNotBeMadeTrainerLost": [
+      [
+        "A link TV program will not be made\\nbecause the TRAINER lost.{PAUSE_UNTIL_PRESS}$",
+        "Der TRAINER hat verloren.\\nDie TV-Sendung entfällt.{PAUSE_UNTIL_PRESS}$"
+      ]
+    ],
+    "gText_WinnerIsPlayersMonCongrats": [
+      [
+        "The winner is {STR_VAR_1}'s {STR_VAR_2}!\\nCongratulations!$",
+        "Sieger: {STR_VAR_2} von {STR_VAR_1}!\\nHerzlichen Glückwunsch!$"
+      ]
+    ]
+  },
+  "data/text/contest_painting.inc": {
+    "gContestHallPaintingCaption": [
+      [
+        "{STR_VAR_1}\\n{STR_VAR_2}'s {STR_VAR_3}$",
+        "{STR_VAR_1}\\n{STR_VAR_3} von {STR_VAR_2}$"
+      ]
+    ],
+    "gContestPaintingContest": [
+      [
+        "CONTEST$",
+        "WETTBEWERB$"
+      ]
+    ]
+  },
+  "data/text/contest_strings.inc": {
+    "gText_MonWasWatchingOthers": [
+      [
+        "{STR_VAR_1} was watching\\nthe others.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} beobachtet\\ndie anderen.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_AllOutOfAppealTime": [
+      [
+        "We're all out of\\nAppeal Time!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Soweit zur\\nAusdruckskraft!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_AnticipationSwelledForMonsAppealNext2": [
+      [
+        "Anticipation swelled for\\n{STR_VAR_1}'s appeal next.$",
+        "Heiß ersehnt: Der Aus-\\ndruck von {STR_VAR_1}.$"
+      ]
+    ],
+    "gText_MonsXChangedPerceptions": [
+      [
+        "{STR_VAR_1}'s {STR_VAR_3}\\nchanged perceptions.$",
+        "{STR_VAR_3} ändert den\\nBlick auf {STR_VAR_1}.$"
+      ]
+    ],
+    "gText_JudgeLookedAtMonExpectantly": [
+      [
+        "The JUDGE looked at\\n{STR_VAR_1} expectantly.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Der JUROR betrachtet\\n{STR_VAR_1} interessiert.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_AppealComboWentOverWell": [
+      [
+        "The appeal combo went\\nover well.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Die Combo der Ausdrücke\\nkam gut an.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_AppealComboWentOverVeryWell": [
+      [
+        "The appeal combo went\\nover very well.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Die Combo der Ausdrücke\\nkam sehr gut an.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_AppealComboWentOverExcellently": [
+      [
+        "The appeal combo went\\nover excellently.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Die Combo der Ausdrücke\\nkam exzellent an.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonManagedToAvertGaze": [
+      [
+        "{STR_VAR_1} managed to\\navert its gaze.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} gelingt es,\\nden Blick abzuwenden.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonManagedToAvoidSeeingIt": [
+      [
+        "{STR_VAR_1} managed to\\navoid seeing it.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} wandte den\\nBlick erfolgreich ab.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonIsntFazedByThatSortOfThing": [
+      [
+        "{STR_VAR_1} isn't fazed\\nby that sort of thing.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} lässt sich\\ndavon nicht ablenken.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonBecameALittleDistracted": [
+      [
+        "{STR_VAR_1} became a\\nlittle distracted.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} wurde etwas\\nunruhig.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_TriedToStartleOtherPokemon": [
+      [
+        "It tried to startle the\\nother POKéMON.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Es versucht, die anderen\\nPKMN zu erschrecken.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonLookedDownOutOfDistraction": [
+      [
+        "{STR_VAR_1} looked down\\nout of distraction.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} blickt\\nirritiert zu Boden.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonTurnedBackOutOfDistraction": [
+      [
+        "{STR_VAR_1} turned back\\nout of distraction.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} dreht sich\\nirritiert um.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonCouldntHelpUtteringCry": [
+      [
+        "{STR_VAR_1} couldn't help\\nuttering a cry.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} kann einen \\nLaut nicht unterdrücken.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonCouldntHelpLeapingUp": [
+      [
+        "{STR_VAR_1} couldn't help\\nleaping up.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} kann nicht\\nanders und springt auf.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonTrippedOutOfDistraction": [
+      [
+        "{STR_VAR_1} tripped over\\nout of distraction.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} ist so irri-\\ntiert, dass es stolpert.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonWasTooNervousToMove": [
+      [
+        "{STR_VAR_1} was too\\nnervous to move.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} ist zu nervös,\\num etwas vorzuführen.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_ButItMessedUp2": [
+      [
+        "But it messed up.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Es hatte keinen Erfolg.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_ButItFailedToMakeTargetNervous": [
+      [
+        "But it failed to make\\nthe target nervous.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Es konnte keine\\nNervosität erzeugen.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_ButItFailedToMakeAnyoneNervous": [
+      [
+        "But it failed to make\\nanyone nervous.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Aber es konnte niemanden\\nnervös machen.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_ButItWasIgnored": [
+      [
+        "But it was ignored…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Es wurde ignoriert…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_CouldntImproveItsCondition": [
+      [
+        "But it couldn't improve\\nits condition…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Es konnte seinen Aus-\\ndruck nicht verstärken…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_BadConditionResultedInWeakAppeal": [
+      [
+        "Its bad condition\\nresulted in a weak appeal.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Schwacher Ausdruck we-\\ngen schlechter Kondition.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonWasUnaffected": [
+      [
+        "{STR_VAR_1} was\\nunaffected.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} blieb\\nunbeeindruckt.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_RepeatedAppeal": [
+      [
+        "{STR_VAR_1} disappointed\\nby repeating an appeal.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} enttäuscht\\ndurch Wiederholung.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonsXWentOverGreat": [
+      [
+        "{STR_VAR_1}'s {STR_VAR_3}\\nwent over great.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Die {STR_VAR_3} von\\n{STR_VAR_1} war sehr gut.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonsXDidntGoOverWell": [
+      [
+        "{STR_VAR_1}'s {STR_VAR_3}\\ndidn't go over well here…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Die {STR_VAR_3} von\\n{STR_VAR_1} war nicht gut.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonsXGotTheCrowdGoing": [
+      [
+        "{STR_VAR_1}'s {STR_VAR_3}\\ngot the crowd going.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} begeistert\\nmit {STR_VAR_3} alle!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonCantAppealNextTurn": [
+      [
+        "{STR_VAR_1} can't appeal\\nnext turn…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_1} setzt in der \\nfolgenden Runde aus.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_AttractedCrowdsAttention": [
+      [
+        "It attracted the crowd's\\nattention.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Die Aufmerksamkeit des\\nPublikums liegt auf ihm.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_CrowdContinuesToWatchMon": [
+      [
+        "The crowd continues to\\nwatch {STR_VAR_3}.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Das Publikum beobachtet\\nweiterhin {STR_VAR_3}.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_MonsMoveIsIgnored": [
+      [
+        "{STR_VAR_1}'s\\n{STR_VAR_2} is ignored.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "{STR_VAR_2} von\\n{STR_VAR_1} sah keiner.{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ],
+    "gText_Tension": [
+      [
+        "TENSION$",
+        "SPANNUNG$"
+      ]
+    ],
+    "gText_CheapenedMonsAppeal": [
+      [
+        "It cheapened\\n{STR_VAR_2}'s appeal.$",
+        "{STR_VAR_2} wurde\\nabgewertet.$"
+      ]
+    ],
+    "gText_StoleAttentionAwayFromMon": [
+      [
+        "It stole attention away\\nfrom {STR_VAR_2}.$",
+        "Niemand achtet mehr\\nauf {STR_VAR_2}.$"
+      ]
+    ],
+    "gText_CheapenedMonsAppeal2": [
+      [
+        "It cheapened\\n{STR_VAR_2}'s appeal.$",
+        "{STR_VAR_2} wurde\\nabgewertet.$"
+      ]
+    ]
+  },
+  "data/text/tv.inc": {
+    "gTVBravoTrainerText00": [
+      [
+        "Yeah!\\nIt's BRAVO TRAINER time!\\pToday, we're going to profile a POKéMON\\nbelonging to {STR_VAR_1}.\\pNow, this POKéMON boasts a {STR_VAR_3}\\nRank in the {STR_VAR_2} Category.$",
+        "Yeah! Es ist BRAVO TRAINER Zeit!\\pHeute stellen wir ein POKéMON vor,\\ndas zu {STR_VAR_1} gehört.\\pDieses POKéMON hat eine\\n{STR_VAR_2}-Wertung in der\\l{STR_VAR_3}-Klasse bekommen.$"
+      ]
+    ],
+    "BravoTrainerBattleTower_Text_Intro": [
+      [
+        "Yeah!\\nIt's BRAVO TRAINER time!\\pToday, we're going to profile {STR_VAR_1},\\nwho took the BATTLE TOWER challenge!\\pFor the challenge, {STR_VAR_1} entered\\none wicked {STR_VAR_2}.$",
+        "Yeah! Es ist BRAVO TRAINER Zeit!\\pHeute geht es um den\\nDUELLTURM. {STR_VAR_1}\\lhat sich der Herausforderung\\lim DUELLTURM gestellt!\\pBei dieser Begegnung hatte\\n{STR_VAR_1} das listige\\l{STR_VAR_2} mitgebracht.$"
+      ]
+    ],
+    "BravoTrainerBattleTower_Text_Won": [
+      [
+        "The twosome won it all by defeating\\n{STR_VAR_1}'s {STR_VAR_2} thoroughly.\\lBravo, TRAINER!\\pKnocking off even {STR_VAR_1}…\\nIt defies belief! Simply astounding!\\pWe asked the TRAINER for impressions\\non the moment of glory.$",
+        "Die beiden haben gewonnen, indem sie\\n{STR_VAR_2} von {STR_VAR_1}\\lklar besiegt haben. Bravo, TRAINER!\\pSogar {STR_VAR_1} wurde\\nbesiegt… Das ist unglaublich!\\lEinfach unglaublich!\\pWir haben den TRAINER\\nnach den Eindrücken im\\lMoment des Sieges gefragt.$"
+      ]
+    ],
+    "BravoTrainerBattleTower_Text_LostFinal": [
+      [
+        "After a string of wins, the pair finally\\nsuccumbed to {STR_VAR_1}'s {STR_VAR_2},\\ltheir final hurdle.\\pNice try, TRAINER!\\pStill, you have to give credit.\\nYou don't see many famous combinations\\llike {STR_VAR_1} and {STR_VAR_2}.\\pWe asked the TRAINER for impressions\\non battling the celebrity pair.$",
+        "Nach einer Reihe von Siegen\\nmusste sich das Paar schließlich\\ldoch {STR_VAR_2} von\\l{STR_VAR_1} geschlagen geben.\\pNetter Versuch, TRAINER!\\pMan sieht nicht oft so\\nein wunderbares Team wie\\l{STR_VAR_1} und {STR_VAR_2}.\\lDas könnt ihr glauben!\\pWir haben den TRAINER\\ngefragt, wie es war, gegen\\ldieses Super-Paar zu kämpfen.$"
+      ]
+    ],
+    "gTVFanClubOpinionsText03": [
+      [
+        "And let's see…\\nWhat was it about that {STR_VAR_2}\\lthat so attracted {STR_VAR_1}?\\p… … … … … … … …\\p“{STR_VAR_3}!”\\pWhoa! Such a spectacular declaration!\\pThe TRAINER's love for the {STR_VAR_2}\\ncomes across loud and clear!$",
+        "Sehen wir mal weiter… Und was\\ngenau findet {STR_VAR_1} so\\lanziehend an {STR_VAR_2}?\\p… … … … … … … …\\p“{STR_VAR_3}!”\\pHeiaaa! Was für eine\\nspektakuläre Erklärung!\\pDie Liebe dieses TRAINERs\\nzu seinem {STR_VAR_2}\\lwird mehr als deutlich!$"
+      ]
+    ],
+    "gTVRecentHappeningsText05": [
+      [
+        "{STR_VAR_1} has recounted a wonderful\\ntale involving POKéMON.\\pAnd now {STR_VAR_1}'s tale is indelibly\\netched into your soul, too.\\pThat's it for today.\\nPlease tune in next time.$",
+        "{STR_VAR_1} hat uns\\neine wundervolle Geschichte\\lmit POKéMON erzählt.\\pUnd nun hat sich die Geschichte\\nvon {STR_VAR_1} tief in\\lunsere Seelen eingebrannt.\\pDas war es für heute. Bitte schaltet\\nauch nächstes Mal wieder ein.$"
+      ]
+    ],
+    "gTVMassOutbreakText00": [
+      [
+        "Greetings!\\nIt's time for POKéMON NEWS.\\pWe've just received word of a very\\nrare occurrence.\\pThere have been reports of a mass\\noutbreak of {STR_VAR_2} in the vicinity\\lof {STR_VAR_1}.\\p{STR_VAR_2}, as you're probably aware,\\nis known as a POKéMON that's rare\\land hard to find.\\pIt sounds like a rare opportunity to\\nsee the mystifying outbreak of\\l{STR_VAR_2} in the wild.\\pThat's the news on POKéMON NEWS.$",
+        "Guten Tag, meine Damen und Herren!\\nHier sind die POKéMON NACHRICHTEN.\\pWir haben soeben von einem sehr\\nseltenen Ereignis erfahren.\\pEs wird berichtet, dass es in der\\nUmgebung von {STR_VAR_1}\\lzu einem Massenaufkommen\\lvon {STR_VAR_2} kam.\\p{STR_VAR_2}, das ist\\nbestimmt jedem bekannt, ist\\lein seltenes POKéMON, das nur\\lsehr schwer zu finden ist.\\pDas scheint eine seltene Gelegenheit\\nzu sein, den Ausbruch von wilden\\l{STR_VAR_2} zu beobachten.\\pDas waren die POKéMON NACHRICHTEN.$"
+      ]
+    ],
+    "gTVNameRaterText00": [
+      [
+        "And now, it's time for…\\nTHE NAME RATER SHOW.\\pI tell your POKéMON's fortune from\\nthe nickname you've bestowed.\\pAdvice is what I have to give, and it is\\nhelpful advice that I offer.\\pToday, I shall do a reading of\\nthe nickname {STR_VAR_3} of {STR_VAR_1}'s\\lPOKéMON {STR_VAR_2}.\\pHmhm…\\pHmm…\\nThis nickname is…$",
+        "Und nun ist es wieder Zeit\\nfür… DIE NAMENBEWERTER SHOW\\pIch sage die Zukunft eures POKéMON\\nanhand seines Kosenamens vorher.\\pRatschläge habe ich zu geben und\\nhilfreiche Ratschläge biete ich an.\\pHeute basiert meine Prophezeiung\\nauf dem Kosenamen {STR_VAR_3}\\ldes POKéMON {STR_VAR_2}\\lvon {STR_VAR_1}.\\pHmhm…\\pHmm… Dieser Kosename…$"
+      ]
+    ],
+    "gTVPokemonAnglerText00": [
+      [
+        "{STR_VAR_2} ANGLER\\pANNOUNCER: Hello! Today, we'll get tips\\non fishing for {STR_VAR_2}.\\pGURU, what advice can you give for\\ncatching {STR_VAR_2}?\\pGURU: Hm? Catching {STR_VAR_2}?\\nWell, let me tell you, be patient and\\lwait. That's the bottom line.\\pDo you see {STR_VAR_1} over there?\\nThat TRAINER makes a good example.\\pThat TRAINER's already had\\n{STR_VAR_3} POKéMON get away.\\pBut there {STR_VAR_1} waits. No giving up.\\nThat's the law for catching {STR_VAR_2}.\\pANNOUNCER: I see…\\pOh! {STR_VAR_1} has finally landed an\\nelusive {STR_VAR_2}!\\pThe TRAINER appears close to tears\\nout of sheer joy!\\pSeeing that elated look, I'm getting\\nthe itch to go fishing, too!\\pViewers, why not take this as a cue to\\ntry some {STR_VAR_2} fishing?\\pUntil our next broadcast, farewell and\\ngood fishing to you all!$",
+        "{STR_VAR_2}-ANGLER\\pMODERATOR: Hallo! Heute gibt es Tipps\\nzum Angeln von {STR_VAR_2}.\\pGURU, welchen Tipp zum Fang von\\n{STR_VAR_2} haben Sie für uns?\\pGURU: Hm? Ein {STR_VAR_2}\\nfangen? Nun, zunächst sind\\lGeduld und Ausdauer gefragt.\\lDas ist das Wichtigste.\\pSehen Sie {STR_VAR_1}\\ndort drüben? Dieser TRAINER\\list ein gutes Beispiel.\\pDer TRAINER hat bereits\\n{STR_VAR_3} POKéMON\\lentkommen lassen.\\pAber {STR_VAR_1} wartet ab. Gibt\\nnicht auf. Das ist die erste Regel\\lbeim Angeln von {STR_VAR_2}.\\pMODERATOR: Ich verstehe…\\pOh! {STR_VAR_1} hat\\nendlich das extrem schnelle\\l{STR_VAR_2} gefangen!\\pDer TRAINER ist den\\nTränen nahe vor Freude!\\pWenn ich diesen begeisterten\\nAusdruck sehe, möchte\\lich auch angeln gehen.\\pZuschauer, warum nutzen\\nSie nicht die Chance, einige\\l{STR_VAR_2} zu fischen?\\pBis zur nächsten Sendung\\nleben Sie wohl und Petri heil!$"
+      ]
+    ],
+    "gTVPokemonAnglerText01": [
+      [
+        "{STR_VAR_2} ANGLER\\pANNOUNCER: Hello! Today, we'll get tips\\non fishing for {STR_VAR_2}.\\pGURU, what advice can you give for\\ncatching {STR_VAR_2}?\\pGURU: Hm? Catching {STR_VAR_2}?\\nWell, let me tell you, use your fishing\\lROD with vigor!\\pDo you see {STR_VAR_1} over there?\\nSee how the ROD is handled?\\pThat TRAINER's already caught\\n{STR_VAR_3} in a row.\\pANNOUNCER: It's incredible!\\nIt looks like a storm…\\pSeeing technique of that caliber, I'm\\ngetting the itch to go fishing, too.\\pViewers, why not take this as a cue to\\ntry some {STR_VAR_2} fishing?\\pUntil our next broadcast, farewell and\\ngood fishing to you all!$",
+        "{STR_VAR_2}-ANGLER\\pMODERATOR: Hallo! Heute gibt es Tipps\\nzum Angeln von {STR_VAR_2}.\\pGURU, welchen Tipp zum Fang von\\n{STR_VAR_2} haben Sie für uns?\\pGURU: Hm? {STR_VAR_2}\\nfangen? Nun, setzen Sie Ihre\\lANGEL mit viel Kraft ein.\\pSehen Sie {STR_VAR_1}\\ndort drüben? Wie hier die\\lANGEL gehandhabt wird?\\pDer TRAINER hat bereits\\n{STR_VAR_3} fangen können.\\pMODERATOR: Das ist unglaublich!\\nEs wirkt wie ein Sturm…\\pWenn ich solche Techniken beobachte,\\nmöchte ich auch sofort angeln gehen.\\pZuschauer, warum nutzen\\nSie nicht die Chance, einige\\l{STR_VAR_2} zu fischen?\\pBis zur nächsten Sendung\\nleben Sie wohl und Petri heil!$"
+      ]
+    ],
+    "gTVPokemonTodayFailedText00": [
+      [
+        "Hello!\\pIt's time for POKéMON TODAY!\\pBIG SIS: Hi! Is everyone peachy and\\nperky today?\\pToday, we're going to look at {STR_VAR_1}'s\\nPOKéMON {STR_VAR_2}!\\pBIG BRO: Yeah! That's what we're going\\nto do!$",
+        "Hallo!\\pWillkommen bei POKéMON HEUTE!\\pSCHWESTER: Hallo! Alles\\ngesund und munter?\\pHeute werfen wir einen Blick auf\\ndas POKéMON {STR_VAR_2}\\lvon {STR_VAR_1}!\\pBRUDER: Yeah! Genau\\ndas werden wir tun!$"
+      ]
+    ],
+    "gTVPokemonTodaySuccessfulText00": [
+      [
+        "Hello!\\pIt's time for POKéMON TODAY!\\pBIG SIS: Hi! Is everyone peachy and\\nperky today?\\pToday, we're going to look at {STR_VAR_1}'s\\nPOKéMON {STR_VAR_2}!\\pBIG BRO: Yeah! That's what we're going\\nto do!$",
+        "Hallo!\\pWillkommen bei POKéMON HEUTE!\\pSCHWESTER: Hallo! Alles\\ngesund und munter?\\pHeute werfen wir einen Blick auf\\ndas POKéMON {STR_VAR_2}\\lvon {STR_VAR_1}!\\pBRUDER: Yeah! Genau\\ndas werden wir tun!$"
+      ]
+    ],
+    "gTVPokemonTodaySuccessfulText01": [
+      [
+        "BIG SIS: {STR_VAR_1} gave the nickname\\n{STR_VAR_3} to the {STR_VAR_2}!\\pIt sounds like {STR_VAR_3} is getting\\ngood, loving care!$",
+        "SCHWESTER: {STR_VAR_1} hat\\n{STR_VAR_2} den Kosenamen\\l{STR_VAR_3} gegeben!\\p{STR_VAR_3} scheint wirklich\\nliebevoll behandelt zu werden.$"
+      ]
+    ],
+    "gTVPokemonTodaySuccessfulText05": [
+      [
+        "BIG SIS: {STR_VAR_1}'s {STR_VAR_2} is a\\nmemorable POKéMON because it took an\\linvaluable MASTER BALL to catch!\\pBIG BRO: Wow! That's mega-awesome!\\pBIG SIS: {STR_VAR_1} must have really\\nwanted that {STR_VAR_2}, for sure!$",
+        "SCHWESTER: {STR_VAR_2}\\nvon {STR_VAR_1} ist ein\\lbemerkenswertes POKéMON, da\\pes nur mit dem unfehlbaren\\nMEISTERBALL gefangen werden konnte!\\pBRUDER: Wow! Das ist\\nmega-beeindruckend!\\pSCHWESTER: {STR_VAR_1}\\nmuss {STR_VAR_2} wirklich\\lgewollt haben! Mit Sicherheit!$"
+      ]
+    ],
+    "gTVPokemonTodaySuccessfulText06": [
+      [
+        "BIG BRO: Then to give the nickname\\n{STR_VAR_3} to that {STR_VAR_2}…\\pYou really get a good idea about\\n{STR_VAR_1}'s TRAINER sense.\\pBIG SIS: I second that notion!$",
+        "BRUDER: Und dann erhält\\n{STR_VAR_2} auch noch den\\lKosenamen {STR_VAR_3}…\\pDas ermöglicht einen guten\\nEinblick in die Einstellung\\lvon TRAINER {STR_VAR_1}.\\pSCHWESTER: Das sehe ich auch so!$"
+      ]
+    ],
+    "gTVPokemonTodaySuccessfulText09": [
+      [
+        "As far as I know, no TRAINER has ever\\ngiven the nickname {STR_VAR_2} to their\\l{STR_VAR_1}!\\pBIG BRO: That just goes to show what\\ngreat taste the TRAINER has in picking\\lnicknames!$",
+        "Soweit ich weiß, hat noch kein TRAINER\\njemals seinem {STR_VAR_1} den\\lKosenamen {STR_VAR_2} gegeben!\\pBRUDER: Das zeigt doch nur,\\nwelch einen hervorragenden\\lGeschmack der TRAINER bei der\\lWahl des Kosenamens bewies!$"
+      ]
+    ],
+    "SmartShopper_Text_ThirdItem": [
+      [
+        "CLERK: And, the TRAINER also bought\\n{STR_VAR_3} of the item {STR_VAR_2}.$",
+        "VERKÄUFER: Und der TRAINER kaufte\\nvon dem Item {STR_VAR_2}\\l{STR_VAR_3} Exemplare.$"
+      ]
+    ],
+    "gTVTodaysRivalTrainerText10": [
+      [
+        "Today's rival TRAINER is {STR_VAR_1},\\nwho's on a ferry now.\\p{STR_VAR_1} has so far registered\\n{STR_VAR_2} POKéMON in the POKéDEX.$",
+        "Unser heutiger Rivale ist TRAINER\\n{STR_VAR_1}. Er befindet\\lsich gerade auf einer Fähre.\\p{STR_VAR_1} hat bis jetzt\\n{STR_VAR_2} POKéMON\\lim POKéDEX verzeichnet.$"
+      ],
+      [
+        "$",
+        "$"
+      ]
+    ],
+    "TrendWatcher_Text_MaleTaughtMePhrase": [
+      [
+        "Old man: {STR_VAR_1} {STR_VAR_2}\\nwas what {STR_VAR_3} from LITTLEROOT\\ltaught me as being trendy…$",
+        "Alter Mann: {STR_VAR_3}\\naus WURZELHEIM hat mir\\lverraten, dass {STR_VAR_1}\\l{STR_VAR_2} angesagt sei…$"
+      ]
+    ],
+    "TrendWatcher_Text_FemaleTaughtMePhrase": [
+      [
+        "Old man: {STR_VAR_1} {STR_VAR_2}\\nwas what {STR_VAR_3} from LITTLEROOT\\ltaught me as being trendy…$",
+        "Alter Mann: {STR_VAR_3}\\naus WURZELHEIM hat mir\\lverraten, dass {STR_VAR_1}\\l{STR_VAR_2} angesagt sei…$"
+      ]
+    ],
+    "TrendWatcher_Text_PhraseWasHopeless": [
+      [
+        "But it was utterly hopeless.\\p{STR_VAR_1} {STR_VAR_2} festival!\\p{STR_VAR_1} {STR_VAR_2} contest!\\pI tried teaching everyone the best\\nI could, but…\\pPerhaps the {STR_VAR_1} part just\\nwasn't right…\\pMC: Uh, excuse me, compadre, I need\\nto hear about what's in now…$",
+        "Aber es war aussichtslos:\\pIch organisierte {STR_VAR_1}\\n{STR_VAR_2}-Festivals!\\lUnd auch {STR_VAR_1}\\l{STR_VAR_2}-Wettbewerbe!\\pIch versuchte, es jedem\\nschmackhaft zu machen…\\pVielleicht passte\\n{STR_VAR_1} einfach nicht…\\pMC: Äh, Entschuldigung…\\nAber wir möchten wissen,\\lwas jetzt angesagt ist…$"
+      ]
+    ],
+    "gTVFindThatGamerText01": [
+      [
+        "{STR_VAR_1} played the {STR_VAR_2} game\\nand won a rare {STR_VAR_3} COINS.\\p“When {STR_VAR_1} comes, we need to\\nmake sure we have enough COINS.”\\pThat's what the GAME CORNER clerks\\nmutter when our gamer is in play!\\pViewers, it's best to watch your COINS\\nlike {STR_VAR_1} if you visit the GAME\\lCORNER and play the {STR_VAR_2} game.\\pThis is live from the GAME CORNER--\\nwhere you can feel the excitement!\\pThat's all for today!$",
+        "{STR_VAR_1} hat\\n{STR_VAR_2} gespielt und\\l{STR_VAR_3} MÜNZEn gewonnen.\\p“Wenn {STR_VAR_1} hier ist,\\nmüssen wir darauf achten, genug\\lMÜNZEn vorrätig zu haben.”\\pDas sagen die Angestellten\\nder SPIELHALLE, wenn\\lunser TRAINER im Spiel ist!\\pSolltet ihr die SPIELHALLE besuchen\\nund {STR_VAR_2} spielen, dann\\pachtet so gut auf eure MÜNZEn,\\nwie {STR_VAR_1} das tut.\\pDas war unser Live-Bericht\\naus der SPIELHALLE -wo euch\\lvor Spannung der Atem stockt!\\pAuf Wiedersehen bis zum nächsten Mal!$"
+      ]
+    ],
+    "gTVFindThatGamerText03": [
+      [
+        "Viewers, it's best to watch your COINS\\nlike {STR_VAR_1} if you visit the GAME\\lCORNER and play the {STR_VAR_2} game.\\pThis is live from the GAME CORNER--\\nwhere you can feel the excitement!\\pThat's all for today!$",
+        "Solltet ihr die SPIELHALLE besuchen\\nund {STR_VAR_2} spielen, dann\\pachtet so gut auf eure MÜNZEn,\\nwie {STR_VAR_1} das tut.\\pDas war unser Live-Bericht\\naus der SPIELHALLE -wo euch\\lvor Spannung der Atem stockt!\\pAuf Wiedersehen bis zum nächsten Mal!$"
+      ]
+    ],
+    "gTVThePokemonBattleSeminarText00": [
+      [
+        "THE POKéMON BATTLE SEMINAR!\\pWe examine battles to see what\\nlessons we may learn from others.\\pToday's case study is on {STR_VAR_1}'s\\nbattle.\\p{STR_VAR_1}'s {STR_VAR_2} was\\nbattling one {STR_VAR_3}…$",
+        "DAS SEMINAR FÜR POKéMON-KÄMPFE\\pWir analysieren hier Kämpfe,\\num zu schauen, was wir von\\landeren lernen können.\\pHeute nehmen wir uns den\\nKampf von {STR_VAR_1} vor.\\p{STR_VAR_2} von\\n{STR_VAR_1} hat gegen ein\\l{STR_VAR_3} gekämpft…$"
+      ]
+    ],
+    "gTVThePokemonBattleSeminarText01": [
+      [
+        "And it used the move {STR_VAR_3}\\non the {STR_VAR_2}…\\pHmm… {STR_VAR_1}!\\nThat's the wrong thing to do!$",
+        "Und es hat {STR_VAR_2}\\nmit der Attacke\\l{STR_VAR_3} angegriffen…\\pHmm… {STR_VAR_1}!\\nDas war völlig falsch.$"
+      ]
+    ],
+    "gTVWhatsNo1InHoennTodayText08": [
+      [
+        "Well, isn't that something!\\p{STR_VAR_1}!\\nYou're today's no. 1 TRAINER!\\pViewers, take heart from {STR_VAR_1}!\\nYou, too, can be no. 1 every day!$",
+        "Also, wenn das nicht ausreicht…\\p{STR_VAR_1}! Du bist\\nheute unser TRAINER Nr. 1!\\pNehmt euch ein Beispiel an\\n{STR_VAR_1}! Auch ihr\\lkönnt zur Nummer eins werden!$"
+      ]
+    ],
+    "TVSecretBaseSecrets_Text_BattledLost": [
+      [
+        "The visitor is chatting with\\n{STR_VAR_1}!\\pIt looks like they're going to\\nhave a battle!\\pAnd…\\pIt's {STR_VAR_1}!\\nThe visitor has lost!\\pThe visitor looks dejected!$",
+        "Der Besucher unterhält\\nsich mit {STR_VAR_1}.\\pEs sieht so aus, als wollten\\nsie gegeneinander antreten!\\pUnd… Und?\\p{STR_VAR_1} hat\\nden Kampf gewonnen!\\pDer Besucher sieht deprimiert aus.$"
+      ]
+    ],
+    "ContestLiveUpdates_Text_Intro": [
+      [
+        "“POKéMON CONTEST LIVE UPDATES!”\\pMC: Thanks for joining us!\\pWe're live from the just-ended\\n{STR_VAR_1} site.\\pThe hall is still filled with\\nan audience unwilling to leave.\\pSpectator: {STR_VAR_2}!\\pSpectator: {STR_VAR_3}!\\pMC: As you've just heard, the CONTEST\\nwas won by the POKéMON {STR_VAR_2}\\lof {STR_VAR_3}.\\pSpectator: {STR_VAR_2}!\\nYou're the best!\\pSpectator: {STR_VAR_3}!\\nWay to go!\\pMC: Let's hear what the fans have\\nto say about this CONTEST.$",
+        "“LIVE VON DEN POKéMON WETTBEWERBen”\\pMC: Hallo und herzlich willkommen!\\pWir berichten live von\\ndem gerade beendeten\\l{STR_VAR_1}-WETTBEWERB.\\pDie Halle ist immer noch gefüllt\\nmit einem Publikum, das sich von\\lden POKéMON nicht trennen kann.\\pZuschauer: {STR_VAR_2}!\\pZuschauer: {STR_VAR_3}!\\pMC: Da haben wir gerade die\\nNamen der Sieger gehört.\\l{STR_VAR_3} hat mit dem\\lPOKéMON {STR_VAR_2} gewonnen!\\pZuschauer: {STR_VAR_2}!\\nDu bist klasse!\\pZuschauer: {STR_VAR_3}!\\nWeiter so!!!\\pMC: Hören wir mal, was die Fans\\nüber diesen WETTBEWERB sagen.$"
+      ]
+    ],
+    "ContestLiveUpdates_Text_MoveWonderful": [
+      [
+        "Spectator: Oh…\\nThat {STR_VAR_2}'s {STR_VAR_3}!\\l{STR_VAR_2}'s {STR_VAR_3}!\\l{STR_VAR_2}'s {STR_VAR_3}!\\lHow could it be so wonderful?$",
+        "Zuschauer: Oh…\\pDie Attacke {STR_VAR_3} von\\n{STR_VAR_2}! {STR_VAR_3}\\lvon {STR_VAR_2}! {STR_VAR_3}\\lvon {STR_VAR_2}! Wie kann\\letwas nur so wundervoll sein?$"
+      ]
+    ],
+    "ContestLiveUpdates_Text_TalkAboutAnotherMon": [
+      [
+        "MC: Well, there you have it. This place\\nis full of the {STR_VAR_1}'s fans!\\pI should also mention that another\\nPOKéMON, {STR_VAR_2}'s {STR_VAR_3}, \\lcaught my eye.\\p{STR_VAR_2}'s {STR_VAR_3}…$",
+        "MC: Nun, da hört ihr es. Hier sind\\nlauter Fans von {STR_VAR_1}!\\pIch möchte aber auch erwähnen,\\ndass das {STR_VAR_3}\\lvon {STR_VAR_2} meine\\lAufmerksamkeit erregt hat.\\p{STR_VAR_3} von {STR_VAR_2}…$"
+      ]
+    ],
+    "ContestLiveUpdates_Text_LastInBothRounds": [
+      [
+        "It came dead last in both primary\\nand secondary judging.\\pI hope that {STR_VAR_1} will retrain this\\n{STR_VAR_2} and erase the shame of\\lthis undisputed last-place finish.$",
+        "In beiden Durchläufen konnte es\\nabsolut nicht überzeugen. Ich\\lhoffe, dass das {STR_VAR_2} von\\p{STR_VAR_1} demnächst besser\\nvorbereitet ist und nicht wieder\\lauf dem letzten Platz landet.$"
+      ]
+    ],
+    "ContestLiveUpdates_Text_LostBySmallMargin": [
+      [
+        "It lost to {STR_VAR_1}'s {STR_VAR_2}\\nby only a small margin.\\pIt must be heartbreaking to come\\nso close to victory only to fail.\\pI wouldn't be surprised if {STR_VAR_3}\\nwere weeping over this outcome.$",
+        "Es unterlag dem {STR_VAR_2} von\\n{STR_VAR_1} um Haaresbreite.\\pEs ist erschütternd, so kurz\\nvor dem Sieg zu scheitern.\\pIch wäre nicht erstaunt,\\nwenn {STR_VAR_3} nun\\lüber diese Niederlage weint.$"
+      ]
+    ],
+    "gTVPokemonBattleUpdateText02": [
+      [
+        "In the battle, {STR_VAR_1}'s\\n{STR_VAR_2} was a formidable force\\lusing {STR_VAR_3}!$",
+        "Das {STR_VAR_2} von\\n{STR_VAR_1} zeigte mit\\lseiner Attacke {STR_VAR_3}\\lseine beeindruckende Kraft.$"
+      ]
+    ],
+    "gTVPokemonBattleUpdateText03": [
+      [
+        "{STR_VAR_1}'s {STR_VAR_2} had a weak\\nshowing that really hurt.$",
+        "Das {STR_VAR_2} von\\n{STR_VAR_1} dagegen zeigte\\leine schmerzhafte Schwäche.$"
+      ]
+    ],
+    "gTVInSearchOfTrainersText03": [
+      [
+        "The combination of {STR_VAR_1} and\\n{STR_VAR_3} was divine!\\pThe sight of them--{STR_VAR_1} and\\n{STR_VAR_3}--selflessly supporting\\leach other in the thick of battle…\\pIt was a marvelous sight to behold!\\p{STR_VAR_2} was the move the TRAINER\\nused last in our battle.\\pThe move {STR_VAR_2} is {STR_VAR_1}\\nand {STR_VAR_3}'s sign of friendship!$",
+        "Die Kombination von {STR_VAR_1}\\nund {STR_VAR_3}\\lwar einfach göttlich!\\pSchon die Ausstrahlung von\\n{STR_VAR_1} und {STR_VAR_3}\\lließ erkennen, dass sie sich\\lgegenseitig uneingeschränkt\\lunterstützen würden.\\pEinfach eine unglaubliche Atmosphäre!\\pDer TRAINER setzte als letzte\\nAttacke {STR_VAR_2} ein.\\pDie Attacke {STR_VAR_2} ist das\\nZeichen der Freundschaft zwischen\\l{STR_VAR_1} und {STR_VAR_3}.$"
+      ]
+    ],
+    "gTVInSearchOfTrainersText08": [
+      [
+        "After our battle, we asked {PLAYER} for\\na succinct summary.\\pThe TRAINER replied, “{STR_VAR_1}.”\\p{PLAYER}'s POKéMON {STR_VAR_2} and\\n{STR_VAR_3}…\\lAnd “{STR_VAR_1}”…\\pMmm! That's deep! There's deep\\nsignificance behind that quote!\\pIt's no surprise--a good TRAINER has\\ngood things to say.\\pThat's all for today!\\nSee you again on our next broadcast!$",
+        "Nach dem Kampf baten wir {PLAYER}\\num eine kurze Stellungnahme.\\pDer TRAINER sagte: “{STR_VAR_1}”.\\pDie POKéMON {STR_VAR_2} und\\n{STR_VAR_3} von {PLAYER}…\\lUnd “{STR_VAR_1}”…\\pMmh! Sehr tiefsinnig! Da liegt ein\\ntieferer Sinn in dieser Aussage!\\pKein Wunder! Ein bedeutender TRAINER\\nwird auch bedeutende Worte sagen!\\pDas war’s für heute! Bis\\nzur nächsten Sendung!$"
+      ]
+    ]
+  },
+  "src/data/contest_opponents.h": {
+    "gDefaultContestWinners.monName": [
+      [
+        "ELECTER",
+        "FRIZZO"
+      ],
+      [
+        "TROPO",
+        "TROPI"
+      ],
+      [
+        "TUXA",
+        "UTAX"
+      ],
+      [
+        "PULSE",
+        "PLUSIMO"
+      ],
+      [
+        "SHUPUP",
+        "SHUPSI"
+      ],
+      [
+        "GOOZAN",
+        "GENSO"
+      ],
+      [
+        "LOUDED",
+        "KEELO"
+      ],
+      [
+        "KITSY",
+        "CONEC"
+      ]
+    ],
+    "gDefaultContestWinners.trainerName": [
+      [
+        "EZRA",
+        "GÜNTER"
+      ],
+      [
+        "ALLAN",
+        "ERNST"
+      ],
+      [
+        "JULIET",
+        "PIA"
+      ],
+      [
+        "BAILY",
+        "UDO"
+      ],
+      [
+        "MELANY",
+        "MIRJAM"
+      ],
+      [
+        "HANA",
+        "EVA"
+      ],
+      [
+        "BRYANT",
+        "ISEGRIM"
+      ],
+      [
+        "OMAR",
+        "HAUBERT"
+      ]
+    ]
+  },
+  "data/scripts/lilycove_lady.inc": {
+    "LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeBadThing": [
+      [
+        "Before, I think it was {STR_VAR_3}…\\p{STR_VAR_3} gave me one {STR_VAR_2},\\nsaying it was {STR_VAR_1}.\\pBut it wasn't {STR_VAR_1}.\\nNot in the least bit.$",
+        "Ich glaube, es war {STR_VAR_3}…\\p{STR_VAR_3} gab mir ein\\nExemplar von {STR_VAR_2}.\\lEs sei {STR_VAR_1}.\\pAber es war gar nicht\\n{STR_VAR_1}! Kein bisschen!$"
+      ]
+    ],
+    "LilycoveCity_PokemonCenter_1F_Text_IWillCherishThis": [
+      [
+        "Oh…\\pThat's a quite {STR_VAR_1}\\n{STR_VAR_2}…\\pIsn't it nice?\\nIt's so dreamy…\\pThank you…\\nI will cherish this…$",
+        "Oh…\\p{STR_VAR_2} ist schon\\nganz {STR_VAR_1}…\\pIst das nicht toll?\\nEinfach traumhaft…\\pVielen Dank… Ich werde\\ngut darauf Acht geben…$"
+      ]
+    ],
+    "LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY": [
+      [
+        "{STR_VAR_1} received\\none {STR_VAR_2}!$",
+        "{STR_VAR_1} erhält\\n{STR_VAR_2}!$"
+      ]
+    ],
+    "LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer": [
+      [
+        "Are you going to quit choosing\\nyour quiz answer?$",
+        "Möchtest du die Auswahl\\ndeiner Antwort abbrechen?$"
+      ]
+    ],
+    "LilycoveCity_PokemonCenter_1F_Text_ReallyImprovedThanks": [
+      [
+        "Oh, yay!\\nIt's really delighted!\\pI think it really improved {STR_VAR_1}'s\\n{STR_VAR_2} quality, too.\\pThank you so much!$",
+        "Juhuuu! Es freut sich\\nwirklich darüber!\\pOh! Die {STR_VAR_2}\\nvon {STR_VAR_1} hat\\lsich auch verbessert!\\pVielen Dank!$"
+      ]
+    ],
+    "LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock": [
+      [
+        "Awww!\\nI can't have one {POKEBLOCK}?!$",
+        "Och…\\nNicht mal einen kleinen {POKEBLOCK}?$"
+      ]
+    ]
+  },
+  "src/strings.c": {
+    "gText_ContestantsMonWon": [
+      [
+        "{STR_VAR_1}'s {STR_VAR_2} won!",
+        "Sieger ist: {STR_VAR_2} von {STR_VAR_1}!"
+      ]
+    ],
+    "gText_Berry2": [
+      [
+        " BERRY",
+        "BEERE"
+      ]
+    ],
+    "gText_50CoinsAndPrice": [
+      [
+        "  50 COINS    ¥1,000",
+        "  50 MÜNZEn    ¥1000"
+      ]
+    ],
+    "gText_500CoinsAndPrice": [
+      [
+        "500 COINS  ¥10,000",
+        "500 MÜNZEn  ¥10 000"
+      ]
+    ],
+    "gText_DexHoennTitle": [
+      [
+        "HOENN DEX",
+        "HOENN-DEX"
+      ]
+    ],
+    "gText_HOFDexRating": [
+      [
+        "Spotted POKéMON: {STR_VAR_1}!\\nOwned POKéMON: {STR_VAR_2}!\\pPROF. BIRCH's POKéDEX rating!\\pPROF. BIRCH: Let's see…\\p",
+        "Gesehene POKéMON: {STR_VAR_1}!\\nGefangene POKéMON: {STR_VAR_2}!\\pPROF. BIRK bewertet den POKéDEX!\\pPROF. BIRK: Mal sehen…\\p"
+      ]
+    ],
+    "gText_HOFDexSaving": [
+      [
+        "SAVING…\\nDON'T TURN OFF THE POWER.",
+        "SPEICHERVORGANG…\\nBITTE NICHT AUSSCHALTEN!"
+      ]
+    ],
+    "gJPText_NewTrainerHasComeToHoenn": [
+      [
+        "あらたな　トレーナーが\\nホウエンに　やってきた！",
+        "Ein neuer TRAINER ist\\nin HOENN angekommen!"
+      ]
+    ],
+    "gText_PokedexDiploma": [
+      [
+        "PLAYER: {CLEAR 0x10}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\\n\\nThis document certifies\\nthat you have successfully\\ncompleted your\\n{STR_VAR_1} POKéDEX.\\n\\n{CLEAR_TO 0x42}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK",
+        "Spieler: {CLEAR 0x10}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\\n\\n{STR_VAR_1} POKéDEX\\nDieses Dokument bescheinigt\\ndie erfolgreiche Vervoll-\\nständigung des POKéDEX.\\n\\n{CLEAR_TO 0x42}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK"
+      ]
+    ],
+    "gText_FreshWaterAndPrice": [
+      [
+        "FRESH WATER{CLEAR_TO 0x48}¥200",
+        "TAFELWASSER{CLEAR_TO 0x48}¥200"
+      ]
+    ],
+    "gText_SodaPopAndPrice": [
+      [
+        "SODA POP{CLEAR_TO 0x48}¥300",
+        "SPRUDEL{CLEAR_TO 0x48}¥300"
+      ]
+    ],
+    "gText_LemonadeAndPrice": [
+      [
+        "LEMONADE{CLEAR_TO 0x48}¥350",
+        "LIMONADE{CLEAR_TO 0x48}¥350"
+      ]
+    ],
+    "gText_TreeckoDollAndPrice": [
+      [
+        "TREECKO DOLL 1,000 COINS",
+        "GECKARBOR-PUPPE 1000 M."
+      ]
+    ],
+    "gText_TorchicDollAndPrice": [
+      [
+        "TORCHIC DOLL 1,000 COINS",
+        "FLEMMLI-PUPPE 1000 M."
+      ]
+    ],
+    "gText_MudkipDollAndPrice": [
+      [
+        "MUDKIP DOLL   1,000 COINS",
+        "HYDROPI-PUPPE 1000 M."
+      ]
+    ],
+    "gText_TM32AndPrice": [
+      [
+        "TM32{CLEAR_TO 0x48}1,500 COINS",
+        "TM32{CLEAR_TO 0x48}1500 MÜNZEn"
+      ]
+    ],
+    "gText_TM29AndPrice": [
+      [
+        "TM29{CLEAR_TO 0x48}3,500 COINS",
+        "TM29{CLEAR_TO 0x48}3500 MÜNZEn"
+      ]
+    ],
+    "gText_TM35AndPrice": [
+      [
+        "TM35{CLEAR_TO 0x48}4,000 COINS",
+        "TM35{CLEAR_TO 0x48}4000 MÜNZEn"
+      ]
+    ],
+    "gText_TM24AndPrice": [
+      [
+        "TM24{CLEAR_TO 0x48}4,000 COINS",
+        "TM24{CLEAR_TO 0x48}4000 MÜNZEn"
+      ]
+    ],
+    "gText_TM13AndPrice": [
+      [
+        "TM13{CLEAR_TO 0x48}4,000 COINS",
+        "TM13{CLEAR_TO 0x48}4000 MÜNZEn"
+      ]
+    ],
+    "gText_PokemonOrder": [
+      [
+        "POKéMON ORDER",
+        "REIHENFOLGE"
+      ]
+    ],
+    "gText_StopGivingPkmnMail2": [
+      [
+        "Stop giving the POKéMON MAIL?",
+        "Dem POKéMON doch keinen\\nBRIEF geben?"
+      ]
+    ],
+    "gText_Pokemon3": [
+      [
+        "POKeMON",
+        "POKéMON"
+      ]
+    ],
+    "gText_UpdatingSaveExternalData": [
+      [
+        "Updating save file using external\\ndata. Please wait.",
+        "Spielstand wird mit externen Daten\\naktualisiert. Bitte warten."
+      ]
+    ],
+    "gText_SaveFileUpdated": [
+      [
+        "The save file has been updated.",
+        "Spielstand aktualisiert."
+      ]
+    ],
+    "gJPText_No1MSubCircuit": [
+      [
+        "1Mサブきばんが ささっていません！",
+        "1M-Speichermodul fehlt!"
+      ]
+    ],
+    "gJPText_AreYouSureYouWantToSpinTradeMon": [
+      [
+        "{STR_VAR_1}を ぐるぐるこうかんに\\nだして よろしいですか？",
+        "{STR_VAR_1} zum Drehtausch\\nanmelden?"
+      ]
+    ],
+    "gJPText_PlayersXPokemon": [
+      [
+        "{DYNAMIC 0}の{DYNAMIC 1}ひきめ:",
+        "{DYNAMIC 0}, POKéMON Nr. {DYNAMIC 1}:"
+      ]
+    ],
+    "gJPText_PlayersXPokmonDoesNotExist": [
+      [
+        "{DYNAMIC 0}の{DYNAMIC 1}ひきめは いません",
+        "{DYNAMIC 0} hat kein POKéMON\\nmit der Nummer {DYNAMIC 1}."
+      ]
+    ],
+    "gText_Friend": [
+      [
+        "Friend",
+        "Freund"
+      ]
+    ],
+    "gText_CommunicationStandbyBButtonCancel": [
+      [
+        "Communication standby…\\nB Button: Cancel",
+        "Verbindung…\\nB-Knopf: Abbruch"
+      ]
+    ],
+    "gText_WinLoseDraw": [
+      [
+        "{CLEAR_TO 0x53}WIN{CLEAR_TO 0x80}LOSE{CLEAR_TO 0xB0}DRAW",
+        "{CLEAR_TO 0x53}SIEG{CLEAR_TO 0x80}NIED.{CLEAR_TO 0xB0}PATT"
+      ]
+    ],
+    "gJPText_MysteryGift": [
+      [
+        "ふしぎなもらいもの",
+        "GEHEIMGESCHEHEN"
+      ]
+    ],
+    "gJPText_DecideStop": [
+      [
+        "{A_BUTTON}けってい {B_BUTTON}やめる",
+        "{A_BUTTON}OK {B_BUTTON}ZURÜCK"
+      ]
+    ],
+    "gJPText_ReceiveMysteryGiftWithEReader": [
+      [
+        "カードeリーダー{PLUS}　で\\nふしぎなもらいものを　よみこみます",
+        "Geschenk mit dem e-Reader{PLUS}\\neinlesen."
+      ]
+    ],
+    "gJPText_SelectConnectFromEReaderMenu": [
+      [
+        "カードeリーダー{PLUS}の　メニューから\\n‘つうしん'を　えらび",
+        "Wähle im Menü des e-Reader{PLUS}\\ndie Option VERBINDEN."
+      ]
+    ],
+    "gJPText_SelectConnectWithGBA": [
+      [
+        "‘ゲームボーイアドバンスとつうしん'\\nを　せんたく　してください",
+        "Wähle MIT GAME BOY ADVANCE\\nVERBINDEN."
+      ]
+    ],
+    "gJPText_SelectConnectAndPressA": [
+      [
+        "カードeリーダー{PLUS}の　‘つうしん'を\\nえらんで　Aボタンを　おしてください",
+        "Wähle auf dem e-Reader{PLUS}\\nVERBINDEN und drücke A."
+      ]
+    ],
+    "gJPText_LinkIsIncorrect": [
+      [
+        "せつぞくが　まちがっています",
+        "Verbindung fehlerhaft."
+      ]
+    ],
+    "gJPText_CardReadingHasBeenHalted": [
+      [
+        "カードの　よみこみを\\nちゅうし　しました",
+        "Einlesen der Karte\\nabgebrochen."
+      ]
+    ],
+    "gJPText_UnableConnectWithEReader": [
+      [
+        "カードeリーダー{PLUS}と\\nつうしん　できません",
+        "Keine Verbindung zum\\ne-Reader{PLUS} möglich."
+      ]
+    ],
+    "gJPText_Connecting": [
+      [
+        "つうしん　ちゅう　です",
+        "Verbindung wird hergestellt…"
+      ]
+    ],
+    "gJPText_ConnectionErrorCheckLink": [
+      [
+        "つうしん　エラーです\\nせつぞくを　たしかめて　ください",
+        "Verbindungsfehler.\\nPrüfe die Verbindung."
+      ]
+    ],
+    "gJPText_ConnectionErrorTryAgain": [
+      [
+        "つうしん　エラーです\\nはじめから　やりなおして　ください",
+        "Verbindungsfehler.\\nBitte erneut versuchen."
+      ]
+    ],
+    "gJPText_AllowEReaderToLoadCard": [
+      [
+        "カードeリーダー{PLUS}　に\\nカードを　よみこませて　ください",
+        "Lies die Karte mit dem\\ne-Reader{PLUS} ein."
+      ]
+    ],
+    "gJPText_ConnectionComplete": [
+      [
+        "つうしん　しゅうりょう！",
+        "Verbindung abgeschlossen!"
+      ]
+    ],
+    "gJPText_PleaseWaitAMoment": [
+      [
+        "しばらく　おまちください",
+        "Bitte warte einen Moment."
+      ]
+    ],
+    "gJPText_WriteErrorUnableToSaveData": [
+      [
+        "かきこみ　エラー　です\\nデータが　ほぞん　できませんでした",
+        "Schreibfehler. Daten konnten\\nnicht gespeichert werden."
+      ]
+    ],
+    "gText_ExpandedPlaceholder_Sapphire": [
+      [
+        "SAPPHIRE",
+        "SAPHIR"
+      ]
+    ],
+    "gText_ExpandedPlaceholder_Ruby": [
+      [
+        "RUBY",
+        "RUBIN"
+      ]
+    ],
+    "gText_Player": [
+      [
+        "PLAYER",
+        "SPIELER"
+      ]
+    ],
+    "gText_Badges": [
+      [
+        "BADGES",
+        "ORDEN"
+      ]
+    ],
+    "gText_AButton": [
+      [
+        "A Button",
+        "A-Knopf"
+      ]
+    ],
+    "gText_BButton": [
+      [
+        "B Button",
+        "B-Knopf"
+      ]
+    ],
+    "gText_RButton": [
+      [
+        "R Button",
+        "R-Knopf"
+      ]
+    ],
+    "gText_LButton": [
+      [
+        "L Button",
+        "L-Knopf"
+      ]
+    ],
+    "gText_ControlPad": [
+      [
+        "+ Control Pad",
+        "Steuerkreuz"
+      ]
+    ],
+    "gText_LButtonRButton": [
+      [
+        "L Button  R Button",
+        "L-Knopf  R-Knopf"
+      ]
+    ],
+    "gText_Controls": [
+      [
+        "CONTROLS",
+        "STEUERUNG"
+      ]
+    ],
+    "gText_PickOk": [
+      [
+        "{DPAD_UPDOWN}PICK {A_BUTTON}OK",
+        "{DPAD_UPDOWN}WAHL {A_BUTTON}OK"
+      ]
+    ],
+    "gText_Next": [
+      [
+        "{A_BUTTON}NEXT",
+        "{A_BUTTON}WEITER"
+      ]
+    ],
+    "gText_NextBack": [
+      [
+        "{A_BUTTON}NEXT {B_BUTTON}BACK",
+        "{A_BUTTON}WEITER {B_BUTTON}ZURÜCK"
+      ]
+    ],
+    "gText_EmptyHeight": [
+      [
+        "{CLEAR_TO 0x0C}    '    ”",
+        "{CLEAR_TO 0x0C}     m"
+      ]
+    ],
+    "gText_EmeraldLegacy": [
+      [
+        "EMERALD LEGACY",
+        "SMARAGD LEGACY"
+      ]
+    ],
+    "gText_IdNumberSlash": [
+      [
+        "IDNo. /",
+        "ID-Nr. /"
+      ]
+    ],
+    "gText_Cancel7": [
+      [
+        "CANCEL",
+        "ZURÜCK"
+      ]
+    ],
+    "gText_Feel": [
+      [
+        "FEEL",
+        "WÜRZE"
+      ]
+    ],
+    "gText_Events": [
+      [
+        "EVENTS",
+        "EREIGNISSE"
+      ]
+    ],
+    "gText_ApostropheSBase": [
+      [
+        "'s BASE",
+        "s BASIS"
+      ]
+    ],
+    "gText_Ornament": [
+      [
+        "ORNAMENT",
+        "DEKO"
+      ]
+    ],
+    "gText_MustBePlacedOnDesk": [
+      [
+        "This can't be placed here.\\nIt must be on a DESK, etc.",
+        "Das gehört auf einen Tisch\\noder eine ähnliche Fläche."
+      ]
+    ],
+    "gText_Littleroot": [
+      [
+        "LITTLEROOT",
+        "WURZELHEIM"
+      ]
+    ],
+    "gText_Lilycove": [
+      [
+        "LILYCOVE",
+        "SEEGRASULB"
+      ]
+    ],
+    "gText_Judging": [
+      [
+        "Judging",
+        "Bewertung"
+      ]
+    ],
+    "gText_Count": [
+      [
+        "COUNT",
+        "ANZAHL"
+      ]
+    ],
+    "gText_Quit": [
+      [
+        "QUIT",
+        "ENDE"
+      ]
+    ],
+    "gText_MrBriney": [
+      [
+        "MR. BRINEY",
+        "MR. BRACK"
+      ]
+    ],
+    "gText_HelixFossil": [
+      [
+        "HELIX FOSSIL",
+        "HELIXFOSSIL"
+      ]
+    ],
+    "gText_DomeFossil": [
+      [
+        "DOME FOSSIL",
+        "DOMFOSSIL"
+      ]
+    ],
+    "gText_OldAmber": [
+      [
+        "OLD AMBER",
+        "ALTBERNSTEIN"
+      ]
+    ],
+    "gText_BattleMon": [
+      [
+        "BATTLE {PKMN}",
+        "DUELL {PKMN}"
+      ]
+    ],
+    "gText_BigGuy": [
+      [
+        "Big guy",
+        "Großer"
+      ]
+    ],
+    "gText_BigGirl": [
+      [
+        "Big girl",
+        "Große"
+      ]
+    ],
+    "gText_EnergyPowder50": [
+      [
+        "ENERGYPOWDER{CLEAR_TO 114}{FONT_SMALL}50",
+        "ENERGIESTAUB{CLEAR_TO 114}{FONT_SMALL}50"
+      ]
+    ],
+    "gText_EnergyRoot80": [
+      [
+        "ENERGY ROOT{CLEAR_TO 114}{FONT_SMALL}80",
+        "KRAFTWURZEL{CLEAR_TO 114}{FONT_SMALL}80"
+      ]
+    ],
+    "gText_HealPowder50": [
+      [
+        "HEAL POWDER{CLEAR_TO 114}{FONT_SMALL}50",
+        "HEILPUDER{CLEAR_TO 114}{FONT_SMALL}50"
+      ]
+    ],
+    "gText_RevivalHerb300": [
+      [
+        "REVIVAL HERB{CLEAR_TO 108}{FONT_SMALL}300",
+        "VITALKRAUT{CLEAR_TO 108}{FONT_SMALL}300"
+      ]
+    ],
+    "gText_Protein1000": [
+      [
+        "PROTEIN{CLEAR_TO 99}{FONT_SMALL}1,000",
+        "PROTEIN{CLEAR_TO 99}{FONT_SMALL}1000"
+      ]
+    ],
+    "gText_Iron1000": [
+      [
+        "IRON{CLEAR_TO 99}{FONT_SMALL}1,000",
+        "EISEN{CLEAR_TO 99}{FONT_SMALL}1000"
+      ]
+    ],
+    "gText_Carbos1000": [
+      [
+        "CARBOS{CLEAR_TO 99}{FONT_SMALL}1,000",
+        "CARBON{CLEAR_TO 99}{FONT_SMALL}1000"
+      ]
+    ],
+    "gText_Calcium1000": [
+      [
+        "CALCIUM{CLEAR_TO 99}{FONT_SMALL}1,000",
+        "KALZIUM{CLEAR_TO 99}{FONT_SMALL}1000"
+      ]
+    ],
+    "gText_Zinc1000": [
+      [
+        "ZINC{CLEAR_TO 99}{FONT_SMALL}1,000",
+        "ZINK{CLEAR_TO 99}{FONT_SMALL}1000"
+      ]
+    ],
+    "gText_HPUp1000": [
+      [
+        "HP UP{CLEAR_TO 99}{FONT_SMALL}1,000",
+        "KP-PLUS{CLEAR_TO 99}{FONT_SMALL}1000"
+      ]
+    ],
+    "gText_PPUp3000": [
+      [
+        "PP UP{CLEAR_TO 99}{FONT_SMALL}3,000",
+        "AP-PLUS{CLEAR_TO 99}{FONT_SMALL}3000"
+      ]
+    ],
+    "gText_WhatWouldYouLikeToDo": [
+      [
+        "What would you like to do?",
+        "Was möchtest du tun?"
+      ]
+    ],
+    "gText_Ribbons": [
+      [
+        "RIBBONS",
+        "BÄNDER"
+      ]
+    ],
+    "gText_WithFourPhrases": [
+      [
+        "With four phrases,",
+        "Mit vier Ausdrücken"
+      ]
+    ],
+    "gText_TheMailSalutation": [
+      [
+        "The MAIL salutation",
+        "Die Anrede im BRIEF"
+      ]
+    ],
+    "gText_TheQuizColon": [
+      [
+        "The quiz:",
+        "Das Quiz:"
+      ]
+    ],
+    "gText_QuitEditing2": [
+      [
+        "Quit editing?",
+        "Bearbeitung beenden?"
+      ]
+    ],
+    "gText_EditedTextWillNotBeSaved": [
+      [
+        "The edited text will not be saved.",
+        "Änderungen gehen verloren."
+      ]
+    ],
+    "gText_IsThatOkay": [
+      [
+        "Is that okay?",
+        "Ist das in Ordnung?"
+      ]
+    ],
+    "gText_PleaseEnterPhraseOrWord": [
+      [
+        "Please enter a phrase or word.",
+        "Gib ein Wort oder einen Satz ein."
+      ]
+    ],
+    "gText_EntireTextCantBeDeleted": [
+      [
+        "The entire text can't be deleted.",
+        "Du kannst nicht alles löschen."
+      ]
+    ],
+    "gText_ThatsTrendyAlready": [
+      [
+        "That's trendy already!",
+        "Das ist bereits angesagt!"
+      ]
+    ],
+    "gText_QuitGivingInfo": [
+      [
+        "Quit giving information?",
+        "Auskunft abbrechen?"
+      ]
+    ],
+    "gText_CreateAQuiz2": [
+      [
+        "Create a quiz!",
+        "Erstelle ein Quiz!"
+      ]
+    ],
+    "gText_SetTheAnswer": [
+      [
+        "Set the answer!",
+        "Lege die Antwort fest!"
+      ]
+    ],
+    "gJPText_WhatIsTheQuizAnswer": [
+      [
+        "クイズの こたえは？",
+        "Wie lautet die Antwort?"
+      ]
+    ],
+    "gText_Points": [
+      [
+        " points",
+        " Punkte"
+      ]
+    ],
+    "gJPText_BattlePoints": [
+      [
+        "ゲ-ムポイント",
+        "Gewinnpunkte"
+      ]
+    ],
+    "gText_Others": [
+      [
+        "OTHERS",
+        "SONSTIGES"
+      ]
+    ],
+    "gText_Sorry": [
+      [
+        "SORRY",
+        "TUT MIR LEID"
+      ]
+    ],
+    "gText_UnusedCancel": [
+      [
+        "CANCEL",
+        "ZURÜCK"
+      ]
+    ],
+    "gText_TimesCleared": [
+      [
+        "Times cleared:{CLEAR 0x05}{STR_VAR_1}",
+        "Geschafft:{CLEAR 0x05}{STR_VAR_1}"
+      ]
+    ],
+    "gJPText_Player": [
+      [
+        "プレイヤー",
+        "SPIELER"
+      ]
+    ],
+    "gJPText_Sama": [
+      [
+        "さま",
+        ""
+      ]
+    ],
+    "gJPText_GameFreak": [
+      [
+        "{COLOR RED}{SHADOW LIGHT_RED}ゲ-ムフリ-ク",
+        "{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK"
+      ]
+    ],
+    "gEasyChatGroupName_Lifestyle": [
+      [
+        "LIFESTYLE",
+        "ALLTAG"
+      ]
+    ],
+    "gText_SelectPkmnToSwap": [
+      [
+        "Select POKéMON to swap.",
+        "POKéMON zum Tausch wählen."
+      ]
+    ],
+    "gText_SelectPkmnToAccept": [
+      [
+        "Select POKéMON to accept.",
+        "Neues POKéMON wählen."
+      ]
+    ],
+    "gText_PkmnForSwap": [
+      [
+        "{PKMN} FOR SWAP",
+        "{PKMN} ZUM TAUSCH"
+      ]
+    ],
+    "gText_Swap2": [
+      [
+        "SWAP",
+        "TAUSCH"
+      ]
+    ],
+    "gText_Accept": [
+      [
+        "ACCEPT",
+        "ANNEHMEN"
+      ]
+    ],
+    "gText_AcceptThisPkmn": [
+      [
+        "Accept this POKéMON?",
+        "Dieses POKéMON annehmen?"
+      ]
+    ],
+    "gText_NoMatchingPkmnWereFound": [
+      [
+        "No matching POKéMON were found.",
+        "Kein passendes POKéMON gefunden."
+      ]
+    ],
+    "gText_Var1AndYouWantedVar2": [
+      [
+        "{STR_VAR_1}? And you wanted {STR_VAR_2}?\\nThat will be ¥{STR_VAR_3}.",
+        "{STR_VAR_1}, {STR_VAR_2} Stück?\\nDas macht dann ¥{STR_VAR_3}."
+      ]
+    ],
+    "gText_NoMoreDecorations": [
+      [
+        "No more decorations can be placed.\\nThe most that can be placed are {STR_VAR_1}.",
+        "Kein Platz mehr!\\nHöchstens {STR_VAR_1} Dekorationen."
+      ]
+    ],
+    "gText_NoMoreDecorations2": [
+      [
+        "No more decorations can be placed.\\nThe most that can be placed are {STR_VAR_1}.",
+        "Kein Platz mehr!\\nHöchstens {STR_VAR_1} Dekorationen."
+      ]
+    ],
+    "gText_SingleBattleHallResults": [
+      [
+        "{PLAYER}'s Single Battle Hall Results",
+        "KAMPFPALAST: Einzel von {PLAYER}"
+      ]
+    ],
+    "gText_DoubleBattleHallResults": [
+      [
+        "{PLAYER}'s Double Battle Hall Results",
+        "KAMPFPALAST: Doppel von {PLAYER}"
+      ]
+    ]
+  },
+  "src/berry.c": {
+    "gBerries.name": [
+      [
+        "CHERI",
+        "AMRENA"
+      ],
+      [
+        "CHESTO",
+        "MARON"
+      ],
+      [
+        "PECHA",
+        "PIRSIF"
+      ],
+      [
+        "RAWST",
+        "FRAGIA"
+      ],
+      [
+        "ASPEAR",
+        "WILBIR"
+      ],
+      [
+        "LEPPA",
+        "JONAGO"
+      ],
+      [
+        "ORAN",
+        "SINEL"
+      ],
+      [
+        "PERSIM",
+        "PERSIM"
+      ],
+      [
+        "LUM",
+        "PRUNUS"
+      ],
+      [
+        "SITRUS",
+        "TSITRU"
+      ],
+      [
+        "FIGY",
+        "GIEFE"
+      ],
+      [
+        "WIKI",
+        "WIKI"
+      ],
+      [
+        "MAGO",
+        "MAGO"
+      ],
+      [
+        "AGUAV",
+        "GAUVE"
+      ],
+      [
+        "IAPAPA",
+        "YAPA"
+      ],
+      [
+        "RAZZ",
+        "HIMMIH"
+      ],
+      [
+        "BLUK",
+        "MORB"
+      ],
+      [
+        "NANAB",
+        "NANAB"
+      ],
+      [
+        "WEPEAR",
+        "NIRBE"
+      ],
+      [
+        "PINAP",
+        "SANANA"
+      ],
+      [
+        "POMEG",
+        "GRANA"
+      ],
+      [
+        "KELPSY",
+        "SETANG"
+      ],
+      [
+        "QUALOT",
+        "QUALOT"
+      ],
+      [
+        "HONDEW",
+        "HONMEL"
+      ],
+      [
+        "GREPA",
+        "LABRUS"
+      ],
+      [
+        "TAMATO",
+        "TAMOT"
+      ],
+      [
+        "CORNN",
+        "SAIM"
+      ],
+      [
+        "MAGOST",
+        "MAGOST"
+      ],
+      [
+        "RABUTA",
+        "RABUTA"
+      ],
+      [
+        "NOMEL",
+        "TRONZI"
+      ],
+      [
+        "SPELON",
+        "KIWAN"
+      ],
+      [
+        "PAMTRE",
+        "PALLM"
+      ],
+      [
+        "WATMEL",
+        "WASMEL"
+      ],
+      [
+        "DURIN",
+        "DURIN"
+      ],
+      [
+        "BELUE",
+        "MYRTIL"
+      ],
+      [
+        "LIECHI",
+        "LYDZI"
+      ],
+      [
+        "GANLON",
+        "LINGAN"
+      ],
+      [
+        "SALAC",
+        "SALKA"
+      ],
+      [
+        "PETAYA",
+        "TAHAY"
+      ],
+      [
+        "APICOT",
+        "APIKO"
+      ],
+      [
+        "LANSAT",
+        "LANSAT"
+      ],
+      [
+        "STARF",
+        "KRAMBO"
+      ],
+      [
+        "ENIGMA",
+        "ENIGMA"
+      ]
+    ]
+  },
+  "data/scripts/berry_blender.inc": {
+    "BerryBlender_Text_MakePokeblocksWithOurGroup": [
+      [
+        "Oh, hello! Did you want to make some\\n{POKEBLOCK}S with our little group?$",
+        "Oh, hallo! Möchtest du mit uns\\n{POKEBLOCK} mixen?$"
+      ]
+    ]
+  },
+  "data/scripts/berry_tree.inc": {
+    "BerryTree_Text_BerryGrowthStage1": [
+      [
+        "One {STR_VAR_1} was planted here.\\nWant to water it with the WAILMER PAIL?$",
+        "Hier wurde eine\\n{STR_VAR_1} gepflanzt.\\pMöchtest du sie mit der\\nWAILMERKANNE gießen?$"
+      ]
+    ],
+    "BerryTree_Text_BerryGrowthStage2": [
+      [
+        "{STR_VAR_1} has sprouted.\\nWant to water it with the WAILMER PAIL?$",
+        "Die {STR_VAR_1}BEERE keimt.\\pMöchtest du sie mit der\\nWAILMERKANNE gießen?$"
+      ]
+    ],
+    "BerryTree_Text_BerryGrowthStage3": [
+      [
+        "This {STR_VAR_1} plant is growing taller.\\nWant to water it with the WAILMER PAIL?$",
+        "Die {STR_VAR_1}BEERE wächst.\\pMöchtest du sie mit der\\nWAILMERKANNE gießen?$"
+      ]
+    ],
+    "BerryTree_Text_BerryGrowthStage4": [
+      [
+        "These {STR_VAR_1} flowers are blooming\\n{STR_VAR_2}. Want to water them?$",
+        "Die Blüten der {STR_VAR_1}BEERE\\nsind {STR_VAR_2}.\\pMöchtest du sie gießen?$"
+      ]
+    ]
+  },
+  "data/text/berries.inc": {
+    "Route123_BerryMastersHouse_Text_ComeAgain": [
+      [
+        "Come again.\\pLet flowers fill the world!$",
+        "Komm bald wieder!\\pLass die ganze Welt erblühen!$"
+      ]
+    ],
+    "Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries": [
+      [
+        "Your name is?\\p{PLAYER}{KUN}.\\nThat's a nice name.\\p{PLAYER}{KUN}, would you like to learn about\\nBERRIES?$",
+        "Wie heißt du?\\p{PLAYER}{KUN}.\\nDas ist aber ein hübscher Name.\\p{PLAYER}{KUN}, möchtest du etwas\\nüber BEEREn lernen?$"
+      ]
+    ],
+    "Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries": [
+      [
+        "You can plant a BERRY and grow it big,\\nor you can make a POKéMON hold it.\\pOh, by the way, would you like to buy\\nsome BERRIES? We have a few for sale!$",
+        "Du kannst eine BEERE pflanzen und\\nsie wachsen lassen oder sie einem\\lPOKéMON zum Tragen geben.\\pMöchtest du BEEREn kaufen?\\nWir haben einige im Angebot!$"
+      ]
+    ]
+  },
+  "data/text/blend_master.inc": {
+    "BerryBlender_Text_MadeAmazingPokeblocksWithMaster": [
+      [
+        "When I blended with the MASTER,\\nwe made amazing {POKEBLOCK}S!\\pI didn't even have to do anything!$",
+        "Als ich mit dem MEISTER gemixt habe,\\nentstanden fantastische {POKEBLOCK}!\\pIch musste gar nichts tun!$"
+      ]
+    ]
+  },
+  "data/text/mart_clerk.inc": {
+    "gText_PlayerWhatCanIDoForYou": [
+      [
+        "{PLAYER}{STRING 5}, welcome!\\pWhat can I do for you?$",
+        "{PLAYER}{STRING 5}, willkommen!\\pWie kann ich dir behilflich sein?$"
+      ]
+    ]
+  },
+  "data/text/obtain_item.inc": {
+    "gText_PutItemInPC": [
+      [
+        "{PLAYER} put away the {STR_VAR_2}\\nin the PC since bag is full.$",
+        "Der BEUTEL ist voll.\\p{PLAYER} lagert das Item\\n{STR_VAR_2} im PC.$"
+      ]
+    ],
+    "gText_TooBadBagAndPCAreFull": [
+      [
+        "Too bad!\\nThe BAG and PC are full…$",
+        "Schade! BEUTEL und PC sind voll…$"
+      ]
+    ]
+  },
+  "src/berry_blender.c": {
+    "sText_WasMade": [
+      [
+        " was made!",
+        " wurde gemixt!"
+      ]
+    ],
+    "sText_HasNoBerriesToPut": [
+      [
+        " has no BERRIES to put in\\nthe BERRY BLENDER.",
+        " hat keine BEEREn\\nfür den BEERENMIXER."
+      ]
+    ],
+    "sText_ApostropheSPokeblockCaseIsFull": [
+      [
+        "'s {POKEBLOCK} CASE is full.\\p",
+        " hat keinen Platz\\nmehr in der {POKEBLOCK}BOX.\\p"
+      ]
+    ],
+    "sText_SpaceBerry": [
+      [
+        " BERRY",
+        "BEERE"
+      ]
+    ],
+    "sText_RPM": [
+      [
+        " RPM",
+        " U/min"
+      ]
+    ]
+  },
+  "src/data/pokemon/pokedex_text.h": {
+    "gDeoxysPokedexText": [
+      [
+        "A POKéMON that mutated from an\\nextraterrestrial virus exposed to a laser\\nbeam. The crystalline organ on its chest\\nappears to be its brain.",
+        "Ein Laserstrahl ließ ein Virus aus dem\\nAll zu DEOXYS mutieren. Das kristalline\\nOrgan auf seiner Brust scheint sein\\nGehirn zu sein."
+      ]
+    ]
+  },
+  "src/data/text/trainer_class_names.h": {
+    "gTrainerClassNames[TRAINER_CLASS_COLLECTOR]": [
+      [
+        "COLLECTOR",
+        "{PKMN}-SAMMLER"
+      ]
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_LOREKEEPER]": [
+      [
+        "LOREKEEPER",
+        "HÜTERIN"
+      ]
+    ],
+    "gTrainerClassNames[TRAINER_CLASS_WALLY]": [
+      [
+        "{PKMN} TRAINER",
+        "{PKMN}-TRAINER"
+      ]
+    ]
+  },
+  "src/data/trainer_parties.h": {
+    "sParty_Craig.nickname": [
+      [
+        "MEGANIUM",
+        "MEGANIUM"
+      ],
+      [
+        "AERODACTYL",
+        "AERODACTYL"
+      ],
+      [
+        "MILOTIC",
+        "MILOTIC"
+      ],
+      [
+        "RAYQUAZA",
+        "RAYQUAZA"
+      ],
+      [
+        "JOLTEON",
+        "BLITZA"
+      ],
+      [
+        "FURBALL",
+        "FURBALL"
+      ]
+    ],
+    "sParty_Weebra.nickname": [
+      [
+        "JIRACHI",
+        "JIRACHI"
+      ],
+      [
+        "LUDICOLO",
+        "KAPPALORES"
+      ],
+      [
+        "GENGAR",
+        "GENGAR"
+      ],
+      [
+        "METAGROSS",
+        "METAGROSS"
+      ],
+      [
+        "LATIOS",
+        "LATIOS"
+      ],
+      [
+        "CINDERELLA",
+        "CINDERELLA"
+      ]
+    ]
+  },
+  "data/scripts/day_care.inc": {
+    "Route117_Text_FriendlyWithOtherTrainersMon": [
+      [
+        "By the way, about your {STR_VAR_1},\\nit seemed to be friendly with\\l{STR_VAR_2}'s {STR_VAR_3}.\\pI may even have seen it receiving\\na piece of MAIL.$",
+        "Übrigens, dein {STR_VAR_1}\\nversteht sich offenbar gut mit\\ldem {STR_VAR_3} von {STR_VAR_2}.\\pIch glaube, sie haben sogar\\neinen BRIEF ausgetauscht…$"
+      ]
+    ],
+    "Route117_Text_SeeWifeIfYouWantToPickUpMon": [
+      [
+        "If you want to pick up your POKéMON,\\nhave a word with my wife.$",
+        "Wenn du dein POKéMON abholen\\nmöchtest, sprich mit meiner Frau.$"
+      ]
+    ],
+    "Route117_PokemonDayCare_Text_TakeBackWhichMon": [
+      [
+        "Which POKéMON will you take back?$",
+        "Welches POKéMON möchtest du\\nwieder mitnehmen?$"
+      ]
+    ]
+  },
+  "data/scripts/mauville_man.inc": {
+    "MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale": [
+      [
+        "Incidentally… Would you care to hear\\nanother legendary tale?$",
+        "Möchtest du noch eine legendäre\\nGeschichte hören?$"
+      ]
+    ],
+    "MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksStory": [
+      [
+        "This is a tale of a TRAINER\\nnamed {STR_VAR_3}.\\pThis TRAINER made {POKEBLOCK}S\\n{STR_VAR_1} times!\\pThere is none better at using a BERRY\\nBLENDER than {STR_VAR_3}!$",
+        "Dies ist die Geschichte eines TRAINERs\\nnamens {STR_VAR_3}.\\pDieser TRAINER hat {STR_VAR_1}-mal\\n{POKEBLOCK} hergestellt!\\pNiemand bedient den BEERENMIXER\\nbesser als {STR_VAR_3}.$"
+      ]
+    ]
+  },
+  "data/scripts/safari_zone.inc": {
+    "Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase": [
+      [
+        "Excuse me!\\nYou seem to be without a {POKEBLOCK} CASE.\\pYour SAFARI Game will be much more\\nfruitful if you use {POKEBLOCK}S.\\pPlease come back with a {POKEBLOCK} CASE.\\pYou may obtain a {POKEBLOCK} CASE from\\nthe LILYCOVE CONTEST HALL.$",
+        "Entschuldigung!\\nDu hast keine {POKEBLOCK}BOX.\\pMit {POKEBLOCK} hast du beim\\nSAFARI-Spiel mehr Erfolg.\\pBitte komm mit einer\\n{POKEBLOCK}BOX wieder.\\pEine {POKEBLOCK}BOX bekommst du in\\nder WETTBEWERBSHALLE von\\lSEEGRASULB CITY.$"
+      ]
+    ],
+    "SafariZone_RestHouse_Text_PsychicM": [
+      [
+        "If you use {POKEBLOCK}S, wild POKéMON won't\\nbe so quick to run away.\\pIt's not much use to give {POKEBLOCK}S to\\nPOKéMON that don't flee easily.$",
+        "Wirfst du wilden POKéMON\\n{POKEBLOCK} zu, fliehen sie\\lnicht so schnell.\\pBei POKéMON, die ohnehin selten\\nfliehen, helfen {POKEBLOCK} kaum.$"
+      ]
+    ]
+  },
+  "data/text/lottery_corner.inc": {
+    "LilycoveCity_DepartmentStore_1F_Text_PleasePickTicket": [
+      [
+        "Please pick a LOTO TICKET.\\n…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$",
+        "Bitte, ziehe einen LOTTOSCHEIN.\\n…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}$"
+      ]
+    ]
+  },
+  "src/mystery_event_msg.c": {
+    "gText_MysteryEventBerry": [
+      [
+        "Obtained a {STR_VAR_2} BERRY!\\nDad has it at PETALBURG GYM.",
+        "Eine {STR_VAR_2}BEERE erhalten!\\nPapa hat sie in der ARENA von\\lBLÜTENBURG CITY."
+      ]
+    ],
+    "gText_MysteryEventBerryTransform": [
+      [
+        "The {STR_VAR_1} BERRY transformed into\\none {STR_VAR_2} BERRY.",
+        "Die {STR_VAR_1}BEERE verwandelte\\nsich in eine {STR_VAR_2}BEERE!"
+      ]
+    ],
+    "gText_MysteryEventBerryObtained": [
+      [
+        "The {STR_VAR_1} BERRY has already been\\nobtained.",
+        "Du hast schon eine {STR_VAR_1}BEERE."
+      ]
+    ],
+    "gText_MysteryEventSentOver": [
+      [
+        "{STR_VAR_1} was sent over!",
+        "{STR_VAR_1} wurde gesendet!"
+      ]
+    ],
+    "gText_MysteryEventFullParty": [
+      [
+        "Your party is full.\\n{STR_VAR_1} could not be sent over.",
+        "Dein Team ist voll.\\n{STR_VAR_1} konnte nicht\\lgesendet werden."
+      ]
+    ],
+    "gText_MysteryEventNewAdversaryInBattleTower": [
+      [
+        "A new adversary has arrived in the\\nBATTLE TOWER.",
+        "Im DUELLTURM ist ein neuer\\nGegner eingetroffen."
+      ]
+    ]
+  },
+  "data/text/trick_house_mechadolls.inc": {
+    "gTrickHouse_Mechadoll_Carvanha": [
+      [
+        "SHARPEDO$",
+        "TOHAIDO$"
+      ]
+    ]
+  },
+  "data/text/cable_club.inc": {
+    "CableClub_Text_CloseThisMenu": [
+      [
+        "Close this menu.$",
+        "Menü schließen.$"
+      ]
+    ],
+    "CableClub_Text_OkayToSaveProgress": [
+      [
+        "Your progress must be saved before\\nlinking. Is it okay to save?$",
+        "Vor dem Verbinden musst du speichern.\\pMöchtest du jetzt speichern?$"
+      ]
+    ],
+    "CableClub_Text_Hello": [
+      [
+        "Hello!$",
+        "Hallo!$"
+      ]
+    ],
+    "CableClub_Text_PleaseWait": [
+      [
+        "Please wait.$",
+        "Bitte warte.$"
+      ]
+    ],
+    "CableClub_Text_WhichBattleMode": [
+      [
+        "Which battle mode would you like?$",
+        "Welchen Kampfmodus möchtest du?$"
+      ]
+    ],
+    "CableClub_Text_ReturnsToPreviousStep": [
+      [
+        "Returns to the previous step.$",
+        "Zurück zum letzten Schritt.$"
+      ]
+    ],
+    "CableClub_Text_OhExcuseMe": [
+      [
+        "Oh…\\nExcuse me!$",
+        "Oh… Entschuldige bitte!$"
+      ]
+    ],
+    "MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain": [
+      [
+        "Are you leaving now?\\nDo come again!$",
+        "Du gehst schon?\\nKomm bald wieder!$"
+      ]
+    ],
+    "MossdeepCity_GameCorner_1F_Text_RetryPlease": [
+      [
+        "Could you retry this from the start\\nagain, please?$",
+        "Bitte versuche es noch einmal\\nvon vorn.$"
+      ]
+    ],
+    "CableClub_Text_GuideToVariousServices": [
+      [
+        "A guide to the WIRELESS CLUB's\\nvarious services.$",
+        "Übersicht über die Angebote\\ndes DRAHTLOSEN KONNEX-KLUBS.$"
+      ]
+    ]
+  },
+  "src/data/trade.h": {
+    "sJPText_PressBButtonToQuit": [
+      [
+        "Bボタン　で　もどります",
+        "Mit B zurück"
+      ]
+    ],
+    "sText_OnlyPkmnForBattle": [
+      [
+        "That's your only\\nPOKéMON for battle.",
+        "Das ist dein einziges\\nkampffähiges POKéMON!"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TORCHIC_MAY_TREECKO].nickname": [
+      [
+        "TORCHIC",
+        "FLEMMLI"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TORCHIC_MAY_TREECKO].otName": [
+      [
+        "MAY",
+        "MAIKE"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TORCHIC_MAY_MUDKIP].nickname": [
+      [
+        "TORCHIC",
+        "FLEMMLI"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TORCHIC_MAY_MUDKIP].otName": [
+      [
+        "MAY",
+        "MAIKE"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TORCHIC_BRENDAN_TREECKO].nickname": [
+      [
+        "TORCHIC",
+        "FLEMMLI"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TORCHIC_BRENDAN_TREECKO].otName": [
+      [
+        "BRENDAN",
+        "BRIX"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TORCHIC_BRENDAN_MUDKIP].nickname": [
+      [
+        "TORCHIC",
+        "FLEMMLI"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TORCHIC_BRENDAN_MUDKIP].otName": [
+      [
+        "BRENDAN",
+        "BRIX"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_MUDKIP_MAY_TREECKO].nickname": [
+      [
+        "MUDKIP",
+        "HYDROPI"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_MUDKIP_MAY_TREECKO].otName": [
+      [
+        "MAY",
+        "MAIKE"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_MUDKIP_MAY_TORCHIC].nickname": [
+      [
+        "MUDKIP",
+        "HYDROPI"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_MUDKIP_MAY_TORCHIC].otName": [
+      [
+        "MAY",
+        "MAIKE"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_MUDKIP_BRENDAN_TREECKO].nickname": [
+      [
+        "MUDKIP",
+        "HYDROPI"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_MUDKIP_BRENDAN_TREECKO].otName": [
+      [
+        "BRENDAN",
+        "BRIX"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_MUDKIP_BRENDAN_TORCHIC].nickname": [
+      [
+        "MUDKIP",
+        "HYDROPI"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_MUDKIP_BRENDAN_TORCHIC].otName": [
+      [
+        "BRENDAN",
+        "BRIX"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TREECKO_MAY_MUDKIP].nickname": [
+      [
+        "TREECKO",
+        "GECKARBOR"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TREECKO_MAY_MUDKIP].otName": [
+      [
+        "MAY",
+        "MAIKE"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TREECKO_MAY_TORCHIC].nickname": [
+      [
+        "TREECKO",
+        "GECKARBOR"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TREECKO_MAY_TORCHIC].otName": [
+      [
+        "MAY",
+        "MAIKE"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TREECKO_BRENDAN_MUDKIP].nickname": [
+      [
+        "TREECKO",
+        "GECKARBOR"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TREECKO_BRENDAN_MUDKIP].otName": [
+      [
+        "BRENDAN",
+        "BRIX"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TREECKO_BRENDAN_TORCHIC].nickname": [
+      [
+        "TREECKO",
+        "GECKARBOR"
+      ]
+    ],
+    "sIngameTrades[INGAME_TRADE_TREECKO_BRENDAN_TORCHIC].otName": [
+      [
+        "BRENDAN",
+        "BRIX"
+      ]
+    ]
+  },
+  "src/data/union_room.h": {
+    "sText_AwaitingCommunucation2": [
+      [
+        "Awaiting communication\\nfrom another player.",
+        "Warte auf die Verbindung mit\\neinem anderen Spieler."
+      ]
+    ],
+    "sJPText_SingleBattle": [
+      [
+        "シングルバトルを かいさいする",
+        "Einzelkampf starten"
+      ]
+    ],
+    "sJPText_DoubleBattle": [
+      [
+        "ダブルバトルを かいさいする",
+        "Doppelkampf starten"
+      ]
+    ],
+    "sJPText_MultiBattle": [
+      [
+        "マルチバトルを かいさいする",
+        "Multikampf starten"
+      ]
+    ],
+    "sJPText_TradePokemon": [
+      [
+        "ポケモンこうかんを かいさいする",
+        "POKéMON tauschen"
+      ]
+    ],
+    "sJPText_Chat": [
+      [
+        "チャットを かいさいする",
+        "Chat starten"
+      ]
+    ],
+    "sJPText_DistWonderCard": [
+      [
+        "ふしぎなカードをくばる",
+        "WUNDERKARTE verteilen"
+      ]
+    ],
+    "sJPText_DistWonderNews": [
+      [
+        "ふしぎなニュースをくばる",
+        "WUNDERNEWS verteilen"
+      ]
+    ],
+    "sJPText_DistMysteryEvent": [
+      [
+        "ふしぎなできごとを かいさいする",
+        "GEHEIMGESCHEHEN starten"
+      ]
+    ],
+    "sJPText_HoldPokemonJump": [
+      [
+        "なわとびを かいさいする",
+        "Seilspringen starten"
+      ]
+    ],
+    "sJPText_HoldBerryCrush": [
+      [
+        "きのみマッシャーを かいさいする",
+        "BEERENMÜHLE starten"
+      ]
+    ],
+    "sJPText_HoldBerryPicking": [
+      [
+        "きのみどりを かいさいする",
+        "BEERENERNTE starten"
+      ]
+    ],
+    "sJPText_HoldSpinTrade": [
+      [
+        "ぐるぐるこうかんを かいさいする",
+        "Drehtausch starten"
+      ]
+    ],
+    "sJPText_HoldSpinShop": [
+      [
+        "ぐるぐるショップを かいさいする",
+        "Drehladen öffnen"
+      ]
+    ],
+    "sText_4PlayersNeeded": [
+      [
+        "4 players\\nneeded.",
+        "4 Spieler nötig."
+      ]
+    ],
+    "sJPText_SearchingForParticipants": [
+      [
+        "ため\\nさんかしゃ ぼしゅうちゅう です！",
+        "Mitspieler gesucht!"
+      ]
+    ],
+    "sText_CommunicatingPleaseWait": [
+      [
+        "Communicating…\\nPlease wait.",
+        "Verbindung… Bitte warten."
+      ]
+    ],
+    "sText_CommunicatingWithPlayer": [
+      [
+        "Communicating with {STR_VAR_1}{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\\n{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.",
+        "Verbindung mit {STR_VAR_1}{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\\n{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}."
+      ]
+    ],
+    "sText_PleaseWaitAWhile": [
+      [
+        "Please wait a while{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\\n{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.",
+        "Bitte warten{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.\\n{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}.{PAUSE 15}."
+      ]
+    ],
+    "sText_DoSomethingAgainFemale": [
+      [
+        "{STR_VAR_1}: Want to do anything else?",
+        "{STR_VAR_1}: Möchtest du noch\\netwas unternehmen?"
+      ]
+    ],
+    "sText_OfferToTradeMon": [
+      [
+        "There is an offer to trade your\\nregistered Lv. {DYNAMIC 0} {DYNAMIC 1}\\pin exchange for a\\nLv. {DYNAMIC 2} {DYNAMIC 3}.\\pWill you accept this trade\\noffer?",
+        "Tauschangebot für dein POKéMON\\nauf Level {DYNAMIC 0}: {DYNAMIC 1}.\\pDu erhältst dafür auf Level\\n{DYNAMIC 2}: {DYNAMIC 3}.\\pNimmst du das Angebot an?"
+      ]
+    ],
+    "sText_WaitForChatMale2": [
+      [
+        "You want to chat, huh?\\nSure, just wait a little.",
+        "Du möchtest chatten? Klar!\\nWarte bitte einen Moment."
+      ]
+    ],
+    "sText_ThankYouForRegistering": [
+      [
+        "We have registered your POKéMON for\\ntrade on the TRADING BOARD.\\pThank you for using this service!\\p",
+        "Dein POKéMON steht jetzt auf\\nder TAUSCHBÖRSE.\\pVielen Dank und viel Erfolg!\\p"
+      ]
+    ],
+    "sText_NobodyHasRegistered": [
+      [
+        "Nobody has registered any POKéMON\\nfor trade on the TRADING BOARD.\\p\\n",
+        "Zurzeit bietet niemand ein\\nPOKéMON zum Tausch an.\\p\\n"
+      ]
+    ],
+    "sText_RegistraionCompleted": [
+      [
+        "Registration has been completed.\\p",
+        "Eintrag abgeschlossen.\\p"
+      ]
+    ],
+    "sText_CancelRegistrationOfMon": [
+      [
+        "Cancel the registration of your\\nLv. {STR_VAR_2} {STR_VAR_1}?",
+        "{STR_VAR_1} auf Level {STR_VAR_2}\\nvon der Liste streichen?"
+      ]
+    ],
+    "sText_TradeTrainersWillBeListed": [
+      [
+        "TRAINERS wishing to make a trade\\nwill be listed.",
+        "Hier siehst du alle TRAINER,\\ndie tauschen möchten."
+      ]
+    ],
+    "sText_ChooseTrainerToTradeWith2": [
+      [
+        "Please choose the TRAINER with whom\\nyou would like to trade POKéMON.",
+        "Wähle bitte den TRAINER, mit dem\\ndu POKéMON tauschen möchtest."
+      ]
+    ],
+    "sText_AwaitingResponseFromTrainer2": [
+      [
+        "Awaiting a response from\\nthe other TRAINER…",
+        "Warte auf die Antwort des\\nanderen TRAINERS…"
+      ]
+    ],
+    "sText_NotRegisteredAMonForTrade": [
+      [
+        "You have not registered a POKéMON\\nfor trading.\\p",
+        "Du hast kein POKéMON zum\\nTausch angemeldet.\\p"
+      ]
+    ],
+    "sText_MustHaveTwoMonsForDoubleBattle": [
+      [
+        "For a DOUBLE BATTLE, you must have\\nat least two POKéMON.\\p",
+        "Für einen DOPPELKAMPF brauchst\\ndu mindestens zwei POKéMON.\\p"
+      ]
+    ],
+    "sText_PleaseWaitForOtherTrainersToGather": [
+      [
+        "Please wait for other TRAINERS to\\ngather and get ready.",
+        "Warte bitte, bis alle anderen\\nTRAINER bereit sind."
+      ]
+    ]
+  },
+  "src/mystery_gift_scripts.c": {
+    "sText_CanceledReadingCard": [
+      [
+        "Canceled reading\\nthe Card.",
+        "Einlesen der Karte abgebrochen."
+      ]
+    ]
+  },
+  "src/naming_screen.c": {
+    "sKeyboardChars[KEYBOARD_LETTERS_LOWER]": [
+      [
+        "abcdef .",
+        "abcdefgh."
+      ],
+      [
+        "ghijkl ,",
+        "ijklmnop,"
+      ],
+      [
+        "mnopqrs ",
+        "qrstuvwx "
+      ],
+      [
+        "tuvwxyz ",
+        "yz  äöü  "
+      ]
+    ],
+    "sKeyboardChars[KEYBOARD_LETTERS_UPPER]": [
+      [
+        "ABCDEF .",
+        "ABCDEFGH."
+      ],
+      [
+        "GHIJKL ,",
+        "IJKLMNOP,"
+      ],
+      [
+        "MNOPQRS ",
+        "QRSTUVWX "
+      ],
+      [
+        "TUVWXYZ ",
+        "YZ  ÄÖÜ  "
+      ]
+    ]
+  },
+  "src/text_input_strings.c": {
+    "gText_NamingScreenKeyboard_abcdef": [
+      [
+        "{CLEAR 11}a{CLEAR 6}b{CLEAR 6}c{CLEAR 26}d{CLEAR 6}e{CLEAR 6}f{CLEAR 6} {CLEAR 30}.",
+        "{CLEAR 11}a{CLEAR 6}b{CLEAR 6}c{CLEAR 6}d{CLEAR 20}e{CLEAR 6}f{CLEAR 6}g{CLEAR 6}h{CLEAR 20}."
+      ]
+    ],
+    "gText_NamingScreenKeyboard_ghijkl": [
+      [
+        "{CLEAR 11}g{CLEAR 6}h{CLEAR 7}i{CLEAR 27}j{CLEAR 7}k{CLEAR 7}l{CLEAR 7} {CLEAR 30},",
+        "{CLEAR 12}i{CLEAR 7}j{CLEAR 7}k{CLEAR 7}l{CLEAR 21}m{CLEAR 6}n{CLEAR 6}o{CLEAR 6}p{CLEAR 20},"
+      ]
+    ],
+    "gText_NamingScreenKeyboard_mnopqrs": [
+      [
+        "{CLEAR 11}m{CLEAR 6}n{CLEAR 6}o{CLEAR 26}p{CLEAR 6}q{CLEAR 7}r{CLEAR 6}s{CLEAR 27} ",
+        "{CLEAR 11}q{CLEAR 6}r{CLEAR 7}s{CLEAR 6}t{CLEAR 20}u{CLEAR 6}v{CLEAR 6}w{CLEAR 6}x{CLEAR 20} "
+      ]
+    ],
+    "gText_NamingScreenKeyboard_tuvwxyz": [
+      [
+        "{CLEAR 11}t{CLEAR 6}u{CLEAR 6}v{CLEAR 26}w{CLEAR 6}x{CLEAR 6}y{CLEAR 6}z{CLEAR 26} ",
+        "{CLEAR 11}y{CLEAR 6}z{CLEAR 6} {CLEAR 6} {CLEAR 26}ä{CLEAR 6}ö{CLEAR 6}ü{CLEAR 6} {CLEAR 20} "
+      ]
+    ],
+    "gText_NamingScreenKeyboard_ABCDEF": [
+      [
+        "{CLEAR 11}A{CLEAR 6}B{CLEAR 6}C{CLEAR 26}D{CLEAR 6}E{CLEAR 6}F{CLEAR 6} {CLEAR 30}.",
+        "{CLEAR 11}A{CLEAR 6}B{CLEAR 6}C{CLEAR 6}D{CLEAR 20}E{CLEAR 6}F{CLEAR 6}G{CLEAR 6}H{CLEAR 20}."
+      ]
+    ],
+    "gText_NamingScreenKeyboard_GHIJKL": [
+      [
+        "{CLEAR 11}G{CLEAR 6}H{CLEAR 6}I{CLEAR 26}J{CLEAR 6}K{CLEAR 6}L{CLEAR 6} {CLEAR 30},",
+        "{CLEAR 11}I{CLEAR 6}J{CLEAR 6}K{CLEAR 6}L{CLEAR 20}M{CLEAR 6}N{CLEAR 6}O{CLEAR 6}P{CLEAR 20},"
+      ]
+    ],
+    "gText_NamingScreenKeyboard_MNOPQRS": [
+      [
+        "{CLEAR 11}M{CLEAR 6}N{CLEAR 6}O{CLEAR 26}P{CLEAR 6}Q{CLEAR 6}R{CLEAR 6}S{CLEAR 26} ",
+        "{CLEAR 11}Q{CLEAR 6}R{CLEAR 6}S{CLEAR 6}T{CLEAR 20}U{CLEAR 6}V{CLEAR 6}W{CLEAR 6}X{CLEAR 20} "
+      ]
+    ],
+    "gText_NamingScreenKeyboard_TUVWXYZ": [
+      [
+        "{CLEAR 11}T{CLEAR 6}U{CLEAR 6}V{CLEAR 26}W{CLEAR 6}X{CLEAR 6}Y{CLEAR 6}Z{CLEAR 26} ",
+        "{CLEAR 11}Y{CLEAR 6}Z{CLEAR 6} {CLEAR 6} {CLEAR 26}Ä{CLEAR 6}Ö{CLEAR 6}Ü{CLEAR 6} {CLEAR 20} "
+      ]
+    ]
+  },
+  "src/data/easy_chat/easy_chat_group_status.h": {
+    "gEasyChatWord_Pkrs": [
+      [
+        "{PK}RS",
+        "POKéRUS"
+      ]
+    ]
+  },
+  "data/event_scripts.s": {
+    "gText_UnusedNicknameReceivedPokemon": [
+      [
+        "Want to give a nickname to\\nthe {STR_VAR_2} you received?$",
+        "Möchtest du dem erhaltenen\\n{STR_VAR_2} einen Kosenamen geben?$"
+      ]
+    ],
+    "gText_SorryTradeCenterInspections": [
+      [
+        "I'm terribly sorry. The TRADE CENTER\\nis undergoing inspections.$",
+        "Tut mir leid. Das TAUSCHCENTER\\nwird gerade überprüft.$"
+      ]
+    ],
+    "gText_SorryRecordCornerPreparation": [
+      [
+        "I'm terribly sorry. The RECORD CORNER\\nis under preparation.$",
+        "Tut mir leid. Der DATENAUSTAUSCH\\nwird noch vorbereitet.$"
+      ]
+    ],
+    "gText_LegendaryRanAway": [
+      [
+        "The {STR_VAR_1} ran away!$",
+        "{STR_VAR_1} ist geflohen!$"
+      ]
+    ]
+  },
+  "src/data/credits.h": {
+    "sCreditsText_PkmnEmeraldLegacy": [
+      [
+        "POKéMON EMERALD LEGACY",
+        "POKéMON SMARAGD LEGACY"
+      ]
+    ],
+    "sCreditsText_ProjectLead": [
+      [
+        "Project Lead",
+        "Projektleitung"
+      ]
+    ],
+    "sCreditsText_VideoEditor": [
+      [
+        "Video Editor",
+        "Videoschnitt"
+      ]
+    ],
+    "sCreditsText_Developers": [
+      [
+        "Developers",
+        "Entwicklung"
+      ]
+    ],
+    "sCreditsText_Playtesters": [
+      [
+        "Playtesters",
+        "Spieltests"
+      ]
+    ],
+    "sCreditsText_BlindTesters": [
+      [
+        "Blind Testers",
+        "Blindtests"
+      ]
+    ],
+    "sCreditsText_SpriteArtists": [
+      [
+        "Sprite Artists",
+        "Sprite-Grafik"
+      ]
+    ],
+    "sCreditsText_MusicCredits": [
+      [
+        "Music Credits",
+        "Musik"
+      ]
+    ],
+    "sCreditsText_VsZinnia1": [
+      [
+        "Vs Zinnia",
+        "Kampf gegen Amalia"
+      ]
+    ],
+    "sCreditsText_VsZinnia2": [
+      [
+        "GBA MIDI by LibertyTwins",
+        "GBA-MIDI von LibertyTwins"
+      ]
+    ],
+    "sCreditsText_VsZinnia3": [
+      [
+        "Original Composition by Shota Kageyama",
+        "Originalmusik von Shota Kageyama"
+      ]
+    ],
+    "sCreditsText_BattleRivalWally1": [
+      [
+        "Battle! Rival Wally!",
+        "Kampf gegen Rivale Heiko"
+      ]
+    ],
+    "sCreditsText_BattleRivalWally2": [
+      [
+        "(Pokemon Omega Ruby/Alpha Sapphire)",
+        "(Pokémon Omega Rubin/Alpha Saphir)"
+      ]
+    ],
+    "sCreditsText_BattleRivalWally3": [
+      [
+        "Based on a Score written by BreadMaster",
+        "Nach einer Partitur von BreadMaster"
+      ]
+    ],
+    "sCreditsText_BattleRivalWally4": [
+      [
+        "Original Composition by Minako Adachi",
+        "Originalmusik von Minako Adachi"
+      ]
+    ],
+    "sCreditsText_OtherCredits": [
+      [
+        "Other Credits",
+        "Weitere Mitwirkende"
+      ]
+    ],
+    "sCreditsText_Pret1": [
+      [
+        "Thank You To The",
+        "Vielen Dank an das"
+      ]
+    ],
+    "sCreditsText_Pret2": [
+      [
+        "Pret Team",
+        "pret-Team"
+      ]
+    ],
+    "sCreditsText_Pret3": [
+      [
+        "For The",
+        "für die"
+      ]
+    ],
+    "sCreditsText_Pret4": [
+      [
+        "Pokeemerald Disassembly",
+        "Disassemblierung von pokeemerald"
+      ]
+    ],
+    "sCreditsText_CodeCredits": [
+      [
+        "Code Credits",
+        "Programmbeiträge"
+      ]
+    ],
+    "sCreditsText_Credits": [
+      [
+        "Credits",
+        "Mitwirkende"
+      ]
+    ],
+    "sCreditsText_ExecutiveDirector": [
+      [
+        "Executive Director",
+        "Gesamtleitung"
+      ]
+    ],
+    "sCreditsText_Director": [
+      [
+        "Director",
+        "Regie"
+      ]
+    ],
+    "sCreditsText_ArtDirector": [
+      [
+        "Art Director",
+        "Künstlerische Leitung"
+      ]
+    ],
+    "sCreditsText_BattleDirector": [
+      [
+        "Battle Director",
+        "Leitung der Kämpfe"
+      ]
+    ],
+    "sCreditsText_MainProgrammer": [
+      [
+        "Main Programmer",
+        "Hauptprogrammierung"
+      ]
+    ],
+    "sCreditsText_BattleSystemPgrms": [
+      [
+        "Battle System Programmers",
+        "Programmierung des Kampfsystems"
+      ]
+    ],
+    "sCreditsText_FieldSystemPgrms": [
+      [
+        "Field System Programmer",
+        "Programmierung der Spielwelt"
+      ]
+    ],
+    "sCreditsText_Programmers": [
+      [
+        "Programmers",
+        "Programmierung"
+      ]
+    ],
+    "sCreditsText_MainGraphicDesigner": [
+      [
+        "Main Graphic Designer",
+        "Leitung des Grafikdesigns"
+      ]
+    ],
+    "sCreditsText_GraphicDesigners": [
+      [
+        "Graphic Designers",
+        "Grafikdesign"
+      ]
+    ],
+    "sCreditsText_PkmnDesigners": [
+      [
+        "POKéMON Designers",
+        "POKéMON-Design"
+      ]
+    ],
+    "sCreditsText_MusicComposition": [
+      [
+        "Music Composition",
+        "Komposition"
+      ]
+    ],
+    "sCreditsText_SoundEffectsAndPkmnVoices": [
+      [
+        "Sound Effects & POKéMON Voices",
+        "Klangeffekte und POKéMON-Stimmen"
+      ]
+    ],
+    "sCreditsText_GameDesigners": [
+      [
+        "Game Designers",
+        "Spieldesign"
+      ]
+    ],
+    "sCreditsText_ScenarioPlot": [
+      [
+        "Scenario Plot",
+        "Handlungsentwurf"
+      ]
+    ],
+    "sCreditsText_Scenario": [
+      [
+        "Scenario",
+        "Handlung"
+      ]
+    ],
+    "sCreditsText_ScriptDesigners": [
+      [
+        "Script Designers",
+        "Skriptgestaltung"
+      ]
+    ],
+    "sCreditsText_MapDesigners": [
+      [
+        "Map Designers",
+        "Kartengestaltung"
+      ]
+    ],
+    "sCreditsText_MapDataDesigners": [
+      [
+        "Map Data Designers",
+        "Kartendaten"
+      ]
+    ],
+    "sCreditsText_ParametricDesigners": [
+      [
+        "Parametric Designers",
+        "Spielparameter"
+      ]
+    ],
+    "sCreditsText_PokedexText": [
+      [
+        "POKéDEX Text",
+        "POKéDEX-Texte"
+      ]
+    ],
+    "sCreditsText_EnvAndToolPgrms": [
+      [
+        "Environment & Tool Programmers",
+        "Entwicklungsumgebung und Werkzeuge"
+      ]
+    ],
+    "sCreditsText_NCLProductTesting": [
+      [
+        "NCL Product Testing",
+        "Produkttests bei NCL"
+      ]
+    ],
+    "sCreditsText_SpecialThanks": [
+      [
+        "Special Thanks",
+        "Besonderer Dank"
+      ]
+    ],
+    "sCreditsText_Coordinators": [
+      [
+        "Coordinators",
+        "Koordination"
+      ]
+    ],
+    "sCreditsText_Producers": [
+      [
+        "Producers",
+        "Produktion"
+      ]
+    ],
+    "sCreditsText_ExecProducers": [
+      [
+        "Executive Producers",
+        "Produktionsleitung"
+      ]
+    ],
+    "sCreditsText_InfoSupervisors": [
+      [
+        "Information Supervisors",
+        "Informationsmanagement"
+      ]
+    ],
+    "sCreditsText_TaskManagers": [
+      [
+        "Task Managers",
+        "Aufgabenplanung"
+      ]
+    ],
+    "sCreditsText_BrailleCodeCheck": [
+      [
+        "Braille Code Check",
+        "Prüfung der Brailleschrift"
+      ]
+    ],
+    "sCreditsText_WorldDirector": [
+      [
+        "World Director",
+        "Leitung der Spielwelt"
+      ]
+    ],
+    "sCreditsText_BattleFrontierData": [
+      [
+        "Battle Frontier Data",
+        "Daten der Kampfzone"
+      ]
+    ],
+    "sCreditsText_SupportProgrammers": [
+      [
+        "Support Programmers",
+        "Unterstützung bei der Programmierung"
+      ]
+    ],
+    "sCreditsText_Artwork": [
+      [
+        "Artwork",
+        "Illustrationen"
+      ]
+    ],
+    "sCreditsText_LeadProgrammer": [
+      [
+        "Lead Programmer",
+        "Leitung der Programmierung"
+      ]
+    ],
+    "sCreditsText_LeadGraphicArtist": [
+      [
+        "Lead Graphic Artist",
+        "Grafikleitung"
+      ]
+    ],
+    "sCreditsText_PackageAndManual": [
+      [
+        "Package & Manual Illustration",
+        "Illustrationen für Hülle und Anleitung"
+      ]
+    ],
+    "sCreditsText_EnglishVersion": [
+      [
+        "English Version Coordinators",
+        "Koordination der englischen Fassung"
+      ]
+    ],
+    "sCreditsText_TextEditor": [
+      [
+        "Text Editor",
+        "Textredaktion"
+      ]
+    ],
+    "sCreditsText_GraphicDesigner": [
+      [
+        "Graphic Designer",
+        "Grafikdesign"
+      ]
+    ]
+  },
+  "src/save_failed_screen.c": {
+    "errorMsg": [
+      [
+        "{COLOR RED}ERROR!\\n{COLOR DARK_GRAY}Flash memory not detected.\\n\\nSet your emulator's save type\\nsetting to Flash 1Mb / 128K\\nand reload the rom.",
+        "{COLOR RED}FEHLER!\\n{COLOR DARK_GRAY}Kein Flash-Speicher erkannt.\\n\\nStelle im Emulator den Speichertyp\\nauf Flash 1 Mbit / 128 KB und lade\\ndie ROM erneut."
+      ]
+    ]
+  },
+  "data/maps/LittlerootTown_ProfessorBirchsLab/scripts.inc": {
+    "LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon": [
+      [
+        "Oh, you don't have any room for\\nthis POKéMON.$",
+        "Oh, du hast keinen Platz mehr\\nfür dieses POKéMON.$"
+      ]
+    ]
+  },
+  "data/maps/MauvilleCity_GameCorner/scripts.inc": {
+    "MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor": [
+      [
+        "There isn't any room available for\\nplacing {STR_VAR_1}.$",
+        "Für {STR_VAR_1} ist kein\\nPlatz mehr frei.$"
+      ]
+    ],
+    "MauvilleCity_GameCorner_Text_CantCarryAnyMore": [
+      [
+        "Oh, you can't carry any more than that.$",
+        "Oh, mehr kannst du nicht tragen.$"
+      ]
+    ]
+  },
+  "data/maps/Route119_WeatherInstitute_2F/scripts.inc": {
+    "Route119_WeatherInstitute_2F_Text_NoRoomForPokemon": [
+      [
+        "Hm? You don't seem to have any room\\nfor this POKéMON.$",
+        "Hm? Du hast wohl keinen Platz\\nmehr für dieses POKéMON.$"
+      ]
+    ]
+  },
+  "data/maps/RustboroCity_DevonCorp_2F/scripts.inc": {
+    "RustboroCity_DevonCorp_2F_Text_TooManyPokemon": [
+      [
+        "Uh-oh, you've got too many POKéMON.\\nYou have no room for this one.$",
+        "Oh je, du hast zu viele POKéMON.\\nFür dieses hier ist kein Platz mehr.$"
+      ]
+    ]
+  },
+  "data/scripts/profile_man.inc": {
+    "ProfileMan_Text_YouKnowSecretSaying": [
+      [
+        "Oh?\\nYou know the secret saying!\\pThat means you're now a fellow member\\nof the MYSTERY EVENT CLUB!$",
+        "Oh?\\nDu kennst die geheime Losung!\\pDann bist du jetzt auch Mitglied\\nim GEHEIMGESCHEHEN-CLUB!$"
+      ]
+    ]
+  },
+  "data/scripts/roulette.inc": {
+    "Roulette_Text_YouDontHaveACoinCase": [
+      [
+        "You don't have a COIN CASE.$",
+        "Du hast keinen MÜNZKORB.$"
+      ]
+    ]
+  },
+  "data/text/battle_dome.inc": {
+    "BattleDome_Text_TrainerWonUsingMove": [
+      [
+        "{STR_VAR_1} won using {STR_VAR_2}!$",
+        "{STR_VAR_1} siegt mit {STR_VAR_2}!$"
+      ]
+    ],
+    "BattleDome_Text_TrainerWonNoMoves": [
+      [
+        "{STR_VAR_1} won without using a move!$",
+        "{STR_VAR_1} siegt ohne Angriff!$"
+      ]
+    ],
+    "BattleDome_Text_TrainerWonOutrightNoMoves": [
+      [
+        "{STR_VAR_1} won outright with no moves!$",
+        "{STR_VAR_1} siegt ohne Angriff!$"
+      ]
+    ]
+  }
+}

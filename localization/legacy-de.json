@@ -1,0 +1,9 @@
+{
+  "gText_Birch_Pokemon": "Das hier nennen wir ein POKéMON.\\p\\n$",
+  "gText_Birch_Nuzlocke": "Wähle den Schwierigkeitsgrad.$",
+  "gText_Birch_AreYouSure_Normal": "Bist du sicher?\\nEs gelten die üblichen POKéMON-Regeln.$",
+  "gText_Birch_AreYouSure_Hard": "Bist du sicher? Kampfmodus FOLGE,\\nkeine ITEMS im Kampf und Levelgrenzen\\lfür die einzelnen ARENEN.$",
+  "gText_Birch_AreYouSure_Hardcore": "Bist du sicher? Wie SCHWER, aber\\nbesiegte POKéMON können nicht\\lwiederbelebt werden.$",
+  "gText_Hard": "SCHWER",
+  "gText_LegacyHard": "LEGACY SCHWER"
+}

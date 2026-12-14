@@ -1,0 +1,516 @@
+{
+  "src/battle_message.c": {
+    "sText_PkmnMadeSleep": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nmade {B_EFF_NAME_WITH_PREFIX} sleep!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} lässt\\l{B_EFF_NAME_WITH_PREFIX} einschlafen!"
+    },
+    "sText_PkmnPoisonedBy": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\npoisoned {B_EFF_NAME_WITH_PREFIX}!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} vergiftete\\l{B_EFF_NAME_WITH_PREFIX}!"
+    },
+    "sText_PkmnBurnedBy": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nburned {B_EFF_NAME_WITH_PREFIX}!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} verbrennt\\l{B_EFF_NAME_WITH_PREFIX}!"
+    },
+    "sText_PkmnFrozenBy": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nfroze {B_EFF_NAME_WITH_PREFIX} solid!",
+      "de": "{B_EFF_NAME_WITH_PREFIX} wurde durch\\n{B_SCR_ACTIVE_ABILITY} von\\l{B_SCR_ACTIVE_NAME_WITH_PREFIX} eingefroren!"
+    },
+    "sText_PkmnWasParalyzedBy": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nparalyzed {B_EFF_NAME_WITH_PREFIX}!\\lIt may be unable to move!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} paralysiert\\l{B_EFF_NAME_WITH_PREFIX}!\\pEs greift eventuell nicht an!"
+    },
+    "sText_StatsWontIncrease": {
+      "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1}\\nwon't go higher!",
+      "de": "{B_BUFF1} von\\n{B_ATK_NAME_WITH_PREFIX} kann nicht\\lmehr erhöht werden!"
+    },
+    "sText_StatsWontDecrease": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1}\\nwon't go lower!",
+      "de": "{B_BUFF1} von\\n{B_DEF_NAME_WITH_PREFIX} kann nicht\\lweiter gesenkt werden!"
+    },
+    "sText_PkmnRaisedSpDef": {
+      "en": "{B_ATK_PREFIX2}'s {B_CURRENT_MOVE}\\nraised SP. DEF!",
+      "de": "{B_CURRENT_MOVE} von\\n{B_ATK_PREFIX2} erhöht\\ldie SP. VER."
+    },
+    "sText_PkmnRaisedSpDefALittle": {
+      "en": "{B_ATK_PREFIX2}'s {B_CURRENT_MOVE}\\nraised SP. DEF a little!",
+      "de": "Die SP. VER. wird etwas durch\\n{B_CURRENT_MOVE} von\\l{B_ATK_PREFIX2} erhöht."
+    },
+    "sText_PkmnRaisedDef": {
+      "en": "{B_ATK_PREFIX2}'s {B_CURRENT_MOVE}\\nraised DEFENSE!",
+      "de": "{B_CURRENT_MOVE} von\\n{B_ATK_PREFIX2}\\lerhöht die VERTEIDIGUNG!"
+    },
+    "sText_PkmnRaisedDefALittle": {
+      "en": "{B_ATK_PREFIX2}'s {B_CURRENT_MOVE}\\nraised DEFENSE a little!",
+      "de": "{B_CURRENT_MOVE} von\\n{B_ATK_PREFIX2}\\lerhöht etwas die VERTEIDIGUNG!"
+    },
+    "sText_PkmnSqueezedByBind": {
+      "en": "{B_DEF_NAME_WITH_PREFIX} was squeezed by\\n{B_ATK_NAME_WITH_PREFIX}'s BIND!",
+      "de": "{B_ATK_NAME_WITH_PREFIX} setzt bei\\n{B_DEF_NAME_WITH_PREFIX}\\lKLAMMERGRIFF ein!"
+    },
+    "sText_PkmnClamped": {
+      "en": "{B_ATK_NAME_WITH_PREFIX} CLAMPED\\n{B_DEF_NAME_WITH_PREFIX}!",
+      "de": "{B_ATK_NAME_WITH_PREFIX} setzt\\nSCHNAPPER gegen\\l{B_DEF_NAME_WITH_PREFIX} ein!"
+    },
+    "sText_PkmnsXWoreOff": {
+      "en": "{B_ATK_PREFIX1}'s {B_BUFF1}\\nwore off!",
+      "de": "{B_BUFF1} von\\n{B_ATK_PREFIX1} lässt nach!"
+    },
+    "sText_PkmnMoveWasDisabled": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1}\\nwas disabled!",
+      "de": "{B_BUFF1} von\\n{B_DEF_NAME_WITH_PREFIX}\\lwurde blockiert!"
+    },
+    "sText_PkmnReducedPP": {
+      "en": "Reduced {B_DEF_NAME_WITH_PREFIX}'s\\n{B_BUFF1} by {B_BUFF2}!",
+      "de": "{B_BUFF1} von\\n{B_DEF_NAME_WITH_PREFIX} wird um\\l{B_BUFF2} reduziert!"
+    },
+    "sText_PkmnStoleItem": {
+      "en": "{B_ATK_NAME_WITH_PREFIX} stole\\n{B_DEF_NAME_WITH_PREFIX}'s {B_LAST_ITEM}!",
+      "de": "{B_ATK_NAME_WITH_PREFIX} stiehlt\\n{B_LAST_ITEM} von\\l{B_DEF_NAME_WITH_PREFIX}!"
+    },
+    "sText_SpikesScattered": {
+      "en": "SPIKES were scattered all around\\nthe opponent's side!",
+      "de": "STACHELN wurden um das\\ngegnerische Team verstreut!"
+    },
+    "sText_PkmnGotFree": {
+      "en": "{B_ATK_NAME_WITH_PREFIX} got free of\\n{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1}!",
+      "de": "{B_ATK_NAME_WITH_PREFIX} befreit\\nsich von {B_BUFF1}\\lvon {B_DEF_NAME_WITH_PREFIX}!"
+    },
+    "sText_PkmnCopiedFoe": {
+      "en": "{B_ATK_NAME_WITH_PREFIX} copied\\n{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}!",
+      "de": "{B_ATK_NAME_WITH_PREFIX}\\nkopiert {B_DEF_ABILITY} von\\l{B_DEF_NAME_WITH_PREFIX}!"
+    },
+    "sText_PkmnKnockedOff": {
+      "en": "{B_ATK_NAME_WITH_PREFIX} knocked off\\n{B_DEF_NAME_WITH_PREFIX}'s {B_LAST_ITEM}!",
+      "de": "{B_ATK_NAME_WITH_PREFIX} schlägt\\n{B_DEF_NAME_WITH_PREFIX} das Item\\l{B_LAST_ITEM} weg!"
+    },
+    "sText_PkmnLostPPGrudge": {
+      "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1} lost\\nall its PP due to the GRUDGE!",
+      "de": "{B_BUFF1} von\\n{B_ATK_NAME_WITH_PREFIX} verliert\\ldurch NACHSPIEL alle AP!"
+    },
+    "sText_PkmnMoveBounced": {
+      "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE}\\nwas bounced back by MAGIC COAT!",
+      "de": "{B_CURRENT_MOVE} von\\n{B_ATK_NAME_WITH_PREFIX} prallte am\\lMAGIEMANTEL ab!"
+    },
+    "sText_PkmnMoveIsDisabled": {
+      "en": "{B_ACTIVE_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE}\\nis disabled!\\p",
+      "de": "{B_CURRENT_MOVE} von\\n{B_ACTIVE_NAME_WITH_PREFIX} ist blockiert!\\p"
+    },
+    "sText_PkmnMadeItRain": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nmade it rain!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} lässt\\les regnen!"
+    },
+    "sText_PkmnRaisedSpeed": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nraised its SPEED!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} erhöht\\lseine INIT.!"
+    },
+    "sText_PkmnPreventsUsage": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents {B_ATK_NAME_WITH_PREFIX}\\lfrom using {B_CURRENT_MOVE}!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} hindert\\p{B_ATK_NAME_WITH_PREFIX} daran,\\n{B_CURRENT_MOVE} einzusetzen!"
+    },
+    "sText_PkmnsXMadeYUseless": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nmade {B_CURRENT_MOVE} useless!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} hebt die\\lWirkung von {B_CURRENT_MOVE} auf!"
+    },
+    "sText_PkmnChangedTypeWith": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nmade it the {B_BUFF1} type!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} macht es zu\\leinem {B_BUFF1}-Typ!"
+    },
+    "sText_PkmnPreventsParalysisWith": {
+      "en": "{B_EFF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents paralysis!",
+      "de": "{B_DEF_ABILITY} von\\n{B_EFF_NAME_WITH_PREFIX} verhindert\\leine Paralyse!"
+    },
+    "sText_PkmnPreventsRomanceWith": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents romance!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} verhindert\\leine Romanze!"
+    },
+    "sText_PkmnPreventsPoisoningWith": {
+      "en": "{B_EFF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents poisoning!",
+      "de": "{B_DEF_ABILITY} von\\n{B_EFF_NAME_WITH_PREFIX} verhindert\\leine Vergiftung!"
+    },
+    "sText_PkmnPreventsConfusionWith": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevents confusion!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} verhindert\\lVerwirrung!"
+    },
+    "sText_PkmnRaisedFirePowerWith": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nraised its FIRE power!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} erhöht die\\lFEUER-Kraft!"
+    },
+    "sText_PkmnCutsAttackWith": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\ncuts {B_DEF_NAME_WITH_PREFIX}'s ATTACK!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} vermindert\\lANGRIFF von {B_DEF_NAME_WITH_PREFIX}!"
+    },
+    "sText_PkmnPreventsStatLossWith": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nprevents stat loss!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} verhindert,\\ldass Statuswerte sinken!"
+    },
+    "sText_PkmnHurtsWith": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nhurt {B_ATK_NAME_WITH_PREFIX}!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} verletzt\\l{B_ATK_NAME_WITH_PREFIX}!"
+    },
+    "sText_PkmnTraced": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX} TRACED\\n{B_BUFF1}'s {B_BUFF2}!",
+      "de": "FÄHRTE von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}\\perkennt {B_BUFF2}\\nvon {B_BUFF1}!"
+    },
+    "sText_PkmnsXPreventsBurns": {
+      "en": "{B_EFF_NAME_WITH_PREFIX}'s {B_EFF_ABILITY}\\nprevents burns!",
+      "de": "{B_EFF_ABILITY} von\\n{B_EFF_NAME_WITH_PREFIX} verhindert\\lVerbrennung!"
+    },
+    "sText_PkmnsXBlocksY": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nblocks {B_CURRENT_MOVE}!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} blockiert\\l{B_CURRENT_MOVE}!"
+    },
+    "sText_PkmnsXBlocksY2": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nblocks {B_CURRENT_MOVE}!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} blockiert\\l{B_CURRENT_MOVE}!"
+    },
+    "sText_PkmnsXRestoredHPALittle2": {
+      "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY}\\nrestored its HP a little!",
+      "de": "{B_ATK_ABILITY} von\\n{B_ATK_NAME_WITH_PREFIX} füllt\\leinige KP auf!"
+    },
+    "sText_PkmnsXWhippedUpSandstorm": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nwhipped up a sandstorm!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} entfacht\\leinen Sandsturm!"
+    },
+    "sText_PkmnsXIntensifiedSun": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nintensified the sun's rays!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} intensiviert\\ldie Sonnenstrahlen!"
+    },
+    "sText_PkmnsXPreventsYLoss": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nprevents {B_BUFF1} loss!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} verhindert\\lden Verlust von {B_BUFF1}!"
+    },
+    "sText_PkmnsXInfatuatedY": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\ninfatuated {B_ATK_NAME_WITH_PREFIX}!",
+      "de": "{B_ATK_NAME_WITH_PREFIX} ist vernarrt\\nin {B_DEF_ABILITY} von\\l{B_DEF_NAME_WITH_PREFIX}!"
+    },
+    "sText_PkmnsXMadeYIneffective": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nmade {B_CURRENT_MOVE} ineffective!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} macht\\l{B_CURRENT_MOVE} wirkungslos!"
+    },
+    "sText_PkmnsXCuredYProblem": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\ncured its {B_BUFF1} problem!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} heilt sein\\lProblem mit {B_BUFF1}!"
+    },
+    "sText_PkmnsXTookAttack": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\ntook the attack!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} übernimmt\\lden Angriff!"
+    },
+    "gText_PkmnsXPreventsSwitching": {
+      "en": "{B_BUFF1}'s {B_LAST_ABILITY}\\nprevents switching!\\p",
+      "de": "{B_LAST_ABILITY} von\\n{B_BUFF1} verhindert\\lden Wechsel!\\p"
+    },
+    "sText_PreventedFromWorking": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY}\\nprevented {B_SCR_ACTIVE_NAME_WITH_PREFIX}'s\\l{B_BUFF1} from working!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} macht\\p{B_BUFF1} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} wirkungslos!"
+    },
+    "sText_PkmnsXMadeItIneffective": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nmade it ineffective!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} machte\\les wirkungslos!"
+    },
+    "sText_PkmnsXPreventsFlinching": {
+      "en": "{B_EFF_NAME_WITH_PREFIX}'s {B_EFF_ABILITY}\\nprevents flinching!",
+      "de": "{B_EFF_ABILITY} von\\n{B_EFF_NAME_WITH_PREFIX} verhindert\\lein Zurückschrecken!"
+    },
+    "sText_PkmnsXPreventsYsZ": {
+      "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_ATK_ABILITY}\\nprevents {B_DEF_NAME_WITH_PREFIX}'s\\l{B_DEF_ABILITY} from working!",
+      "de": "{B_ATK_ABILITY} von\\n{B_ATK_NAME_WITH_PREFIX} macht\\p{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} wirkungslos!"
+    },
+    "sText_PkmnsXCuredItsYProblem": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\ncured its {B_BUFF1} problem!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} heilt sein\\lProblem mit {B_BUFF1}!"
+    },
+    "sText_PkmnsXHadNoEffectOnY": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_SCR_ACTIVE_ABILITY}\\nhad no effect on {B_EFF_NAME_WITH_PREFIX}!",
+      "de": "{B_SCR_ACTIVE_ABILITY} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} hat keine\\lWirkung auf {B_EFF_NAME_WITH_PREFIX}!"
+    },
+    "sText_AttackersStatRose": {
+      "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1}\\n{B_BUFF2}",
+      "de": "{B_BUFF1} von\\n{B_ATK_NAME_WITH_PREFIX} {B_BUFF2}"
+    },
+    "gText_DefendersStatRose": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1}\\n{B_BUFF2}",
+      "de": "{B_BUFF1} von\\n{B_DEF_NAME_WITH_PREFIX} {B_BUFF2}"
+    },
+    "sText_AttackersStatFell": {
+      "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_BUFF1}\\n{B_BUFF2}",
+      "de": "{B_BUFF1} von\\n{B_ATK_NAME_WITH_PREFIX} {B_BUFF2}"
+    },
+    "sText_DefendersStatFell": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_BUFF1}\\n{B_BUFF2}",
+      "de": "{B_BUFF1} von\\n{B_DEF_NAME_WITH_PREFIX} {B_BUFF2}"
+    },
+    "sText_TwoLinkTrainersDefeated": {
+      "en": "Player beat {B_LINK_OPPONENT1_NAME}\\nand {B_LINK_OPPONENT2_NAME}!",
+      "de": "Spieler besiegt\\n{B_LINK_OPPONENT2_NAME} und {B_LINK_OPPONENT1_NAME}!"
+    },
+    "sText_PlayerLostToTwo": {
+      "en": "Player lost to {B_LINK_OPPONENT1_NAME}\\nand {B_LINK_OPPONENT2_NAME}!",
+      "de": "Spieler verliert gegen\\n{B_LINK_OPPONENT2_NAME} und {B_LINK_OPPONENT1_NAME}!"
+    },
+    "sText_PlayerBattledToDrawVsTwo": {
+      "en": "Player battled to a draw against\\n{B_LINK_OPPONENT1_NAME} and {B_LINK_OPPONENT2_NAME}!",
+      "de": "Patt zwischen Spieler, {B_LINK_OPPONENT2_NAME}\\nund {B_LINK_OPPONENT1_NAME}!"
+    },
+    "sText_WildFled": {
+      "en": "{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} fled!",
+      "de": "{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} flieht!"
+    },
+    "sText_TwoWildFled": {
+      "en": "{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} and\\n{B_LINK_OPPONENT2_NAME} fled!",
+      "de": "{PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} und\\n{B_LINK_OPPONENT2_NAME} fliehen!"
+    },
+    "sText_EnemyAboutToSwitchPkmn": {
+      "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} is\\nabout to use {B_BUFF2}.\\pWill {B_PLAYER_NAME} change\\nPOKéMON?",
+      "de": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nsetzt als Nächstes {B_BUFF2} ein.\\pWird {B_PLAYER_NAME} das\\nPOKéMON wechseln?"
+    },
+    "sText_ThrewPokeblockAtPkmn": {
+      "en": "{B_PLAYER_NAME} threw a {POKEBLOCK}\\nat the {B_OPPONENT_MON1_NAME}!",
+      "de": "{B_PLAYER_NAME} wirft {B_OPPONENT_MON1_NAME} einen\\n{POKEBLOCK} zu!"
+    },
+    "sText_OpponentMon1Appeared": {
+      "en": "{B_OPPONENT_MON1_NAME} appeared!\\p",
+      "de": "{B_OPPONENT_MON1_NAME} erscheint!\\p"
+    },
+    "sText_TwoWildPkmnAppeared": {
+      "en": "Wild {B_OPPONENT_MON1_NAME} and\\n{B_OPPONENT_MON2_NAME} appeared!\\p",
+      "de": "Ein wildes {B_OPPONENT_MON1_NAME} und\\nein wildes {B_OPPONENT_MON2_NAME} erscheinen!\\p"
+    },
+    "sText_Trainer1SentOutPkmn": {
+      "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} sent\\nout {B_OPPONENT_MON1_NAME}!",
+      "de": "{B_OPPONENT_MON1_NAME} wird von\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME} in den\\lKampf geschickt!"
+    },
+    "sText_Trainer1SentOutTwoPkmn": {
+      "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} sent\\nout {B_OPPONENT_MON1_NAME} and {B_OPPONENT_MON2_NAME}!",
+      "de": "{B_OPPONENT_MON1_NAME} und {B_OPPONENT_MON2_NAME}\\nwerden von\\p{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nin den Kampf geschickt!"
+    },
+    "sText_Trainer1SentOutPkmn2": {
+      "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} sent\\nout {B_BUFF1}!",
+      "de": "{B_BUFF1} wird von\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME} in den\\lKampf geschickt!"
+    },
+    "sText_Trainer1WithdrewPkmn": {
+      "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nwithdrew {B_BUFF1}!",
+      "de": "{B_BUFF1} wurde\\nvon {B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\lzurückgerufen!"
+    },
+    "sText_AttackBoostedByAbility": {
+      "en": "{B_ATK_NAME_WITH_PREFIX}'s {B_CURRENT_MOVE}\\nwas boosted by {B_ATK_ABILITY}!",
+      "de": "{B_ATK_ABILITY} von\\n{B_ATK_NAME_WITH_PREFIX} verstärkt\\l{B_CURRENT_MOVE}!"
+    },
+    "sText_MagmaArmorActivated": {
+      "en": "{B_DEF_NAME_WITH_PREFIX}'s {B_DEF_ABILITY} reduced\\nthe damage from {B_CURRENT_MOVE}!",
+      "de": "{B_DEF_ABILITY} von\\n{B_DEF_NAME_WITH_PREFIX} mindert\\lden Schaden durch {B_CURRENT_MOVE}!"
+    },
+    "sText_Trainer1UsedItem": {
+      "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME}\\nused {B_LAST_ITEM}!",
+      "de": "{B_LAST_ITEM} wird von\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME} eingesetzt!"
+    },
+    "sText_BerrySuffix": {
+      "en": " BERRY",
+      "de": "BEERE"
+    },
+    "sText_PkmnsItemCuredParalysis": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\ncured paralysis!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}\\lheilte die Paralyse!"
+    },
+    "sText_PkmnsItemCuredPoison": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\ncured poison!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}\\lheilte die Vergiftung!"
+    },
+    "sText_PkmnsItemHealedBurn": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nhealed its burn!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}\\lheilte die Verbrennung!"
+    },
+    "sText_PkmnsItemDefrostedIt": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\ndefrosted it!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} taute es auf!"
+    },
+    "sText_PkmnsItemWokeIt": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nwoke it from its sleep!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}\\lweckte es auf!"
+    },
+    "sText_PkmnsItemSnappedOut": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nsnapped it out of confusion!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}\\lhebt die Verwirrung auf!"
+    },
+    "sText_PkmnsItemCuredProblem": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\ncured its {B_BUFF1} problem!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} heilt sein\\lProblem mit {B_BUFF1}!"
+    },
+    "sText_PkmnsItemNormalizedStatus": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nnormalized its status!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} normalisierte\\lseine Statuswerte!"
+    },
+    "sText_PkmnsItemRestoredHealth": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nrestored health!",
+      "de": "{B_LAST_ITEM} füllte\\nKP von {B_SCR_ACTIVE_NAME_WITH_PREFIX} auf!"
+    },
+    "sText_PkmnsItemRestoredPP": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nrestored {B_BUFF1}'s PP!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} füllte AP von\\l{B_BUFF1} auf!"
+    },
+    "sText_PkmnsItemRestoredStatus": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nrestored its status!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX}\\pstellte seine\\nStatuswerte wieder her!"
+    },
+    "sText_PkmnsItemRestoredHPALittle": {
+      "en": "{B_SCR_ACTIVE_NAME_WITH_PREFIX}'s {B_LAST_ITEM}\\nrestored its HP a little!",
+      "de": "{B_LAST_ITEM} von\\n{B_SCR_ACTIVE_NAME_WITH_PREFIX} füllt\\leinige KP auf!"
+    },
+    "gText_Taunt": {
+      "en": "taunt",
+      "de": "VERHÖHNER"
+    },
+    "gText_Encore": {
+      "en": "encore",
+      "de": "ZUGABE"
+    },
+    "gText_Disable": {
+      "en": "disable",
+      "de": "AUSSETZER"
+    },
+    "gText_Torment": {
+      "en": "torment",
+      "de": "FOLTERKNECHT"
+    },
+    "sText_Final": {
+      "en": "Final",
+      "de": "Finale"
+    },
+    "gText_TheGreatNewHope": {
+      "en": "The great new hope!\\p",
+      "de": "Die große Nachwuchshoffnung!\\p"
+    },
+    "gText_WillChampionshipDreamComeTrue": {
+      "en": "Will the championship dream come true?!\\p",
+      "de": "Wird der Traum vom Titel wahr?\\p"
+    },
+    "gText_AFormerChampion": {
+      "en": "A former CHAMPION!\\p",
+      "de": "Ein ehemaliger CHAMP!\\p"
+    },
+    "gText_ThePreviousChampion": {
+      "en": "The previous CHAMPION!\\p",
+      "de": "Der letzte CHAMP!\\p"
+    },
+    "gText_TheUnbeatenChampion": {
+      "en": "The unbeaten CHAMPION!\\p",
+      "de": "Der ungeschlagene CHAMP!\\p"
+    },
+    "sText_TwoTrainersSentPkmn": {
+      "en": "{B_TRAINER1_CLASS} {B_TRAINER1_NAME} sent\\nout {B_OPPONENT_MON1_NAME}!\\p{B_TRAINER2_CLASS} {B_TRAINER2_NAME} sent\\nout {B_OPPONENT_MON2_NAME}!",
+      "de": "{B_OPPONENT_MON1_NAME} wird von\\n{B_TRAINER1_CLASS} {B_TRAINER1_NAME} in den\\lKampf geschickt!\\p{B_OPPONENT_MON2_NAME} wird von\\n{B_TRAINER2_CLASS} {B_TRAINER2_NAME} in den\\lKampf geschickt!"
+    },
+    "sText_Trainer2SentOutPkmn": {
+      "en": "{B_TRAINER2_CLASS} {B_TRAINER2_NAME} sent\\nout {B_BUFF1}!",
+      "de": "{B_BUFF1} wird von\\n{B_TRAINER2_CLASS} {B_TRAINER2_NAME} in den\\lKampf geschickt!"
+    },
+    "sText_InGamePartnerSentOutZGoN": {
+      "en": "{B_PARTNER_CLASS} {B_PARTNER_NAME} sent\\nout {B_PLAYER_MON2_NAME}!\\lGo, {B_PLAYER_MON1_NAME}!",
+      "de": "{B_PARTNER_CLASS} {B_PARTNER_NAME}\\nschickt {B_PLAYER_MON2_NAME} in den Kampf!\\lLos! {B_PLAYER_MON1_NAME}!"
+    },
+    "sText_RefPlayerWon": {
+      "en": "REFEREE: Judgment: {B_BUFF1} to {B_BUFF2}!\\nThe winner is {B_PLAYER_NAME}'s {B_PLAYER_MON1_NAME}!\\p",
+      "de": "RICHTER: {B_BUFF1} zu {B_BUFF2}!\\n{B_PLAYER_MON1_NAME} von {B_PLAYER_NAME} gewinnt!\\p"
+    },
+    "sText_RefOpponentWon": {
+      "en": "REFEREE: Judgment: {B_BUFF1} to {B_BUFF2}!\\nThe winner is {B_TRAINER1_NAME}'s {B_OPPONENT_MON1_NAME}!\\p",
+      "de": "RICHTER: {B_BUFF1} zu {B_BUFF2}!\\n{B_OPPONENT_MON1_NAME} von {B_TRAINER1_NAME} gewinnt!\\p"
+    },
+    "sText_Trainer1Fled": {
+      "en": "{PLAY_SE SE_FLEE}{B_TRAINER1_CLASS} {B_TRAINER1_NAME} fled!",
+      "de": "{PLAY_SE SE_FLEE}{B_TRAINER1_CLASS} {B_TRAINER1_NAME} flieht!"
+    },
+    "gText_MoveInterfacePpType": {
+      "en": "{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}PP\\nTYPE/",
+      "de": "{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}AP\\nTYP:"
+    },
+    "gText_WhichMoveToForget4": {
+      "en": "{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}Which move should\\nbe forgotten?",
+      "de": "{PALETTE 5}{COLOR_HIGHLIGHT_SHADOW DYNAMIC_COLOR4 DYNAMIC_COLOR5 DYNAMIC_COLOR6}Welche Attacke\\nvergessen?"
+    }
+  },
+  "src/data/items.h": {
+    "gItems[ITEM_BRICK_PIECE].name": {
+      "en": "BRICK PIECE",
+      "de": "ZIEGELSTÜCK"
+    }
+  },
+  "src/data/text/abilities.h": {
+    "sMagmaArmorDescription": {
+      "en": "Stops freeze, resists water.",
+      "de": "Kein Frost. Dämpft WASSER."
+    }
+  },
+  "src/data/text/item_descriptions.h": {
+    "sBrickPieceDesc": {
+      "en": "A sturdy piece of\\nbrick from an old\\nbuilding.",
+      "de": "Entwickelt RABAUZ\\nbei Gebrauch zu\\nKAPOERA."
+    },
+    "sKingsRockDesc": {
+      "en": "A hold item that\\nmay cause flinching\\nwhen the foe is hit.",
+      "de": "Kann Gegner zurück-\\nschrecken lassen.\\nAuch zur Entwickl."
+    },
+    "sDeepSeaToothDesc": {
+      "en": "A hold item that\\nraises the SP. ATK\\nof CLAMPERL.",
+      "de": "Hebt PERLUs SP.ANG.\\nEntwickelt es zu\\nAALABYSS."
+    },
+    "sDeepSeaScaleDesc": {
+      "en": "A hold item that\\nraises the SP. DEF\\nof CLAMPERL.",
+      "de": "Hebt PERLUs SP.VER.\\nEntwickelt es zu\\nSAGANABYSS."
+    },
+    "sDragonScaleDesc": {
+      "en": "A strange scale\\nheld by DRAGON-\\ntype POKéMON.",
+      "de": "Entwickelt SEEMON\\nbei Gebrauch zu\\nSEEDRAKING."
+    },
+    "sUpGradeDesc": {
+      "en": "A peculiar box made\\nby SILPH CO.",
+      "de": "Entwickelt PORYGON\\nbei Gebrauch zu\\nPORYGON2."
+    },
+    "sMetalCoatDesc": {
+      "en": "A hold item that\\nraises the power of\\nSTEEL-type moves.",
+      "de": "Verstärkt STAHL.\\nEntwickelt ONIX\\noder SICHLOR."
+    }
+  },
+  "src/data/text/move_descriptions.h": {
+    "sViceGripDescription": {
+      "en": "Grips the foe with powerful\\npincers. May lower ATTACK.",
+      "de": "Packt mit starken Scheren.\\nKann ANGRIFF senken."
+    },
+    "sRazorWindDescription": {
+      "en": "Traps and hurts the foe in\\na windstorm for 2 to 5 turns.",
+      "de": "Wirbelwind hält den Gegner\\n2 bis 5 Runden fest."
+    },
+    "sSkullBashDescription": {
+      "en": "Tucks head to raise DEFENSE,\\nattacks on the next turn.",
+      "de": "Hebt VERT. und greift in\\nder nächsten Runde an."
+    },
+    "sSkyAttackDescription": {
+      "en": "Strikes from above with\\ndevastating power.",
+      "de": "Angriff aus der Luft. Kann\\nzurückschrecken lassen."
+    },
+    "sCrunchDescription": {
+      "en": "Crunches with sharp fangs.\\nMay lower DEFENSE.",
+      "de": "Biss mit scharfen Zähnen.\\nKann VERT. senken."
+    },
+    "sBlazeKickDescription": {
+      "en": "A fiery kick that can cause\\nboth flinching and burn.",
+      "de": "Feuertritt kann verbrennen\\nund zurückschrecken lassen."
+    },
+    "sNeedleArmDescription": {
+      "en": "Attacks with thorny arms.\\nMay lower SP. DEF.",
+      "de": "Schlag mit Dornen. Kann\\nSP. VERT. senken."
+    },
+    "sHyperVoiceDescription": {
+      "en": "Uses sound waves to injure.\\nMay confuse the foe.",
+      "de": "Laute Schallwellen können\\nden Gegner verwirren."
+    },
+    "sMuddyWaterDescription": {
+      "en": "Attacks with muddy water.\\nMay lower speed.",
+      "de": "Schlammschwall, der die\\nINIT. senken kann."
+    },
+    "sLeafBladeDescription": {
+      "en": "Sharp leaf slash with high\\ncrit. May raise crit-ratio.",
+      "de": "Hohe Volltrefferquote.\\nKann sie weiter erhöhen."
+    }
+  }
+}
