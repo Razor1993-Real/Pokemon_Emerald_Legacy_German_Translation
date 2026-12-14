@@ -1,4 +1,4 @@
-# Pokémon Smaragd Legacy
+# Pokémon Smaragd Legacy – Deutsche Übersetzung
 
 Dieser Fork enthält die deutsche Übersetzung von [Pokémon Emerald Legacy](https://github.com/cRz-Shadows/Pokemon_Emerald_Legacy). Der deutsche Build läuft in einem separaten Verzeichnis. Die englischen Spielquellen bleiben erhalten.
 
