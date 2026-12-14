@@ -2,7 +2,7 @@
 
 Dieser Fork enthält die deutsche Übersetzung von [Pokémon Emerald Legacy](https://github.com/cRz-Shadows/Pokemon_Emerald_Legacy). Der deutsche Build läuft in einem separaten Verzeichnis. Die englischen Spielquellen bleiben erhalten.
 
-**[Deutsche Build-Anleitung und Testumfang](localization/README.md)** · [Entwicklung](docs/Entwicklung-DE.md)
+**[Deutsche Version herunterladen](https://github.com/Razor1993-Real/Pokemon_Emerald_Legacy_German_Translation/releases/latest)** · [Patch-Anleitung](docs/Installation-DE.md) · [Selbst bauen](localization/README.md) · [Entwicklung](docs/Entwicklung-DE.md)
 
 Die folgenden Projektinformationen und Downloadlinks stammen aus dem englischen Original.
 
